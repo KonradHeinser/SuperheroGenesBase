@@ -22,10 +22,10 @@
         <iconPath>Powers/Specializations/Gene_Beezlebub</iconPath>
         <prerequisite>SuperGluttony</prerequisite>
         <customEffectDescriptions>
+            <li>Absorbing anything not mentioned in this list gives ever-evolving (enlightenment) progress.</li>
 			<li>Absorbing a mechanoid gives ever-evolving (foodless) progress.</li>
             <li MayRequire="EBSG.Framework">Absorbing an insectoid gives ever-evolving (lethality) progress.</li>
             <li MayRequire="EBSG.Framework,Ludeon.Rimworld.Anomaly">Absorbing an entity gives ever-evolving (lethality) progress.</li>
-            <li>Absorbing anything else gives ever-evolving (enlightenment) progress.</li>
 		</customEffectDescriptions>
         <abilities>
             <li>SHG_BeelzebubAbsorb</li>
@@ -133,7 +133,7 @@
     <GeneDef ParentName="SHG_SpecializationBase">
         <defName>SHG_TitanStrength</defName>
         <label>titan strength</label>
-        <description>Supers with this gene can temporarily sacrifice their super strength to increase the melee damage they deal to extreme levels for an hour.</description>
+        <description>Supers with this gene can temporarily sacrifice their super strength to increase the melee damage they deal to extreme levels for a while.</description>
         <iconPath>Powers/Specializations/Gene_TitanStrength</iconPath>
         <prerequisite>SuperStrength</prerequisite>
         <displayOrderInCategory>107</displayOrderInCategory>

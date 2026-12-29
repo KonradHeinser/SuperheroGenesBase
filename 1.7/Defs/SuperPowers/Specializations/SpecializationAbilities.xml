@@ -197,7 +197,7 @@
     <AbilityDef ParentName="SHGSelfCastBase">
         <defName>SHG_TitanStrength</defName>
         <label>titan strength</label>
-        <description>For two hours after using this ability, the super will have extreme bonuses in melee damage. These bonuses will gradually fade, and once they run out, the pawn will temporarily lose the benefits provided by Super Strength, along with strength related bonuses from the base Superhero gene.</description>
+        <description>Give the super extreme melee damage temporarily which gradually fade. Once they run out, the pawn will lose their super strength for several days as they recover from the exertion.</description>
         <iconPath>Powers/Specializations/Gene_TitanStrength</iconPath>
         <cooldownTicksRange>600000</cooldownTicksRange>
         <comps>
