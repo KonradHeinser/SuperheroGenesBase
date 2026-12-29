@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Fortress.label>крепость</SHG_Fortress.label>
+    <SHG_Fortress.description>Сверхлюди с этим геном могут на время пожертвовать сверхпрочностью, чтобы ещё сильнее укрепить свою защиту. Они почти лишаются подвижности, зато становятся неуязвимыми для большинства атак.</SHG_Fortress.description>
+    <SHG_Beelzebub.label>Вельзевул</SHG_Beelzebub.label>
+    <SHG_Beelzebub.description>Сверхлюди с этим геном могут поглощать силу мёртвых тел. Это даёт постоянные усиления, зависящие от вида и размера тела.</SHG_Beelzebub.description>
+    <SHG_Beelzebub.customEffectDescriptions.0>Поглощение тела механоида даёт прирост к эффекту «Непрерывная эволюция (отказ от пищи)».</SHG_Beelzebub.customEffectDescriptions.0>
+    <SHG_Regenerator.label>регенератор</SHG_Regenerator.label>
+    <SHG_Regenerator.description>Сверхлюди с этим геном могут на время пожертвовать сверхбыстрым заживлением, чтобы на пару часов довести способность к регенерации до предела.</SHG_Regenerator.description>
+    <SHG_HackMech.label>взлом механоида</SHG_HackMech.label>
+    <SHG_HackMech.description>Сверхлюди с этим геном могут одним прикосновением быстро взломать любого механоида, заставив его в ярости крушить всё вокруг. Сам взломщик от такого напряжения на время теряет сознание.</SHG_HackMech.description>
+    <SHG_Portent.label>предвидение</SHG_Portent.label>
+    <SHG_Portent.description>Сверхлюди с этим геном могут на время пожертвовать сверхвосприятием, чтобы предугадывать действия окружающих существ. Это позволяет избегать урона и повышает точность.</SHG_Portent.description>
+    <SHG_Beguile.label>искуситель</SHG_Beguile.label>
+    <SHG_Beguile.description>Сверхлюди с этим геном могут на время пожертвовать сверхъестественным обаянием, чтобы одурманить врага. Он впадёт в ярость и начнёт нападать на всех вокруг.</SHG_Beguile.description>
+    <SHG_Snapshot.label>стрельба навскидку</SHG_Snapshot.label>
+    <SHG_Snapshot.description>Сверхлюди с этим геном могут на время пожертвовать сверхточностью, чтобы направить несколько следующих выстрелов точно в цель. Вероятность промаха ничтожна, а промежутки между выстрелами значительно сокращаются.</SHG_Snapshot.description>
+    <SHG_Sprinter.label>спринтер</SHG_Sprinter.label>
+    <SHG_Sprinter.description>Сверхлюди с этим геном могут усилием воли на несколько часов стать почти неудержимыми в ближнем бою. Затем от перенапряжения они потеряют сознание примерно на 10 дней.</SHG_Sprinter.description>
+    <SHG_TitanStrength.label>сила титана</SHG_TitanStrength.label>
+    <SHG_TitanStrength.description>Сверхлюди с этим геном могут на время пожертвовать сверхсилой, чтобы на час довести урон в ближнем бою до невероятных величин.</SHG_TitanStrength.description>
+</LanguageData>

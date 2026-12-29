@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_March.label>МАРШ</SHG_Psionist_March.label>
+    <SHG_Psionist_March.description>Псионик-тиран вкладывает в крик мощь своей мысли и приказывает всем поселенцам в небольшом радиусе вокруг себя двигаться быстрее. Сила эффекта зависит от психочувствительности.</SHG_Psionist_March.description>
+    <SHG_Psionist_Dread.label>ужас</SHG_Psionist_Dread.label>
+    <SHG_Psionist_Dread.description>Силой мысли возбудить участки мозга цели, отвечающие за страх, и повергнуть её в ужас. Не действует при психической глухоте. Длительность зависит от восприимчивости к страху.</SHG_Psionist_Dread.description>
+    <SHG_Psionist_GraspHeart.label>сжатие сердца</SHG_Psionist_GraspHeart.label>
+    <SHG_Psionist_GraspHeart.description>Вызвать у персонажа перебои в работе сердца на час. Кровообращение значительно ухудшится, появится небольшой риск сердечного приступа. На длительность эффекта влияет психочувствительность.</SHG_Psionist_GraspHeart.description>
+    <SHG_Psionist_DestroyResistance.label>сломить сопротивление</SHG_Psionist_DestroyResistance.label>
+    <SHG_Psionist_DestroyResistance.description>Попытаться силой мысли сломить сопротивление заключённого.</SHG_Psionist_DestroyResistance.description>
+    <SHG_Psionist_Legion.label>легион</SHG_Psionist_Legion.label>
+    <SHG_Psionist_Legion.description>Создать ауру психической энергии, которая значительно повысит устойчивость окружающих к нервным срывам, немного повысит их устойчивость к страху и избавит от боли.</SHG_Psionist_Legion.description>
+    <SHG_Psionist_Enough.label>ДОВОЛЬНО</SHG_Psionist_Enough.label>
+    <SHG_Psionist_Enough.description>Криком, наполненным мощной психической энергией, растлитель на время обездвиживает всех в выбранной области. Длительность оглушения зависит от психочувствительности.\n\nЕсли цель слишком близко к растлителю, способность обернётся против него самого. Она затронет всех вокруг цели, в том числе растлителя, но саму цель не заденет.</SHG_Psionist_Enough.description>
+    <SHG_Psionist_InstigateConflict.label>разжигание конфликта</SHG_Psionist_InstigateConflict.label>
+    <SHG_Psionist_InstigateConflict.description>Вызвать у группы людей приступ буйного помешательства. Они будут нападать на всех вокруг не меньше часа.</SHG_Psionist_InstigateConflict.description>
+    <SHG_Psionist_RendMinds.label>разрыв разума</SHG_Psionist_RendMinds.label>
+    <SHG_Psionist_RendMinds.description>Попытаться силой мысли сломить сопротивление нескольких заключённых в выбранной области.</SHG_Psionist_RendMinds.description>
+    <SHG_Psionist_InternalDebate.label>внутренний спор</SHG_Psionist_InternalDebate.label>
+    <SHG_Psionist_InternalDebate.description>Поселить в голове другого персонажа голосок, который непременно затеет с ним спор.</SHG_Psionist_InternalDebate.description>
+    <SHG_Psionist_Despair.label>отчаяние</SHG_Psionist_Despair.label>
+    <SHG_Psionist_Despair.description>Силой мысли возбудить у нескольких человек участки мозга, отвечающие за страх, и повергнуть их в ужас. Длительность зависит от восприимчивости к страху.</SHG_Psionist_Despair.description>
+    <SHG_Psionist_Forfeit.label>СДАВАЙСЯ</SHG_Psionist_Forfeit.label>
+    <SHG_Psionist_Forfeit.description>Криком, наполненным мощной психической энергией, тиран перегружает мозг цели. Тело отказывает, и остаться в сознании почти невозможно.\n\nПри достаточно высоком уровне сознания цель может не отключиться. Для этого нужен показатель сознания не ниже 120%, но из-за посторонних факторов вроде кровопотери и боли исходный уровень обычно должен быть гораздо выше. Чем выше психочувствительность цели, тем дольше продлится эффект.</SHG_Psionist_Forfeit.description>
+    <SHG_Psionist_EmpiresWillFall.label>империи падут</SHG_Psionist_EmpiresWillFall.label>
+    <SHG_Psionist_EmpiresWillFall.description>Высвободить огромное количество психической энергии, ввергнув в убийственную ярость почти всех на огромной территории вокруг завоевателя. Последствия ощутят все окрестные фракции, а опасных тиранов никто не любит.</SHG_Psionist_EmpiresWillFall.description>
+    <SHG_Psionist_EmpiresWillFall.confirmationDialogText>Это чрезвычайно мощная версия нейрошторма. Её последствия ощутят все в радиусе 30 ячеек карты мира. Область поражения тоже огромна. Почти все в ней, за исключением тех, кто стоит рядом с завоевателем, скорее всего, на время впадут в убийственную ярость.\n\nНикому не понравится известие, что поблизости объявился тиран. Применив эту способность, вы, скорее всего, начнёте войну со всем миром.\n\nВы уверены, что хотите применить способность «Империи падут»?</SHG_Psionist_EmpiresWillFall.confirmationDialogText>
+    <SHG_Psionist_YouWillSubmit.label>вы покоритесь</SHG_Psionist_YouWillSubmit.label>
+    <SHG_Psionist_YouWillSubmit.description>Попытаться силой мысли сломить сопротивление нескольких заключённых в выбранной области и затуманить их разум ощущением счастья, чтобы облегчить вербовку. Психочувствительность влияет только на изменение настроения.</SHG_Psionist_YouWillSubmit.description>
+    <SHG_Psionist_GazeIntoTheAbyss.label>взгляд в бездну</SHG_Psionist_GazeIntoTheAbyss.label>
+    <SHG_Psionist_GazeIntoTheAbyss.description>Силой мысли возбудить у нескольких человек участки мозга, отвечающие за страх. Парализованные ужасом, они усомнятся в собственном существовании. Длительность зависит от восприимчивости к страху.</SHG_Psionist_GazeIntoTheAbyss.description>
+</LanguageData>

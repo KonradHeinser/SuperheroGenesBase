@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_StealPerceptiveness.label>кража восприятия</SHG_Hemomancer_StealPerceptiveness.label>
+    <SHG_Hemomancer_StealPerceptiveness.description>Персонаж присвоил себе остроту восприятия другого существа.</SHG_Hemomancer_StealPerceptiveness.description>
+    <SHG_Hemomancer_StealPerceptivenessDebuff.label>метка кражи восприятия</SHG_Hemomancer_StealPerceptivenessDebuff.label>
+    <SHG_Hemomancer_StealPerceptivenessDebuff.description>У персонажа временно похитили остроту восприятия.</SHG_Hemomancer_StealPerceptivenessDebuff.description>
+    <SHG_Hemomancer_StealDefense.label>кража защиты</SHG_Hemomancer_StealDefense.label>
+    <SHG_Hemomancer_StealDefense.description>Персонаж присвоил себе естественную броню другого существа.\n\nЕсли у самого персонажа нет естественной брони, усиления он не получит.</SHG_Hemomancer_StealDefense.description>
+    <SHG_Hemomancer_StealDefenseDebuff.label>метка кражи защиты</SHG_Hemomancer_StealDefenseDebuff.label>
+    <SHG_Hemomancer_StealDefenseDebuff.description>У персонажа временно похитили естественную броню.</SHG_Hemomancer_StealDefenseDebuff.description>
+    <SHG_Hemomancer_StealStrength.label>кража силы</SHG_Hemomancer_StealStrength.label>
+    <SHG_Hemomancer_StealStrength.description>Персонаж присвоил себе силу другого существа.</SHG_Hemomancer_StealStrength.description>
+    <SHG_Hemomancer_StealStrengthDebuff.label>метка кражи силы</SHG_Hemomancer_StealStrengthDebuff.label>
+    <SHG_Hemomancer_StealStrengthDebuff.description>У персонажа временно похитили силу.</SHG_Hemomancer_StealStrengthDebuff.description>
+    <SHG_Hemomancer_MarkForDeath.label>метка смерти</SHG_Hemomancer_MarkForDeath.label>
+    <SHG_Hemomancer_MarkForDeath.description>Жнец пометил персонажа на смерть. Если через 5 часов персонаж будет жив, обречённость сменится непокорностью. Одноразовая способность «Бросить вызов смерти» позволит исцелить большинство физических травм, включая кровопотерю.</SHG_Hemomancer_MarkForDeath.description>
+    <SHG_Hemomancer_MarkForDeath.stages.0.label>непокорность</SHG_Hemomancer_MarkForDeath.stages.0.label>
+    <SHG_Hemomancer_MarkForDeath.stages.1.label>обречённость</SHG_Hemomancer_MarkForDeath.stages.1.label>
+</LanguageData>

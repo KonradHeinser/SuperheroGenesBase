@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_EverGrowingPower.label>неуклонный рост силы</SHG_EverGrowingPower.label>
+    <SHG_EverGrowingPower.description>Каждый полученный удар делает персонажа выносливее, а каждый убитый человекоподобный враг — смертоноснее.</SHG_EverGrowingPower.description>
+    <SHG_EverGrowingPower.comps.0.prependString>Прочность: </SHG_EverGrowingPower.comps.0.prependString>
+    <SHG_Forcefield.label>силовое поле</SHG_Forcefield.label>
+    <SHG_Forcefield.description>Вокруг персонажа непрерывно создаётся силовое поле, защищающее его от урона.</SHG_Forcefield.description>
+    <SHG_Forcefield.comps.0.gizmoTip>Постоянное силовое поле защищает персонажа от большинства угроз.</SHG_Forcefield.comps.0.gizmoTip>
+</LanguageData>

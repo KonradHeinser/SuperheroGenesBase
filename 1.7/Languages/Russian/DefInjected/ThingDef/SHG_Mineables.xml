@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_MineableWood.label>сверхплотная древесина</SHG_MineableWood.label>
+    <SHG_MineableWood.description>Столб из сверхплотной древесины, в одно мгновение созданный сверхчеловеком. Древесина так плотно спрессована, что разобрать столб сможет только шахтёр.</SHG_MineableWood.description>
+    <SHG_Sandstone.description>Столб из цельного камня, прежде залегавшего глубоко под землёй. Сверхчеловек спрессовал его и поднял на поверхность.\n\nВ отличие от обычной породы, этот камень всегда даёт 9 глыб, но его нельзя сгладить, превратив в стену.</SHG_Sandstone.description>
+    <SHG_Sandstone.label>спрессованный песчаник</SHG_Sandstone.label>
+    <SHG_Granite.description>Столб из цельного камня, прежде залегавшего глубоко под землёй. Сверхчеловек спрессовал его и поднял на поверхность.\n\nВ отличие от обычной породы, этот камень всегда даёт 9 глыб, но его нельзя сгладить, превратив в стену.</SHG_Granite.description>
+    <SHG_Granite.label>спрессованный гранит</SHG_Granite.label>
+    <SHG_Limestone.description>Столб из цельного камня, прежде залегавшего глубоко под землёй. Сверхчеловек спрессовал его и поднял на поверхность.\n\nВ отличие от обычной породы, этот камень всегда даёт 9 глыб, но его нельзя сгладить, превратив в стену.</SHG_Limestone.description>
+    <SHG_Limestone.label>спрессованный известняк</SHG_Limestone.label>
+    <SHG_Slate.description>Столб из цельного камня, прежде залегавшего глубоко под землёй. Сверхчеловек спрессовал его и поднял на поверхность.\n\nВ отличие от обычной породы, этот камень всегда даёт 9 глыб, но его нельзя сгладить, превратив в стену.</SHG_Slate.description>
+    <SHG_Slate.label>спрессованный сланец</SHG_Slate.label>
+    <SHG_Marble.description>Столб из цельного камня, прежде залегавшего глубоко под землёй. Сверхчеловек спрессовал его и поднял на поверхность.\n\nВ отличие от обычной породы, этот камень всегда даёт 9 глыб, но его нельзя сгладить, превратив в стену.</SHG_Marble.description>
+    <SHG_Marble.label>спрессованный мрамор</SHG_Marble.label>
+    <SHG_MineableSteel.label>сверхплотная сталь</SHG_MineableSteel.label>
+    <SHG_MineableSteel.description>Столб из глубин земли, состоящий в основном из стали.</SHG_MineableSteel.description>
+    <SHG_MineableSilver.label>сверхплотное серебро</SHG_MineableSilver.label>
+    <SHG_MineableSilver.description>Столб из глубин земли, состоящий в основном из серебра.</SHG_MineableSilver.description>
+    <SHG_MineableGold.label>сверхплотное золото</SHG_MineableGold.label>
+    <SHG_MineableGold.description>Столб из глубин земли, состоящий в основном из золота.</SHG_MineableGold.description>
+    <SHG_MineableUranium.label>сверхплотная урановая руда</SHG_MineableUranium.label>
+    <SHG_MineableUranium.description>Столб из глубин земли, состоящий в основном из урана.</SHG_MineableUranium.description>
+    <SHG_MineablePlasteel.label>сверхплотная пласталь</SHG_MineablePlasteel.label>
+    <SHG_MineablePlasteel.description>Столб, состоящий в основном из пластали, давным-давно погребённой глубоко под землёй.</SHG_MineablePlasteel.description>
+    <SHG_MineableJade.label>сверхплотный нефрит</SHG_MineableJade.label>
+    <SHG_MineableJade.description>Столб из глубин земли, состоящий в основном из нефрита.</SHG_MineableJade.description>
+    <SHG_MineableComponentsIndustrial.label>сверхплотные механизмы</SHG_MineableComponentsIndustrial.label>
+    <SHG_MineableComponentsIndustrial.description>Столб из пустой породы со множеством компонентов, давным-давно погребённых глубоко под землёй.</SHG_MineableComponentsIndustrial.description>
+    <SHG_MineableComponentsSpacer.label>сверхплотные космические механизмы</SHG_MineableComponentsSpacer.label>
+    <SHG_MineableComponentsSpacer.description>Столб из пустой породы с несколькими продвинутыми компонентами, давным-давно оказавшимися глубоко под землёй.</SHG_MineableComponentsSpacer.description>
+</LanguageData>

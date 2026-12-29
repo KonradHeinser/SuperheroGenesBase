@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Fortress.label>крепость</SHG_Fortress.label>
+    <SHG_Fortress.description>Укрепить защиту, чтобы выдержать большинство атак. Эффект постепенно ослабевает. Когда он иссякнет, персонаж на время лишится преимуществ сверхпрочности и бонусов к прочности от базового гена супергероя.</SHG_Fortress.description>
+    <SHG_BeelzebubAbsorb.label>Вельзевул</SHG_BeelzebubAbsorb.label>
+    <SHG_BeelzebubAbsorb.description>Поглотить мёртвое тело и немного продвинуться в соответствующем направлении непрерывной эволюции. Голод это не утолит.</SHG_BeelzebubAbsorb.description>
+    <SHG_Regenerator.label>сверхрегенерация</SHG_Regenerator.label>
+    <SHG_Regenerator.description>Активировать регенерацию, чтобы раны заживали невероятно быстро. Через пару часов эффект начнёт постепенно ослабевать. Когда он иссякнет, персонаж на время лишится преимуществ сверхбыстрого заживления и бонусов к заживлению от базового гена супергероя.</SHG_Regenerator.description>
+    <SHG_HackMech.verbProperties.label>ак-ак-ак</SHG_HackMech.verbProperties.label>
+    <SHG_HackMech.label>взломать механоида</SHG_HackMech.label>
+    <SHG_HackMech.description>Взломать механоида, чтобы он несколько часов сражался на стороне колонии. Сверхчеловек на несколько дней потеряет сознание.</SHG_HackMech.description>
+    <SHG_Portent.label>предвидение</SHG_Portent.label>
+    <SHG_Portent.description>Обострить чувства, чтобы предугадывать действия окружающих. Это позволяет отразить почти любую атаку, но требует большой сосредоточенности. Эффект постепенно ослабевает. Когда он иссякнет, персонаж на время лишится преимуществ сверхвосприятия и бонусов к восприятию от базового гена супергероя.</SHG_Portent.description>
+    <SHG_Beguile.verbProperties.label>дурман</SHG_Beguile.verbProperties.label>
+    <SHG_Beguile.label>одурманить</SHG_Beguile.label>
+    <SHG_Beguile.description>Одурманить персонажа, чтобы он несколько часов сражался на стороне колонии. Цель впадёт в буйство примерно на 4 часа. Сверхчеловек на время лишится преимуществ сверхъестественного обаяния и бонусов к убеждению от базового гена супергероя.</SHG_Beguile.description>
+    <SHG_Snapshot.label>стрельба навскидку</SHG_Snapshot.label>
+    <SHG_Snapshot.description>На несколько часов доверить стрельбу подсознанию. Промахнуться станет почти невозможно, а промежутки между выстрелами значительно сократятся. Эффект постепенно ослабевает. Когда он иссякнет, персонаж на время лишится преимуществ сверхточности и бонусов к точности от базового гена супергероя.</SHG_Snapshot.description>
+    <SHG_Sprinter.label>спринтер</SHG_Sprinter.label>
+    <SHG_Sprinter.description>Заставить тело двигаться вопреки законам физики. На 4 часа сверхчеловек получит невероятно мощные усиления, которые будут постепенно ослабевать. Когда они иссякнут, он примерно на 10 дней впадёт в кому, чтобы оправиться от чудовищной нагрузки.</SHG_Sprinter.description>
+    <SHG_TitanStrength.label>сила титана</SHG_TitanStrength.label>
+    <SHG_TitanStrength.description>На два часа колоссально увеличить урон в ближнем бою. Эффект постепенно ослабевает. Когда он иссякнет, персонаж на время лишится преимуществ сверхсилы и бонусов к силе от базового гена супергероя.</SHG_TitanStrength.description>
+</LanguageData>

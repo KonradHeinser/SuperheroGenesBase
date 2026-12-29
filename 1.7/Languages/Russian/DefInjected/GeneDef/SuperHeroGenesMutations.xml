@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_DoubleHearted.label>два сердца</SHG_DoubleHearted.label>
+    <SHG_DoubleHearted.description>В груди сверхлюдей с этим геном бьётся второе сердце. Раз в 15 дней оно позволяет им мгновенно воскреснуть после смертельного удара.</SHG_DoubleHearted.description>
+    <SHG_DoubleHearted.customEffectDescriptions.0>Добавляет состояние «Второе сердце». Бонус к кровообращению составляет +100%, а показатель дыхания умножается на 0,7.</SHG_DoubleHearted.customEffectDescriptions.0>
+    <SHG_SuperPsychicPotential.label>сверхпсихочувствительность</SHG_SuperPsychicPotential.label>
+    <SHG_SuperPsychicPotential.description>Сверхлюди с этим геном исключительно чувствительны ко всем психическим явлениям, как благотворным, так и пагубным.</SHG_SuperPsychicPotential.description>
+    <SHG_SuperDenseBones.label>сверхплотные кости</SHG_SuperDenseBones.label>
+    <SHG_SuperDenseBones.description>Кости сверхлюдей с этим геном почти невозможно сломать. Это помогает выдерживать удары, но сковывает движения.</SHG_SuperDenseBones.description>
+    <SHG_Blindsight.label>слепое зрение</SHG_Blindsight.label>
+    <SHG_Blindsight.description>Сверхлюди с этим геном навсегда лишены зрения, зато у них гораздо острее слух и они лучше владеют своим телом.</SHG_Blindsight.description>
+    <SHG_GhostlyPresence.label>призрачное присутствие</SHG_GhostlyPresence.label>
+    <SHG_GhostlyPresence.description>Сверхлюдей с этим геном почему-то всегда трудно заметить, хотят они того или нет.</SHG_GhostlyPresence.description>
+    <SHG_Prey.label>добыча</SHG_Prey.label>
+    <SHG_Prey.description>Сверхлюди с этим геном инстинктивно боятся сражений. Их тела устроены так, чтобы извлечь из этого страха максимум пользы.</SHG_Prey.description>
+    <SHG_Predator.label>хищник</SHG_Predator.label>
+    <SHG_Predator.description>Врождённая страсть к охоте и убийству делает сверхлюдей с этим геном превосходными бойцами, но никудышными друзьями.</SHG_Predator.description>
+    <SHG_AdrenalineJunkie.label>жажда адреналина</SHG_AdrenalineJunkie.label>
+    <SHG_AdrenalineJunkie.description>Сверхлюди с этим геном обожают испытывать себя. Ради остроты ощущений они в драке зачастую даже не пытаются уклоняться от ударов.</SHG_AdrenalineJunkie.description>
+    <SHG_Berserker.label>берсерк</SHG_Berserker.label>
+    <SHG_Berserker.description>Сверхлюди с этим геном постоянно слышат зов насилия. Стоит им поддаться, как они начинают раздавать удары и не останавливаются, пока не выбьются из сил.</SHG_Berserker.description>
+    <SHG_MadGenius.label>безумный гений</SHG_MadGenius.label>
+    <SHG_MadGenius.description>Сверхлюди с этим геном настолько умны, что в конце концов отдаляются от всех окружающих.</SHG_MadGenius.description>
+    <SHG_Technophile.label>технофил</SHG_Technophile.label>
+    <SHG_Technophile.description>Любовь сверхлюдей с этим геном к технике и передовым разработкам перерастает в одержимость.</SHG_Technophile.description>
+    <SHG_Naturalist.label>натуралист</SHG_Naturalist.label>
+    <SHG_Naturalist.description>Сверхлюди с этим геном любят природу и чувствуют себя не в своей тарелке за любой работой, которая с ней не связана.</SHG_Naturalist.description>
+    <SHG_HALK.label>ХАЛК</SHG_HALK.label>
+    <SHG_HALK.description>Сверхлюди с этим геном исключительно умны, но в бою превращаются в крайне опасные машины для убийства.</SHG_HALK.description>
+    <SHG_HALK.customEffectDescriptions.0>Вне боевого режима персонаж очень слаб и очень умён.</SHG_HALK.customEffectDescriptions.0>
+    <SHG_HALK.customEffectDescriptions.1>В боевом режиме превосходно стреляет и сражается врукопашную.</SHG_HALK.customEffectDescriptions.1>
+    <SHG_HALK.customEffectDescriptions.2>При буйном нервном срыве, возможно, придётся помолиться своему божеству. И на всякий случай ещё парочке.</SHG_HALK.customEffectDescriptions.2>
+    <SHG_HALK.customEffectDescriptions.3>Из-за этого гена остальные гены персонажа «постоянно мутируют», поэтому со многими из них он плохо сочетается. Если выберете его, советую отказаться от генов предрасположенности к умственному труду, ближнему бою, стрельбе и общению. С генами урона в ближнем бою и красоты тоже могут возникнуть проблемы.</SHG_HALK.customEffectDescriptions.3>
+    <SHG_UncontrollableMindReading.label>неконтролируемое чтение мыслей</SHG_UncontrollableMindReading.label>
+    <SHG_UncontrollableMindReading.description>В компании у сверхлюдей с этим геном портится настроение, ведь им поневоле приходится читать поверхностные мысли всех окружающих.</SHG_UncontrollableMindReading.description>
+</LanguageData>

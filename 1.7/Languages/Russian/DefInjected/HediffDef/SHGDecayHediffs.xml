@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_CellularDestabilization.label>дестабилизация клеток</SHG_Radiomancer_CellularDestabilization.label>
+    <SHG_Radiomancer_CellularDestabilization.description>Собственные клетки персонажа обратились против него. Раны заживают медленнее, а организм хуже сопротивляется инфекциям. Из-за пронизывающей тело радиоактивной энергии велик риск развития карциномы.</SHG_Radiomancer_CellularDestabilization.description>
+    <SHG_Radiomancer_DrainEnergy_Debuff.label>вытягивание энергии</SHG_Radiomancer_DrainEnergy_Debuff.label>
+    <SHG_Radiomancer_DrainEnergy_Debuff.description>Радиомант вытягивает из персонажа энергию. Если радиомант погибнет, эффект исчезнет.</SHG_Radiomancer_DrainEnergy_Debuff.description>
+    <SHG_Radiomancer_DrainEnergy.label>вытягивание энергии</SHG_Radiomancer_DrainEnergy.label>
+    <SHG_Radiomancer_DrainEnergy.description>Персонаж вытягивает энергию из другого существа. Если оно погибнет, пополнять запас радиации таким способом больше не удастся.</SHG_Radiomancer_DrainEnergy.description>
+    <SHG_Radiomancer_WeakenSkin_Debuff.label>ослабление кожи</SHG_Radiomancer_WeakenSkin_Debuff.label>
+    <SHG_Radiomancer_WeakenSkin_Debuff.description>Радиомант ослабляет кожу персонажа. Естественная броня защищает хуже, а урон от всех источников растёт. Если радиомант погибнет, эффект исчезнет.</SHG_Radiomancer_WeakenSkin_Debuff.description>
+    <SHG_Radiomancer_WeakenSkin.label>ослабление кожи</SHG_Radiomancer_WeakenSkin.label>
+    <SHG_Radiomancer_WeakenSkin.description>Персонаж превращает жизненную энергию другого существа в радиоактивную. После гибели этого существа приток радиации от него прекратится.</SHG_Radiomancer_WeakenSkin.description>
+    <SHG_Radiomancer_SapStrength_Debuff.label>истощение сил</SHG_Radiomancer_SapStrength_Debuff.label>
+    <SHG_Radiomancer_SapStrength_Debuff.description>Под воздействием радиоманта тело персонажа стало вялым. Если радиомант погибнет, эффект исчезнет.</SHG_Radiomancer_SapStrength_Debuff.description>
+    <SHG_Radiomancer_SapStrength.label>истощение сил</SHG_Radiomancer_SapStrength.label>
+    <SHG_Radiomancer_SapStrength.description>Персонаж превращает часть жизненной энергии другого существа в радиоактивную. После гибели этого существа приток радиации от него прекратится.</SHG_Radiomancer_SapStrength.description>
+    <SHG_Radiomancer_DrainLife_Debuff.label>вытягивание жизни</SHG_Radiomancer_DrainLife_Debuff.label>
+    <SHG_Radiomancer_DrainLife_Debuff.description>Из-за воздействия радиоманта раны персонажа плохо заживают. Если радиомант погибнет, эффект исчезнет.</SHG_Radiomancer_DrainLife_Debuff.description>
+    <SHG_Radiomancer_DrainLife.label>вытягивание жизни</SHG_Radiomancer_DrainLife.label>
+    <SHG_Radiomancer_DrainLife.description>Персонаж превращает часть жизненной энергии другого существа в радиоактивную. После гибели этого существа приток радиации от него прекратится.</SHG_Radiomancer_DrainLife.description>
+    <SHG_Radiomancer_SlowSynapses_Debuff.label>замедление синапсов</SHG_Radiomancer_SlowSynapses_Debuff.label>
+    <SHG_Radiomancer_SlowSynapses_Debuff.description>Под воздействием радиоманта мысли персонажа текут медленно. Если радиомант погибнет, эффект исчезнет.</SHG_Radiomancer_SlowSynapses_Debuff.description>
+    <SHG_Radiomancer_SlowSynapses.label>замедление синапсов</SHG_Radiomancer_SlowSynapses.label>
+    <SHG_Radiomancer_SlowSynapses.description>Персонаж вытягивает энергию из другого существа. Если оно погибнет, пополнять запас радиации таким способом больше не удастся.</SHG_Radiomancer_SlowSynapses.description>
+    <SHG_Radiomancer_RapidAging.label>стремительное старение</SHG_Radiomancer_RapidAging.label>
+    <SHG_Radiomancer_RapidAging.description>Персонаж стремительно стареет.</SHG_Radiomancer_RapidAging.description>
+    <SHG_Radiomancer_DangerousAura.label>опасная аура</SHG_Radiomancer_DangerousAura.label>
+    <SHG_Radiomancer_DangerousAura.description>Персонаж создаёт вокруг себя поле радиоактивной энергии, крайне опасное для всех, кроме радиомантов. Персонажам, не подверженным старению, не грозит карцинома, но остальные штрафы сохраняются.</SHG_Radiomancer_DangerousAura.description>
+    <SHG_Radiomancer_DangerousAura_Debuff.label>опасная аура</SHG_Radiomancer_DangerousAura_Debuff.label>
+    <SHG_Radiomancer_DangerousAura_Debuff.description>Радиомант поблизости облучает тело персонажа. Эффект суммируется с дестабилизацией клеток.</SHG_Radiomancer_DangerousAura_Debuff.description>
+</LanguageData>

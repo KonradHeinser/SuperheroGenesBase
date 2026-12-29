@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Archetypes_Hemomancer.label>гемомант</SHG_Archetypes_Hemomancer.label>
+    <SHG_Archetypes_Hemomancer.description>Вопреки распространённому мнению, гемоманты обязаны своими способностями мутации гена гемогеничности, а вовсе не тому, что они супергерои.\n\nДля этого гена требуется ген гемогеничности, а не ген супергероя.</SHG_Archetypes_Hemomancer.description>
+    <SHG_Archetypes_Hemomancer.resourceLabel>гемоген</SHG_Archetypes_Hemomancer.resourceLabel>
+    <SHG_Archetypes_Hemomancer.customEffectDescriptions.0>При употреблении гемоген-пакета носитель может получить новый ген гемомантии. Чем больше у него таких генов, тем ниже вероятность получить ещё один.</SHG_Archetypes_Hemomancer.customEffectDescriptions.0>
+    <SHG_Archetypes_Hemomancer.customEffectDescriptions.1>Если полученная таким способом способность или эффект зависит от мастерства гемомантии, а гена, дающего это мастерство, у носителя нет, сразу воспользоваться приобретением не получится.</SHG_Archetypes_Hemomancer.customEffectDescriptions.1>
+    <SHG_Archetypes_Hemomancer.customEffectDescriptions.2>Необходим для всех направлений гемомантии.</SHG_Archetypes_Hemomancer.customEffectDescriptions.2>
+    <SHG_Archetypes_Radiomancer.label>радиомант</SHG_Archetypes_Radiomancer.label>
+    <SHG_Archetypes_Radiomancer.description>Радиоманты творят чудеса, управляя энергией собственного тела и окружающего воздуха. В отличие от псиоников и гемомантов, они имеют дело с энергией в чистом виде. Это позволяет им получать радиоактивную энергию из самых разных источников, хотя запасать её впрок они могут лишь понемногу.</SHG_Archetypes_Radiomancer.description>
+    <SHG_Archetypes_Radiomancer.resourceDescription>Особая форма радиации, которую некоторые супергерои могут вырабатывать и рассеивать за счёт энергетических реакций в собственном теле.</SHG_Archetypes_Radiomancer.resourceDescription>
+    <SHG_Archetypes_Radiomancer.resourceLabel>радиация</SHG_Archetypes_Radiomancer.resourceLabel>
+    <SHG_Archetypes_Radiomancer.customEffectDescriptions.0>Даёт особый ресурс — радиацию.</SHG_Archetypes_Radiomancer.customEffectDescriptions.0>
+    <SHG_Archetypes_Radiomancer.customEffectDescriptions.1>Запас этого ресурса пополняется и расходуется только при применении способностей.</SHG_Archetypes_Radiomancer.customEffectDescriptions.1>
+    <SHG_Archetypes_Radiomancer.customEffectDescriptions.2>Даёт способность «Сбор энергии», если у радиоманта нет ни гена «Биореактор», ни гена «Солнечная подзарядка».</SHG_Archetypes_Radiomancer.customEffectDescriptions.2>
+    <SHG_Archetypes_Radiomancer.customEffectDescriptions.3>Даёт способность «Рассеивание энергии», если у радиоманта нет ни гена «Сгущение радиации», ни гена «Перенаправление энергии».</SHG_Archetypes_Radiomancer.customEffectDescriptions.3>
+    <SHG_Archetypes_Electromancer.label>электромант</SHG_Archetypes_Electromancer.label>
+    <SHG_Archetypes_Electromancer.description>Электроманты превращают электричество в оружие — от электромагнитных импульсов, выводящих из строя электронику, до молний, поджаривающих плоть.</SHG_Archetypes_Electromancer.description>
+    <SHG_Archetypes_Petrimancer.label>петромант</SHG_Archetypes_Petrimancer.label>
+    <SHG_Archetypes_Petrimancer.description>Петроманты умеют обращать врагов в камень и незаменимы в колониях, где многое держится на труде многочисленных заключённых или рабов.</SHG_Archetypes_Petrimancer.description>
+    <SHG_Archetypes_Pyromancer.label>пиромант</SHG_Archetypes_Pyromancer.label>
+    <SHG_Archetypes_Pyromancer.description>Пироманты мастерски испепеляют всё вокруг. Чтобы их остановить, обычно требуется очень, очень хорошая огнезащита.</SHG_Archetypes_Pyromancer.description>
+    <SHG_Archetypes_Cryomancer.label>криомант</SHG_Archetypes_Cryomancer.label>
+    <SHG_Archetypes_Cryomancer.description>Криоманты умеют выводить противников из строя, нанося им тяжёлые обморожения.</SHG_Archetypes_Cryomancer.description>
+    <SHG_Archetypes_Caustimancer.label>каустимант</SHG_Archetypes_Caustimancer.label>
+    <SHG_Archetypes_Caustimancer.description>Каустиманты обожают швыряться кислотой. После драки их частенько перестают пускать в бар — вы бы видели, что они там оставляют.</SHG_Archetypes_Caustimancer.description>
+    <SHG_Archetypes_Toximancer.label>токсимант</SHG_Archetypes_Toximancer.label>
+    <SHG_Archetypes_Toximancer.description>На поле боя токсиманты чаще оказывают поддержку. Их взрывы сами по себе редко кого убивают, зато отлично вынуждают врагов искать новое укрытие.</SHG_Archetypes_Toximancer.description>
+    <SHG_Archetypes_Hydromancer.label>гидромант</SHG_Archetypes_Hydromancer.label>
+    <SHG_Archetypes_Hydromancer.description>Гидроманты бьют струями воды под таким напором, что могут и пожар потушить, и врага прихлопнуть.</SHG_Archetypes_Hydromancer.description>
+    <SHG_Archetypes_Pugilist.label>кулачный боец</SHG_Archetypes_Pugilist.label>
+    <SHG_Archetypes_Pugilist.description>Как только не называли кулачных бойцов в разные времена — и боксёрами, и драчунами, и мастерами боевых искусств. Обычно они больше полагаются на снаряжение и выучку, чем на силы своего архетипа.</SHG_Archetypes_Pugilist.description>
+    <SHG_Archetypes_Medic.label>медик</SHG_Archetypes_Medic.label>
+    <SHG_Archetypes_Medic.description>Медику всегда найдётся кого подлатать, в каком полевом лазарете подежурить и кого вытащить с того света.</SHG_Archetypes_Medic.description>
+    <SHG_Archetypes_LifeBringer.label>дарующий жизнь</SHG_Archetypes_LifeBringer.label>
+    <SHG_Archetypes_LifeBringer.description>Само существование дарующих жизнь противоречит здравому смыслу и естественному порядку вещей. У тех, кто находится под их опекой, раны затягиваются вмиг, а смерть становится мелкой неприятностью.</SHG_Archetypes_LifeBringer.description>
+    <SHG_Archetypes_Druid.label>друид</SHG_Archetypes_Druid.label>
+    <SHG_Archetypes_Druid.description>Многие верят, что друиды стремятся жить в равновесии с природой и следят, чтобы никто его не нарушал. За это их и прозвали друидами. Когда на людей ополчились их собственные животные, вера в это только окрепла.</SHG_Archetypes_Druid.description>
+    <SHG_Archetypes_Skirmisher.label>застрельщик</SHG_Archetypes_Skirmisher.label>
+    <SHG_Archetypes_Skirmisher.description>Застрельщики сражаются на передовой. А попробуйте-ка их там прижать.</SHG_Archetypes_Skirmisher.description>
+    <SHG_Archetypes_Analyzer.label>аналитик</SHG_Archetypes_Analyzer.label>
+    <SHG_Archetypes_Analyzer.description>Аналитики замечают мельчайшие подробности всего, что их окружает, и благодаря этому поражают врагов с невероятной точностью.</SHG_Archetypes_Analyzer.description>
+    <SHG_Archetypes_Porter.label>переносчик</SHG_Archetypes_Porter.label>
+    <SHG_Archetypes_Porter.description>Переносчики без труда перемещают с места на место множество людей и грузов. В самом бою от них обычно мало толку, зато их высоко ценят в любой армии и любой банде налётчиков. Ещё бы, ведь стоит им захотеть, и они перенесут куда угодно целую армию.</SHG_Archetypes_Porter.description>
+    <SHG_Archetypes_Hacker.label>хакер</SHG_Archetypes_Hacker.label>
+    <SHG_Archetypes_Hacker.description>Хакеры особенно хороши в бою с механоидами. И дело даже не в том, сколько всего они сами могут разнести, а в том, сколько всего разнесут механоиды, когда хакер взломает сильнейшего из них.</SHG_Archetypes_Hacker.description>
+    <SHG_Archetypes_Antihero.label>антигерой</SHG_Archetypes_Antihero.label>
+    <SHG_Archetypes_Antihero.description>Когда потеряна всякая надежда, когда злодеи бесчинствуют, а земля кишит неуязвимыми чудовищами, на помощь приходит антигерой. Он обращает силу врагов в слабость и хладнокровно рвёт их на части.</SHG_Archetypes_Antihero.description>
+    <SHG_Archetypes_Firefighter.label>пожарный</SHG_Archetypes_Firefighter.label>
+    <SHG_Archetypes_Firefighter.description>Пожарные, как нетрудно догадаться, тушат пожары. Если прижмёт, их способностям найдётся и более жестокое применение. Напор воды в их струях таков, что может оторвать конечность.</SHG_Archetypes_Firefighter.description>
+    <SHG_Archetypes_Stunner.label>сногсшибательная красота</SHG_Archetypes_Stunner.label>
+    <SHG_Archetypes_Stunner.description>Обладатели этого архетипа используют свою нечеловеческую красоту как оружие. Она отвлекает врагов, союзников, а порой и их самих.</SHG_Archetypes_Stunner.description>
+    <SHG_Archetypes_Ninja.label>ниндзя</SHG_Archetypes_Ninja.label>
+    <SHG_Archetypes_Ninja.description>Ниндзя мастерски отводят глаза. Тут дымовая шашка, там ядовитый взрыв — и вот уже враги мечутся вслепую. А когда понимают, что цель ускользнула, бывает слишком поздно.</SHG_Archetypes_Ninja.description>
+    <SHG_Archetypes_Phantom.label>фантом</SHG_Archetypes_Phantom.label>
+    <SHG_Archetypes_Phantom.description>Фантомы — искусные убийцы. Они без помех минуют любые минные поля и баррикады и умеют маскироваться в любой обстановке. Когда невидимость спадает, остановить их проще, но к тому времени уже может быть поздно.</SHG_Archetypes_Phantom.description>
+    <SHG_Archetypes_Phantom.customEffectDescriptions.0>Сверхчеловек всегда парит хотя бы немного над землёй.</SHG_Archetypes_Phantom.customEffectDescriptions.0>
+    <SHG_Archetypes_Biomancer.label>биомант</SHG_Archetypes_Biomancer.label>
+    <SHG_Archetypes_Biomancer.description>Биоманты создают растения словно из ничего. Обычно это деревья и экзотические растения, способные выжить даже в совершенно неподходящих для них условиях.</SHG_Archetypes_Biomancer.description>
+    <SHG_Archetypes_Farmer.label>земледелец</SHG_Archetypes_Farmer.label>
+    <SHG_Archetypes_Farmer.description>В развитых мирах земледельцев часто недооценивают. А ведь их способность выращивать богатый урожай даже на голом камне не раз спасала бедствующие колонии и племена.</SHG_Archetypes_Farmer.description>
+    <SHG_Archetypes_Chemist.label>химик</SHG_Archetypes_Chemist.label>
+    <SHG_Archetypes_Chemist.description>Дайте химику немного времени и оборудования, и он без труда наладит бесперебойное производство самых разных препаратов, от жизненно важных лекарств из лечебного корня до сильнодействующих наркотиков из психолиста.</SHG_Archetypes_Chemist.description>
+    <SHG_Archetypes_Geomancer.label>геомант</SHG_Archetypes_Geomancer.label>
+    <SHG_Archetypes_Geomancer.description>В отличие от большинства сверхлюдей, повелевающих землёй, геоманты с трудом управляют чем-либо, кроме обычного камня. Зато долгие тренировки научили их перемещать породу с такой точностью, что на месте остаются одни ценные ресурсы.</SHG_Archetypes_Geomancer.description>
+    <SHG_Archetypes_Ferromancer.label>ферромант</SHG_Archetypes_Ferromancer.label>
+    <SHG_Archetypes_Ferromancer.description>Ферроманты умеют поднимать на поверхность огромные массы металла из глубин земли. Благодаря врождённой власти над металлом они могут выжать максимум из любого месторождения.</SHG_Archetypes_Ferromancer.description>
+    <SHG_Archetypes_Midas.label>Мидас</SHG_Archetypes_Midas.label>
+    <SHG_Archetypes_Midas.description>Мидас, конечно, не умеет превращать вещи в золото, но сколотить состояние ему нетрудно. Он притягивает к себе драгоценные залежи из земных глубин, а разбивать глыбы обычно поручает кому-нибудь другому за пару безделушек.</SHG_Archetypes_Midas.description>
+    <SHG_DormantSuper.label>спящий сверхчеловек</SHG_DormantSuper.label>
+    <SHG_DormantSuper.description>У кого-то из предков этого сверхчеловека появился ген супергероя, но так и не активировался. Скорее всего, сам носитель уже не станет настоящим сверхчеловеком, зато кто-нибудь из его детей может внезапно превзойти всех предков.\n\nЕсли моды не меняют наследование, шанс унаследовать ген от одного родителя составляет 50%, а если ген есть у обоих — 100%. Если система наследования генов не подведёт, шансы ребёнка стать настоящим сверхчеловеком таковы.\n\nГен есть у обоих: 50% — сверхчеловек, 50% — спящий\nГен есть у одного: 25% — сверхчеловек, 25% — спящий, 25% — оба гена утрачены, 25% — полное разочарование</SHG_DormantSuper.description>
+</LanguageData>

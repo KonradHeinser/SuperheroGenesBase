@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_CellularDestabilization.label>дестабилизация клеток</SHG_Radiomancer_CellularDestabilization.label>
+    <SHG_Radiomancer_CellularDestabilization.description>Радиоманты с этим геном могут облучить персонажа, вызвав рвоту и ослабив его иммунную систему. Облучение может также вызвать карциному.</SHG_Radiomancer_CellularDestabilization.description>
+    <SHG_Radiomancer_CellularDestabilization.customEffectDescriptions.0>Нельзя применять к радиомантам. У персонажей, не подверженных старению, эта способность не вызывает карциному.</SHG_Radiomancer_CellularDestabilization.customEffectDescriptions.0>
+    <SHG_Radiomancer_DrainEnergy.label>вытягивание энергии</SHG_Radiomancer_DrainEnergy.label>
+    <SHG_Radiomancer_DrainEnergy.description>Радиоманты с этим геном могут установить связь с другим персонажем и вытягивать из него часть энергии, ускоряя восстановление собственного запаса радиации.</SHG_Radiomancer_DrainEnergy.description>
+    <SHG_Radiomancer_DrainEnergy.customEffectDescriptions.0>Восстановление продолжается до гибели цели или окончания действия эффекта.</SHG_Radiomancer_DrainEnergy.customEffectDescriptions.0>
+    <SHG_Radiomancer_DrainEnergy.customEffectDescriptions.1>Не действует на механоидов.</SHG_Radiomancer_DrainEnergy.customEffectDescriptions.1>
+    <SHG_Radiomancer_WeakenSkin.label>ослабление кожи</SHG_Radiomancer_WeakenSkin.label>
+    <SHG_Radiomancer_WeakenSkin.description>Радиоманты с этим геном могут связать себя с другим персонажем и ослабить сцепление клеток его кожи, ускоряя восстановление собственного запаса радиации.</SHG_Radiomancer_WeakenSkin.description>
+    <SHG_Radiomancer_WeakenSkin.customEffectDescriptions.0>Восстановление продолжается до гибели цели или окончания действия эффекта.</SHG_Radiomancer_WeakenSkin.customEffectDescriptions.0>
+    <SHG_Radiomancer_WeakenSkin.customEffectDescriptions.1>Не действует на механоидов.</SHG_Radiomancer_WeakenSkin.customEffectDescriptions.1>
+    <SHG_Radiomancer_SapStrength.label>истощение сил</SHG_Radiomancer_SapStrength.label>
+    <SHG_Radiomancer_SapStrength.description>Радиоманты с этим геном могут установить связь с другим персонажем и лишить его сил, ускоряя восстановление собственного запаса радиации.</SHG_Radiomancer_SapStrength.description>
+    <SHG_Radiomancer_SapStrength.customEffectDescriptions.0>Восстановление продолжается до гибели цели или окончания действия эффекта.</SHG_Radiomancer_SapStrength.customEffectDescriptions.0>
+    <SHG_Radiomancer_SapStrength.customEffectDescriptions.1>Не действует на механоидов.</SHG_Radiomancer_SapStrength.customEffectDescriptions.1>
+    <SHG_Radiomancer_DrainLife.label>вытягивание жизни</SHG_Radiomancer_DrainLife.label>
+    <SHG_Radiomancer_DrainLife.description>Радиоманты с этим геном могут установить связь с другим персонажем и замедлить у него заживление ран и выработку иммунитета, ускоряя восстановление собственного запаса радиации.</SHG_Radiomancer_DrainLife.description>
+    <SHG_Radiomancer_DrainLife.customEffectDescriptions.0>Восстановление продолжается до гибели цели или окончания действия эффекта.</SHG_Radiomancer_DrainLife.customEffectDescriptions.0>
+    <SHG_Radiomancer_DrainLife.customEffectDescriptions.1>Не действует на механоидов.</SHG_Radiomancer_DrainLife.customEffectDescriptions.1>
+    <SHG_Radiomancer_SlowSynapses.label>замедление синапсов</SHG_Radiomancer_SlowSynapses.label>
+    <SHG_Radiomancer_SlowSynapses.description>Радиоманты с этим геном могут установить связь с другим персонажем и перехватывать часть электрических импульсов в его мозгу, ускоряя восстановление собственного запаса радиации.</SHG_Radiomancer_SlowSynapses.description>
+    <SHG_Radiomancer_SlowSynapses.customEffectDescriptions.0>Восстановление продолжается до гибели цели или окончания действия эффекта.</SHG_Radiomancer_SlowSynapses.customEffectDescriptions.0>
+    <SHG_Radiomancer_SlowSynapses.customEffectDescriptions.1>Не действует на механоидов.</SHG_Radiomancer_SlowSynapses.customEffectDescriptions.1>
+    <SHG_Radiomancer_RapidAging.label>ускоренное старение</SHG_Radiomancer_RapidAging.label>
+    <SHG_Radiomancer_RapidAging.description>Радиоманты с этим геном могут направить в тело другого персонажа небольшую дозу радиации. Его клетки начнут стремительно разрушаться, и за час он постареет на целое десятилетие.</SHG_Radiomancer_RapidAging.description>
+    <SHG_Radiomancer_DangerousAura.label>опасная аура</SHG_Radiomancer_DangerousAura.label>
+    <SHG_Radiomancer_DangerousAura.description>Радиоманты с этим геном могут окружить себя радиоактивной аурой, ослабляющей всех, кроме радиомантов. Аура сохраняется до рассеивания и постепенно расходует запас радиации.</SHG_Radiomancer_DangerousAura.description>
+    <SHG_Radiomancer_DangerousAura.customEffectDescriptions.0>Пока аура действует, расходуется радиация.</SHG_Radiomancer_DangerousAura.customEffectDescriptions.0>
+</LanguageData>

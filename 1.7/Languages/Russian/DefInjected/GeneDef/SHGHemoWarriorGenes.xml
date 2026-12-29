@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_Warrior.label>гемовоин</SHG_Hemomancer_Warrior.label>
+    <SHG_Hemomancer_Warrior.description>Гемовоины умеют накладывать на себя одно усиление за другим, чтобы легче переносить удары и расправляться с врагами.</SHG_Hemomancer_Warrior.description>
+    <SHG_Hemomancer_BloodClaws.label>кровавые когти</SHG_Hemomancer_BloodClaws.label>
+    <SHG_Hemomancer_BloodClaws.description>На кистях гемовоинов с этим геном растут когти. Гемовоины могут применять способность, повышающую урон в ближнем бою в зависимости от уровня усиления. Каждое применение повышает уровень на один, вплоть до 6. Каждый день теряется один уровень.\n\nПри потере или замене кисти или всей руки когти на ней исчезнут навсегда, но усиление по-прежнему будет действовать.</SHG_Hemomancer_BloodClaws.description>
+    <SHG_Hemomancer_BloodClaws.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_BloodClaws.customEffectDescriptions.0>
+    <SHG_Hemomancer_BloodArmor.label>кровавая броня</SHG_Hemomancer_BloodArmor.label>
+    <SHG_Hemomancer_BloodArmor.description>Гемовоины с этим геном могут покрыть тело бронёй. Защита от ударов и проникающих повреждений зависит от уровня усиления. Каждое применение повышает уровень на один, вплоть до 6. Каждый день теряется один уровень.</SHG_Hemomancer_BloodArmor.description>
+    <SHG_Hemomancer_BloodArmor.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_BloodArmor.customEffectDescriptions.0>
+    <SHG_Hemomancer_BloodInfusement.label>прилив крови</SHG_Hemomancer_BloodInfusement.label>
+    <SHG_Hemomancer_BloodInfusement.description>Гемовоины с этим геном могут повысить общую скорость работы и замедлить накопление усталости. Сила эффекта зависит от уровня усиления. Каждое применение повышает уровень на один, вплоть до 6. Каждый день теряется один уровень.</SHG_Hemomancer_BloodInfusement.description>
+    <SHG_Hemomancer_BloodInfusement.customEffectDescriptions.0>Скорость работы зависит от мастерства.</SHG_Hemomancer_BloodInfusement.customEffectDescriptions.0>
+    <SHG_Hemomancer_BloodSpear.label>кровавое копьё</SHG_Hemomancer_BloodSpear.label>
+    <SHG_Hemomancer_BloodSpear.description>Гемовоины с этим геном могут метать в цель копья из крови. Они наносят огромный урон существам из плоти и крови, но против бронированных целей обычно гораздо менее эффективны.</SHG_Hemomancer_BloodSpear.description>
+    <SHG_Hemomancer_BloodSpear.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_BloodSpear.customEffectDescriptions.0>
+    <SHG_Hemomancer_Champion.label>чемпион крови</SHG_Hemomancer_Champion.label>
+    <SHG_Hemomancer_Champion.description>Чемпионы крови то и дело заливают кровью всё вокруг. Своей или чужой — им без разницы.</SHG_Hemomancer_Champion.description>
+    <SHG_Hemomancer_HemogenBarrier.label>гемогеновый барьер</SHG_Hemomancer_HemogenBarrier.label>
+    <SHG_Hemomancer_HemogenBarrier.description>Чемпионы крови с этим геном могут создать небольшой щит из гемогена, который не пропускает внутрь никакие снаряды. Людям он не мешает, а вот взрывные снаряды могут сдетонировать при столкновении со щитом. Щит держится около часа.</SHG_Hemomancer_HemogenBarrier.description>
+    <SHG_Hemomancer_EverlastingWar.label>вечная война</SHG_Hemomancer_EverlastingWar.label>
+    <SHG_Hemomancer_EverlastingWar.description>Чемпионы крови с этим геном могут воскресить всех в выбранной области — и союзников, и врагов. Чемпиону не обязательно видеть погибших, но после воскрешения они пару дней не смогут двигаться.</SHG_Hemomancer_EverlastingWar.description>
+    <SHG_Hemomancer_EverlastingWar.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_EverlastingWar.customEffectDescriptions.0>
+    <SHG_Hemomancer_BloodAndDarkness.label>кровь и тьма</SHG_Hemomancer_BloodAndDarkness.label>
+    <SHG_Hemomancer_BloodAndDarkness.description>Чемпионы крови с этим геном могут на час ослепить всех вокруг себя и вдвое ускорить кровотечение из их ран.</SHG_Hemomancer_BloodAndDarkness.description>
+    <SHG_Hemomancer_TrueRegeneration.label>истинная регенерация</SHG_Hemomancer_TrueRegeneration.label>
+    <SHG_Hemomancer_TrueRegeneration.description>Вместо обычного для гемомантов восстановления гемогена чемпионы крови с этим геном получают постоянную регенерацию. Она залечивает обычные раны, а со временем восстанавливает даже утраченные части тела.</SHG_Hemomancer_TrueRegeneration.description>
+    <SHG_Hemomancer_TrueRegeneration.resourceLabel>гемоген</SHG_Hemomancer_TrueRegeneration.resourceLabel>
+</LanguageData>

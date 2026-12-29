@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_FireBolt.label>огненный сгусток</SHG_FireBolt.label>
+    <SHG_FireBolt.description>Создать и метнуть в персонажа сгусток пламени, который подожжёт его.</SHG_FireBolt.description>
+    <SHG_AcidBolt.label>кислотный сгусток</SHG_AcidBolt.label>
+    <SHG_AcidBolt.description>Создать и метнуть сгусток кислоты, разъедающей любого, в кого он попадёт.</SHG_AcidBolt.description>
+    <SHG_LightningBolt.label>разряд молнии</SHG_LightningBolt.label>
+    <SHG_LightningBolt.description>Метнуть молнию, поражающую током всё, во что она попадёт. Разряд слишком разрушителен, чтобы дать эффект ЭМИ.</SHG_LightningBolt.description>
+    <SHG_IceBolt.label>ледяной сгусток</SHG_IceBolt.label>
+    <SHG_IceBolt.description>Создать и метнуть сгусток льда, вызывающий тяжёлое обморожение.</SHG_IceBolt.description>
+    <SHG_ToxBolt.label>ядовитый сгусток</SHG_ToxBolt.label>
+    <SHG_ToxBolt.description>Создать и метнуть сгусток яда, который пронзает цель и вызывает накопление токсинов.</SHG_ToxBolt.description>
+    <SHG_EMPBolt.label>ЭМИ-сгусток</SHG_EMPBolt.label>
+    <SHG_EMPBolt.description>Метнуть электрический заряд, на время выводящий из строя поражённую электронику.</SHG_EMPBolt.description>
+    <SHG_FoamBolt.label>сгусток пены</SHG_FoamBolt.label>
+    <SHG_FoamBolt.description>Метнуть сгусток пены, который потушит горящих персонажей и на время защитит их от огня.\n\nПламя на земле, предметах и трупах он НЕ тушит.</SHG_FoamBolt.description>
+    <SHG_PetrificationBolt.label>окаменяющий сгусток</SHG_PetrificationBolt.label>
+    <SHG_PetrificationBolt.description>Метнуть заряженный камень. Его частицы разнесутся с кровью по телу цели и постепенно обратят её в камень.\n\nОкаменение не убивает и со временем проходит. Оно пригодится прежде всего для обездвиживания тех, кого вы хотите взять в плен.</SHG_PetrificationBolt.description>
+    <SHG_WaterBolt.label>струя воды</SHG_WaterBolt.label>
+    <SHG_WaterBolt.description>Ударить струёй воды под давлением. Она рассечёт кожу и оставит на ране странное вещество. Оно неприятно на ощупь, но покрывает тело тонким защитным слоем, подобно огнетушащей пене.</SHG_WaterBolt.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <UnsuperDurability.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperDurability.description>
+    <UnsuperDurability.label>обычная прочность</UnsuperDurability.label>
+    <UnsuperHealing.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperHealing.description>
+    <UnsuperHealing.label>обычное заживление</UnsuperHealing.label>
+    <UnsuperIntelligence.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperIntelligence.description>
+    <UnsuperIntelligence.label>обычный интеллект</UnsuperIntelligence.label>
+    <UnsuperPerception.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperPerception.description>
+    <UnsuperPerception.label>обычное восприятие</UnsuperPerception.label>
+    <UnsuperPersuasion.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperPersuasion.description>
+    <UnsuperPersuasion.label>обычное обаяние</UnsuperPersuasion.label>
+    <UnsuperPrecision.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperPrecision.description>
+    <UnsuperPrecision.label>обычная точность</UnsuperPrecision.label>
+    <UnsuperSpeed.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperSpeed.description>
+    <UnsuperSpeed.label>обычная скорость</UnsuperSpeed.label>
+    <UnsuperStrength.description>Сверхлюди с этим геном лишены части преимуществ, которые даёт базовый ген супергероя.</UnsuperStrength.description>
+    <UnsuperStrength.label>обычная сила</UnsuperStrength.label>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Empath.label>псионик-эмпат</SHG_Psionist_Empath.label>
+    <SHG_Psionist_Empath.description>Псионики-эмпаты от рождения умеют применять свои силы, чтобы лучше ладить с окружающими.</SHG_Psionist_Empath.description>
+    <SHG_Psionist_PsionicManipulator.label>псионик-манипулятор</SHG_Psionist_PsionicManipulator.label>
+    <SHG_Psionist_PsionicManipulator.description>Чем выше психочувствительность псионика с этим геном, тем сильнее его социальное влияние.</SHG_Psionist_PsionicManipulator.description>
+    <SHG_Psionist_PsionicTerrorizer.label>псионик-устрашитель</SHG_Psionist_PsionicTerrorizer.label>
+    <SHG_Psionist_PsionicTerrorizer.description>Чем выше психочувствительность псионика с этим геном, тем выше шанс успешного ареста и сила подавления (при включённом дополнении Ideology).</SHG_Psionist_PsionicTerrorizer.description>
+    <SHG_Psionist_PsionicInfluencer.label>псионик-дипломат</SHG_Psionist_PsionicInfluencer.label>
+    <SHG_Psionist_PsionicInfluencer.description>Чем выше психочувствительность псионика с этим геном, тем лучше он ведёт переговоры.</SHG_Psionist_PsionicInfluencer.description>
+    <SHG_Psionist_PsionicMissionary.label>псионик-миссионер</SHG_Psionist_PsionicMissionary.label>
+    <SHG_Psionist_PsionicMissionary.description>Чем выше психочувствительность псионика с этим геном, тем чаще он проповедует свою веру и тем успешнее обращает в неё других.</SHG_Psionist_PsionicMissionary.description>
+    <SHG_Psionist_EmpathPlacater.label>псионик-умиротворитель</SHG_Psionist_EmpathPlacater.label>
+    <SHG_Psionist_EmpathPlacater.description>Псионики-умиротворители способны напрямую воздействовать на окружающих силой мысли.</SHG_Psionist_EmpathPlacater.description>
+    <SHG_Psionist_DropTheirGuard.label>усыпление бдительности</SHG_Psionist_DropTheirGuard.label>
+    <SHG_Psionist_DropTheirGuard.description>Псионики с этим геном могут успокоить человека импульсом психической энергии, чтобы ему было уютнее рядом с умиротворителем.</SHG_Psionist_DropTheirGuard.description>
+    <SHG_Psionist_UniversallyLiked.label>всеобщий любимец</SHG_Psionist_UniversallyLiked.label>
+    <SHG_Psionist_UniversallyLiked.description>К псионикам с этим геном все относятся лучше. Сила эффекта зависит от психочувствительности обоих персонажей.</SHG_Psionist_UniversallyLiked.description>
+    <SHG_Psionist_PsionicSeducer.label>псионик-соблазнитель</SHG_Psionist_PsionicSeducer.label>
+    <SHG_Psionist_PsionicSeducer.description>Псиоников с этим геном постоянно окружает необычная психическая аура, под действием которой другие чаще отвечают на ухаживания взаимностью. Шанс на взаимность зависит от психочувствительности носителя. Психочувствительность того, за кем он ухаживает, тоже учитывается, если она ниже нормы. Психически глухие персонажи испытывают к умиротворителю необъяснимое отвращение, так что роман с ними невозможен.</SHG_Psionist_PsionicSeducer.description>
+    <SHG_Psionist_PsionicBond.label>псионическая связь</SHG_Psionist_PsionicBond.label>
+    <SHG_Psionist_PsionicBond.description>Псионики с этим геном могут установить псионическую связь с другим поселенцем на один квадрум.</SHG_Psionist_PsionicBond.description>
+    <SHG_Psionist_EmpathUnifier.label>псионик-объединитель</SHG_Psionist_EmpathUnifier.label>
+    <SHG_Psionist_EmpathUnifier.description>Псионики-объединители мастерски сплачивают самые разные группы людей ради общей цели.</SHG_Psionist_EmpathUnifier.description>
+    <SHG_Psionist_BelovedLeader.label>любимый вождь</SHG_Psionist_BelovedLeader.label>
+    <SHG_Psionist_BelovedLeader.description>Псионики с этим геном могут успокоить человека импульсом психической энергии, чтобы ему было уютнее рядом с умиротворителем.</SHG_Psionist_BelovedLeader.description>
+    <SHG_Psionist_UnshakableTeam.label>несокрушимая команда</SHG_Psionist_UnshakableTeam.label>
+    <SHG_Psionist_UnshakableTeam.description>Псионики с этим геном могут создать псионическую сеть. Скорость работы и точность участников меняются в зависимости от их числа.</SHG_Psionist_UnshakableTeam.description>
+    <SHG_Psionist_OneOfAMillion.label>один из миллиона</SHG_Psionist_OneOfAMillion.label>
+    <SHG_Psionist_OneOfAMillion.description>Псионики с этим геном могут на сутки получить усиление, снижающее получаемый урон в зависимости от числа союзников поблизости.</SHG_Psionist_OneOfAMillion.description>
+</LanguageData>

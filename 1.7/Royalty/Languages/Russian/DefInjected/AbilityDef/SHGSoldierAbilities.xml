@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_EmergencyPatch.verbProperties.label>лечение</SHG_Psionist_EmergencyPatch.verbProperties.label>
+    <SHG_Psionist_EmergencyPatch.label>экстренная помощь</SHG_Psionist_EmergencyPatch.label>
+    <SHG_Psionist_EmergencyPatch.description>Затянуть раны солдата-псионика, чтобы остановить кровотечение.</SHG_Psionist_EmergencyPatch.description>
+    <SHG_Psionist_PsionicFlight.label>полёт по миру</SHG_Psionist_PsionicFlight.label>
+    <SHG_Psionist_PsionicFlight.description>С помощью всплеска псионической энергии перелететь в отдалённое место.\n\nПримечание. При выборе некоторых целей открывается меню. Если игра решит, что вы отвели курсор слишком далеко, не выбрав пункт, полёт отменится, а перезарядка останется. Я пока не нашёл способа исправить это без риска сделать ещё хуже, так что не забудьте нажать на нужный пункт, прежде чем двигать курсор дальше.</SHG_Psionist_PsionicFlight.description>
+    <SHG_Psionist_Stasis.label>стазис</SHG_Psionist_Stasis.label>
+    <SHG_Psionist_Stasis.description>На час погрузить цель в стазис, окружив её сферой плотной психической энергии. Сфера остановит все невзрывные снаряды, защитит почти от любых физических атак и будет медленно исцелять персонажа внутри. В стазисе он не может ничего делать, но и потребности в отдыхе и пище не растут.</SHG_Psionist_Stasis.description>
+    <SHG_Psionist_CompelledDuel.label>принуждение к дуэли</SHG_Psionist_CompelledDuel.label>
+    <SHG_Psionist_CompelledDuel.description>Силой мысли заставить далёкую цель попытаться вступить с вами в рукопашную. Враги с низкой психочувствительностью чаще освобождаются от воздействия, не дойдя до псионика-коммандос.</SHG_Psionist_CompelledDuel.description>
+    <SHG_Psionist_Entrench.label>закрепление на позиции</SHG_Psionist_Entrench.label>
+    <SHG_Psionist_Entrench.description>Наполнить тело плотной псионической энергией, лишающей подвижности, но придающей устойчивость и обеспечивающей некоторую защиту.\n\nИз-за особенностей расчёта передвижения подвижность персонажа составит не 0, а 0,15, что бы ни говорилось в описании состояния.</SHG_Psionist_Entrench.description>
+    <SHG_Psionist_PsionicShield.label>псионический щит</SHG_Psionist_PsionicShield.label>
+    <SHG_Psionist_PsionicShield.description>Создать небольшой щит, не пропускающий внутрь никакие снаряды. Людям он не мешает, а вот взрывные снаряды могут сдетонировать при столкновении со щитом. Щит держится около часа.</SHG_Psionist_PsionicShield.description>
+</LanguageData>

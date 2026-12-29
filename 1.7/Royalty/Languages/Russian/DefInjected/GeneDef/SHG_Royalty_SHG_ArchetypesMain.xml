@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Archetypes_Psionist.label>псионик</SHG_Archetypes_Psionist.label>
+    <SHG_Archetypes_Psionist.description>У псиоников есть врождённая связь с психическими полями, которыми пользуются многие представители знати. Благодаря ей они управляют психической энергией куда искуснее, чем вообще полагается человеку.\n\nС модом VPE возможны странности. Почти всё работает, но и этот ген, и ген солдата-псионика повышают психочувствительность, порой с неожиданными последствиями. Например, один из участников нашего сервера в Discord подтвердил, что его псионик так долго поддерживал морозный луч, что начал умирать от голода.</SHG_Archetypes_Psionist.description>
+    <SHG_Archetypes_Psionist.customEffectDescriptions.0>Даёт врождённую пси-связь.</SHG_Archetypes_Psionist.customEffectDescriptions.0>
+    <SHG_Archetypes_Psionist.customEffectDescriptions.1>Необходим для всех направлений псионики.</SHG_Archetypes_Psionist.customEffectDescriptions.1>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_AntiSupeDisease.label>болезнь сверхлюдей</SHG_AntiSupeDisease.label>
+    <SHG_AntiSupeDisease.description>Искусственный ген, созданный группой ненавистников сверхлюдей. Вызывает стремительное ухудшение здоровья.</SHG_AntiSupeDisease.description>
+    <SHG_AntiSupeDisease.stages.0.label>лёгкая</SHG_AntiSupeDisease.stages.0.label>
+    <SHG_AntiSupeDisease.stages.1.label>тяжёлая</SHG_AntiSupeDisease.stages.1.label>
+    <SHG_AntiSupeDisease.stages.2.label>крайне тяжёлая</SHG_AntiSupeDisease.stages.2.label>
+    <SHG_AntiSupeDisease.stages.3.label>крайне тяжёлая</SHG_AntiSupeDisease.stages.3.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_NutritionConversion.label>энергия из пищи</SHG_Radiomancer_NutritionConversion.label>
+    <SHG_Radiomancer_NutritionConversion.description>Превратить запас питательных веществ непосредственно в чистую энергию.</SHG_Radiomancer_NutritionConversion.description>
+    <SHG_Radiomancer_BloodConversion.label>энергия из крови</SHG_Radiomancer_BloodConversion.label>
+    <SHG_Radiomancer_BloodConversion.description>Превратить кровь непосредственно в чистую энергию.</SHG_Radiomancer_BloodConversion.description>
+    <SHG_Radiomancer_HemogenConversion.label>энергия из гемогена</SHG_Radiomancer_HemogenConversion.label>
+    <SHG_Radiomancer_HemogenConversion.description>Превратить гемоген непосредственно в чистую энергию.</SHG_Radiomancer_HemogenConversion.description>
+    <SHG_Radiomancer_CondenseRadiation.label>сгущение радиации</SHG_Radiomancer_CondenseRadiation.label>
+    <SHG_Radiomancer_CondenseRadiation.description>Сгустить в теле радиоманта огромное количество радиоактивной энергии и выпустить её в виде радиоактивной сферы. Впоследствии радиомант может поглотить сферу, вернув большую часть потраченной на неё энергии.</SHG_Radiomancer_CondenseRadiation.description>
+</LanguageData>

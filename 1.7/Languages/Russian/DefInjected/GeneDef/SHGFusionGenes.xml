@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_Bioreactor.label>биореактор</SHG_Radiomancer_Bioreactor.label>
+    <SHG_Radiomancer_Bioreactor.description>Радиоманты с этим геном могут превращать запасы питательных веществ и собственную кровь в чистую радиоактивную энергию.</SHG_Radiomancer_Bioreactor.description>
+    <SHG_Radiomancer_Bioreactor.customEffectDescriptions.0>Лишает способности «Сбор энергии».</SHG_Radiomancer_Bioreactor.customEffectDescriptions.0>
+    <SHG_Radiomancer_Bioreactor.customEffectDescriptions.1>При наличии гена гемогеничности даёт способность преобразовывать гемоген.</SHG_Radiomancer_Bioreactor.customEffectDescriptions.1>
+    <SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.0>При заряде 120% организм начинает сбрасывать избыток радиации, прежде чем она навредит радиоманту. Это можно отключить в настройках или поручить ИИ управление запасом радиации.</SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.0>
+    <SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.1>При таком сбросе энергии у находящихся рядом персонажей, кроме радиомантов, может развиться карцинома.</SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.1>
+    <SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.2>Если включена соответствующая настройка ИИ, пассивное восстановление от гена «Солнечная подзарядка» значительно упрощает автоматическое управление запасом.</SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.2>
+    <SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.3>К сбрасываемой радиации невосприимчивы носители следующих генов: радиомант, нестарение, антигерой, дарующий жизнь, призыв урана, ферромант, жрец крови, гемоморф, жнец, чемпион крови, сверхбыстрое заживление, ХАЛК, космический псионик, псионик-страж и псионик-коммандос.</SHG_Radiomancer_InfusedMuscles.customEffectDescriptions.3>
+    <SHG_Radiomancer_InfusedMuscles.label>насыщенные энергией мышцы</SHG_Radiomancer_InfusedMuscles.label>
+    <SHG_Radiomancer_InfusedMuscles.description>Радиоманты с этим геном становятся сильнее, если долго поддерживают максимальный запас радиации.</SHG_Radiomancer_InfusedMuscles.description>
+    <SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.0>При заряде 120% организм начинает сбрасывать избыток радиации, прежде чем она навредит радиоманту. Это можно отключить в настройках или поручить ИИ управление запасом радиации.</SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.0>
+    <SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.1>При таком сбросе энергии у находящихся рядом персонажей, кроме радиомантов, может развиться карцинома.</SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.1>
+    <SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.2>Если включена соответствующая настройка ИИ, пассивное восстановление от гена «Солнечная подзарядка» значительно упрощает автоматическое управление запасом.</SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.2>
+    <SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.3>К сбрасываемой радиации невосприимчивы носители следующих генов: радиомант, нестарение, антигерой, дарующий жизнь, призыв урана, ферромант, жрец крови, гемоморф, жнец, чемпион крови, сверхбыстрое заживление, ХАЛК, космический псионик, псионик-страж и псионик-коммандос.</SHG_Radiomancer_EnergizedNeurons.customEffectDescriptions.3>
+    <SHG_Radiomancer_EnergizedNeurons.label>заряженные нейроны</SHG_Radiomancer_EnergizedNeurons.label>
+    <SHG_Radiomancer_EnergizedNeurons.description>У радиомантов с этим геном повышается интеллект, если они долго поддерживают максимальный запас радиации.</SHG_Radiomancer_EnergizedNeurons.description>
+    <SHG_Radiomancer_EnergyArmor.customEffectDescriptions.0>При заряде 120% организм начинает сбрасывать избыток радиации, прежде чем она навредит радиоманту. Это можно отключить в настройках или поручить ИИ управление запасом радиации.</SHG_Radiomancer_EnergyArmor.customEffectDescriptions.0>
+    <SHG_Radiomancer_EnergyArmor.customEffectDescriptions.1>При таком сбросе энергии у находящихся рядом персонажей, кроме радиомантов, может развиться карцинома.</SHG_Radiomancer_EnergyArmor.customEffectDescriptions.1>
+    <SHG_Radiomancer_EnergyArmor.customEffectDescriptions.2>Если включена соответствующая настройка ИИ, пассивное восстановление от гена «Солнечная подзарядка» значительно упрощает автоматическое управление запасом.</SHG_Radiomancer_EnergyArmor.customEffectDescriptions.2>
+    <SHG_Radiomancer_EnergyArmor.customEffectDescriptions.3>К сбрасываемой радиации невосприимчивы носители следующих генов: радиомант, нестарение, антигерой, дарующий жизнь, призыв урана, ферромант, жрец крови, гемоморф, жнец, чемпион крови, сверхбыстрое заживление, ХАЛК, космический псионик, псионик-страж и псионик-коммандос.</SHG_Radiomancer_EnergyArmor.customEffectDescriptions.3>
+    <SHG_Radiomancer_EnergyArmor.label>энергетическая броня</SHG_Radiomancer_EnergyArmor.label>
+    <SHG_Radiomancer_EnergyArmor.description>Если радиоманты с этим геном долго поддерживают максимальный запас радиации, у них появляется естественная броня, наносящая ответный урон.</SHG_Radiomancer_EnergyArmor.description>
+    <SHG_Radiomancer_CondenseRadiation.label>сгущение радиации</SHG_Radiomancer_CondenseRadiation.label>
+    <SHG_Radiomancer_CondenseRadiation.description>Радиоманты с этим геном могут сгустить в теле огромное количество радиоактивной энергии и выпустить её в виде радиоактивной сферы.</SHG_Radiomancer_CondenseRadiation.description>
+    <SHG_Radiomancer_CondenseRadiation.customEffectDescriptions.0>Лишает способности «Рассеивание энергии».</SHG_Radiomancer_CondenseRadiation.customEffectDescriptions.0>
+    <SHG_Radiomancer_SolarRecharging.label>солнечная подзарядка</SHG_Radiomancer_SolarRecharging.label>
+    <SHG_Radiomancer_SolarRecharging.description>Радиоманты с этим геном получают много энергии на ярком свету, например под солнцем или под солнечной лампой.</SHG_Radiomancer_SolarRecharging.description>
+    <SHG_Radiomancer_SolarRecharging.customEffectDescriptions.0>Лишает способности «Сбор энергии».</SHG_Radiomancer_SolarRecharging.customEffectDescriptions.0>
+    <SHG_Radiomancer_SolarRecharging.customEffectDescriptions.1>Запас радиации пополняется только на солнце или при искусственном освещении 60% и выше.</SHG_Radiomancer_SolarRecharging.customEffectDescriptions.1>
+    <SHG_Radiomancer_SolarRegeneration.label>солнечная регенерация</SHG_Radiomancer_SolarRegeneration.label>
+    <SHG_Radiomancer_SolarRegeneration.description>На ярком свету раны радиомантов с этим геном быстро заживают. После целого часа непрерывного пребывания на солнце у них начинают медленно отрастать утраченные части тела.</SHG_Radiomancer_SolarRegeneration.description>
+    <SHG_Radiomancer_UndyingSun.label>неугасимое солнце</SHG_Radiomancer_UndyingSun.label>
+    <SHG_Radiomancer_UndyingSun.description>Радиомантов с этим геном чрезвычайно трудно убить при солнечном свете, даже искусственном.</SHG_Radiomancer_UndyingSun.description>
+</LanguageData>

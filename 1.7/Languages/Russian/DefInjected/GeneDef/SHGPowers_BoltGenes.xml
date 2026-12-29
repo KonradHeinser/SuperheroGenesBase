@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_FireBolt.label>огненный сгусток</SHG_FireBolt.label>
+    <SHG_FireBolt.description>Обладатели этой силы могут выпустить сгусток пламени, который поджигает почти всё горючее на пути к цели.</SHG_FireBolt.description>
+    <SHG_AcidBolt.label>кислотный сгусток</SHG_AcidBolt.label>
+    <SHG_AcidBolt.description>Обладатели этой силы могут выпустить сгусток кислоты, разъедающей всякого, в кого он попадёт.</SHG_AcidBolt.description>
+    <SHG_LightningBolt.label>разряд молнии</SHG_LightningBolt.label>
+    <SHG_LightningBolt.description>Обладатели этой силы могут вызвать разряд молнии, поражающий и живую плоть, и электронику.\n\nРазряд настолько мощный, что электроника сгорает дотла, а не просто отключается.</SHG_LightningBolt.description>
+    <SHG_IceBolt.label>ледяной сгусток</SHG_IceBolt.label>
+    <SHG_IceBolt.description>Обладатели этой силы могут выпустить сгусток льда, быстро замораживающий противников.</SHG_IceBolt.description>
+    <SHG_ToxBolt.label>ядовитый сгусток</SHG_ToxBolt.label>
+    <SHG_ToxBolt.description>Обладатели этой силы могут выпустить сгусток яда, который пронзает врагов, словно огромная отравленная игла.</SHG_ToxBolt.description>
+    <SHG_EMPBolt.label>ЭМИ-сгусток</SHG_EMPBolt.label>
+    <SHG_EMPBolt.description>Обладатели этой силы могут выпустить электрический заряд, выводящий из строя электронику на своём пути. Для нанесения урона заряда недостаточно.</SHG_EMPBolt.description>
+    <SHG_FoamBolt.label>сгусток пены</SHG_FoamBolt.label>
+    <SHG_FoamBolt.description>Обладатели этой силы могут выпустить сгусток пены, который тушит горящих персонажей и на время защищает их от огня.\n\nПламя на земле, предметах и трупах он НЕ тушит.</SHG_FoamBolt.description>
+    <SHG_PetrificiationBolt.label>окаменяющий сгусток</SHG_PetrificiationBolt.label>
+    <SHG_PetrificiationBolt.description>Обладатели этой силы могут выстрелить заряженным камнем, который, подобно яду, проникает в кровь цели.</SHG_PetrificiationBolt.description>
+    <SHG_PetrificiationBolt.customEffectDescriptions.0>Само по себе окаменение не убивает и со временем проходит.</SHG_PetrificiationBolt.customEffectDescriptions.0>
+    <SHG_PetrificiationBolt.customEffectDescriptions.1>Окаменение слабее действует на крупных существ и цели с более прочной естественной бронёй.</SHG_PetrificiationBolt.customEffectDescriptions.1>
+    <SHG_WaterBolt.label>струя воды</SHG_WaterBolt.label>
+    <SHG_WaterBolt.description>Обладатели этой силы могут ударить струёй воды под давлением. При попадании она наносит небольшой урон и тушит огонь. На поражённых целях остаётся неприятная на ощупь масса, похожая на огнетушащую пену.</SHG_WaterBolt.description>
+</LanguageData>

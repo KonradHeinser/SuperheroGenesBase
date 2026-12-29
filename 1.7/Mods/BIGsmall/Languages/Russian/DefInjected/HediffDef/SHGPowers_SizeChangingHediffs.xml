@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SizeShift.label>изменение размера</SHG_SizeShift.label>
+    <SHG_SizeShift.description>Сверхчеловек изменил свой размер с помощью способности.</SHG_SizeShift.description>
+    <SHG_SizeShift.stages.0.label>микроскопический</SHG_SizeShift.stages.0.label>
+    <SHG_SizeShift.stages.1.label>мельчайший</SHG_SizeShift.stages.1.label>
+    <SHG_SizeShift.stages.2.label>крохотный</SHG_SizeShift.stages.2.label>
+    <SHG_SizeShift.stages.3.label>миниатюрный</SHG_SizeShift.stages.3.label>
+    <SHG_SizeShift.stages.4.label>крошечный</SHG_SizeShift.stages.4.label>
+    <SHG_SizeShift.stages.5.label>уменьшенный</SHG_SizeShift.stages.5.label>
+    <SHG_SizeShift.stages.6.label>малый</SHG_SizeShift.stages.6.label>
+    <SHG_SizeShift.stages.7.label>большой</SHG_SizeShift.stages.7.label>
+    <SHG_SizeShift.stages.8.label>крупный</SHG_SizeShift.stages.8.label>
+    <SHG_SizeShift.stages.9.label>огромный</SHG_SizeShift.stages.9.label>
+    <SHG_SizeShift.stages.10.label>исполинский</SHG_SizeShift.stages.10.label>
+    <SHG_SizeShift.stages.11.label>гигантский</SHG_SizeShift.stages.11.label>
+    <SHG_SizeShift.stages.12.label>громадный</SHG_SizeShift.stages.12.label>
+    <SHG_SizeShift.stages.13.label>колоссальный</SHG_SizeShift.stages.13.label>
+</LanguageData>

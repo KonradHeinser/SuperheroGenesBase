@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_FortifyPosition.label>укрепление позиции</SHG_Psionist_FortifyPosition.label>
+    <SHG_Psionist_FortifyPosition.description>Возвести вокруг командира временные стены, за которыми сможет укрыться его отряд.\n\nВсе клетки в радиусе действия должны быть пригодны для передвижения. Деревья, постройки и глыбы помешают применить способность, а грязь и мелководье — нет.</SHG_Psionist_FortifyPosition.description>
+    <SHG_Psionist_SmokeScreen.label>дымовая завеса</SHG_Psionist_SmokeScreen.label>
+    <SHG_Psionist_SmokeScreen.description>Окружить командира большим облаком дыма, сквозь которое трудно стрелять.</SHG_Psionist_SmokeScreen.description>
+    <SHG_Psionist_SharedBurden.label>общее бремя</SHG_Psionist_SharedBurden.label>
+    <SHG_Psionist_SharedBurden.description>Установить психическую связь с целью, чтобы прирост и снижение нейроперегрева делились поровну. Если разойтись слишком далеко, связь прервётся. Командир может поддерживать лишь одну такую связь.\n\nМожно связаться и с поселенцем без психических способностей, но у него будет очень низкий порог нейроперегрева, а шкала пси-концентрации будет выглядеть странно. Из-за низкого порога я бы так делать не советовал, но возможность есть.</SHG_Psionist_SharedBurden.description>
+    <SHG_Psionist_Encourage.label>ободрение</SHG_Psionist_Encourage.label>
+    <SHG_Psionist_Encourage.description>С помощью психической энергии повысить устойчивость персонажа к страху и стрессу, а также уровень его сознания.</SHG_Psionist_Encourage.description>
+    <SHG_Psionist_RaiseFort.label>возведение форта</SHG_Psionist_RaiseFort.label>
+    <SHG_Psionist_RaiseFort.description>Возвести вокруг генерала временные стены, за которыми сможет укрыться его отряд. Форт больше укреплённой позиции, поэтому использовать способность сложнее, зато укрыться сможет больше союзников.\n\nВсе клетки в радиусе действия должны быть пригодны для передвижения. Деревья, постройки и глыбы помешают применить способность, а грязь и мелководье — нет.</SHG_Psionist_RaiseFort.description>
+    <SHG_Psionist_AssassinSquad.label>отряд убийц</SHG_Psionist_AssassinSquad.label>
+    <SHG_Psionist_AssassinSquad.description>Создать психическое поле, которое на полчаса сделает генерала и ближайших союзников невидимыми.</SHG_Psionist_AssassinSquad.description>
+    <SHG_Psionist_MassLevitation.label>массовая левитация</SHG_Psionist_MassLevitation.label>
+    <SHG_Psionist_MassLevitation.description>Создать психическое поле, которое на пару часов поднимет в воздух генерала и ближайших союзников.</SHG_Psionist_MassLevitation.description>
+    <SHG_Psionist_Inspire.label>воодушевление</SHG_Psionist_Inspire.label>
+    <SHG_Psionist_Inspire.description>Импульсом психической энергии повысить устойчивость генерала и ближайших союзников к страху и стрессу, а также уровень их сознания.</SHG_Psionist_Inspire.description>
+    <SHG_Psionist_RaiseBastion.label>возведение бастиона</SHG_Psionist_RaiseBastion.label>
+    <SHG_Psionist_RaiseBastion.description>Возвести вокруг генерала временные стены, за которыми сможет укрыться его отряд. Бастион больше форта, поэтому использовать способность сложнее, зато укрыться сможет больше союзников.\n\nВсе клетки в радиусе действия должны быть пригодны для передвижения. Деревья, постройки и глыбы помешают применить способность, а грязь и мелководье — нет.</SHG_Psionist_RaiseBastion.description>
+    <SHG_Psionist_MassProtection.label>массовая защита</SHG_Psionist_MassProtection.label>
+    <SHG_Psionist_MassProtection.description>Создать большой щит, не пропускающий вражеские снаряды. Людям он не мешает, а вот взрывные снаряды могут сдетонировать при столкновении со щитом. Щит держится около 4 часов.</SHG_Psionist_MassProtection.description>
+    <SHG_Psionist_Rally.label>сплочение</SHG_Psionist_Rally.label>
+    <SHG_Psionist_Rally.description>Импульсом психической энергии избавить генерала и ближайших союзников от страха, повысить их устойчивость к стрессу и уровень сознания.</SHG_Psionist_Rally.description>
+</LanguageData>

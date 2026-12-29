@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_LaserImmune.label>невосприимчивость к лазерам из глаз</SHG_LaserImmune.label>
+    <SHG_LaserImmune.description>Обладатели сверхпрочности с этим геном не получают урона от лучей.</SHG_LaserImmune.description>
+    <BombResistant.label>устойчивость к взрывам</BombResistant.label>
+    <BombResistant.description>Сверхлюди с этим геном почему-то всегда меньше страдают от взрывов.\n\nВ основной игре технически есть два вида урона от взрыва, поэтому он указан дважды.</BombResistant.description>
+    <BombImmune.label>невосприимчивость к взрывам</BombImmune.label>
+    <BombImmune.description>Сверхлюдям с этим геном не страшны почти никакие стандартные взрывные боеприпасы, от ракет до антиматериальных боеголовок.\n\nВ основной игре технически есть два вида урона от взрыва (для любопытных — Bomb и BombSuper), поэтому он указан дважды.</BombImmune.description>
+    <SHG_LightningImmune.label>невосприимчивость к молниям</SHG_LightningImmune.label>
+    <SHG_LightningImmune.description>Носители этого гена не получают урона от молний и электрического тока.</SHG_LightningImmune.description>
+    <SHG_LightningResistant.label>устойчивость к молниям</SHG_LightningResistant.label>
+    <SHG_LightningResistant.description>Носители этого гена получают меньше урона от молний и электрического тока.</SHG_LightningResistant.description>
+    <SHG_LightningVulnernable.label>уязвимость к молниям</SHG_LightningVulnernable.label>
+    <SHG_LightningVulnernable.description>Носители этого гена получают больше урона от молний и электрического тока.</SHG_LightningVulnernable.description>
+    <SHG_LightningWeakness.label>крайняя уязвимость к молниям</SHG_LightningWeakness.label>
+    <SHG_LightningWeakness.description>Носители этого гена особенно уязвимы для молний и электрического тока.</SHG_LightningWeakness.description>
+</LanguageData>

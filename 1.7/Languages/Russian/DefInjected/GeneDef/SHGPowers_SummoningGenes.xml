@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SummonPoluxTree.label>призыв древа Поллукса</SHG_SummonPoluxTree.label>
+    <SHG_SummonPoluxTree.description>Раз в год носители этого гена могут призвать в выбранное место древо Поллукса.</SHG_SummonPoluxTree.description>
+    <SHG_SummonShard.label>призыв осколка</SHG_SummonShard.label>
+    <SHG_SummonShard.description>Раз в квадрум носители этого гена могут вытащить из неведомой адской бездны осколок какой-то зловещей архотехнологии и перенести его в выбранное место.</SHG_SummonShard.description>
+    <SHG_SummonArcheanSeed.label>призыв семени архейского древа</SHG_SummonArcheanSeed.label>
+    <SHG_SummonArcheanSeed.description>Раз в два квадрума носители этого гена могут создать в выбранном месте семя архейского древа.</SHG_SummonArcheanSeed.description>
+    <SHG_SummonEnhancedCorn.label>призыв улучшенной кукурузы</SHG_SummonEnhancedCorn.label>
+    <SHG_SummonEnhancedCorn.description>Раз в квадрум носители этого гена могут призвать в выбранное место улучшенную кукурузу.</SHG_SummonEnhancedCorn.description>
+    <SHG_SummonEnhancedDevilstrand.label>призыв улучшенного дьявлонитника</SHG_SummonEnhancedDevilstrand.label>
+    <SHG_SummonEnhancedDevilstrand.description>Раз в квадрум носители этого гена могут призвать в выбранное место улучшенный дьявлонитник.</SHG_SummonEnhancedDevilstrand.description>
+    <SHG_SummonEnhancedHealroot.label>призыв улучшенного лечебного корня</SHG_SummonEnhancedHealroot.label>
+    <SHG_SummonEnhancedHealroot.description>Раз в квадрум носители этого гена могут призвать в выбранное место улучшенный лечебный корень.</SHG_SummonEnhancedHealroot.description>
+    <SHG_SummonEnhancedHops.label>призыв улучшенного хмеля</SHG_SummonEnhancedHops.label>
+    <SHG_SummonEnhancedHops.description>Раз в квадрум носители этого гена могут призвать в выбранное место улучшенный хмель.</SHG_SummonEnhancedHops.description>
+    <SHG_SummonEnhancedSmokeleaf.label>призыв улучшенного дымолиста</SHG_SummonEnhancedSmokeleaf.label>
+    <SHG_SummonEnhancedSmokeleaf.description>Раз в квадрум носители этого гена могут призвать в выбранное место улучшенный дымолист.</SHG_SummonEnhancedSmokeleaf.description>
+    <SHG_SummonEnhancedPsychoid.label>призыв улучшенного психолиста</SHG_SummonEnhancedPsychoid.label>
+    <SHG_SummonEnhancedPsychoid.description>Раз в квадрум носители этого гена могут призвать в выбранное место улучшенный психолист.</SHG_SummonEnhancedPsychoid.description>
+    <SHG_SummonEnhancedToxipotato.label>призыв улучшенного токситофеля</SHG_SummonEnhancedToxipotato.label>
+    <SHG_SummonEnhancedToxipotato.description>Раз в квадрум носители этого гена могут призвать в выбранное место улучшенный токситофель.</SHG_SummonEnhancedToxipotato.description>
+    <SHG_SummonGlowPod.label>призыв светящегося кокона</SHG_SummonGlowPod.label>
+    <SHG_SummonGlowPod.description>Раз в квадрум носители этого гена могут призвать в выбранное место светящийся кокон. Он будет жить, пока не получит урон.</SHG_SummonGlowPod.description>
+    <SHG_SummonMineableWood.label>призыв деревянного столба</SHG_SummonMineableWood.label>
+    <SHG_SummonMineableWood.description>Раз в квадрум носители этого гена могут призвать в выбранное место деревянный столб. Древесина так плотно спрессована, что придётся позвать шахтёра, чтобы он аккуратно разобрал столб по кусочкам.\n\nТак можно добывать древесину без рубки деревьев и выращивания растений.</SHG_SummonMineableWood.description>
+    <SHG_CreateGeyser.label>создание гейзера</SHG_CreateGeyser.label>
+    <SHG_CreateGeyser.description>Раз в квадрум носители этого гена могут пробить в земле огромную дыру в выбранном месте. Из неё начнёт бить паровой гейзер.</SHG_CreateGeyser.description>
+    <SHG_SummonMineableStone.label>призыв камня</SHG_SummonMineableStone.label>
+    <SHG_SummonMineableStone.description>Раз в квадрум носители этого гена могут призвать в указанные места столбы из разных каменных пород. Каждый столб гарантированно даст 9 глыб.</SHG_SummonMineableStone.description>
+    <SHG_SummonMineableSteel.label>призыв стали</SHG_SummonMineableSteel.label>
+    <SHG_SummonMineableSteel.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из стали.</SHG_SummonMineableSteel.description>
+    <SHG_SummonMineableSilver.label>призыв серебра</SHG_SummonMineableSilver.label>
+    <SHG_SummonMineableSilver.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из серебра.</SHG_SummonMineableSilver.description>
+    <SHG_SummonMineableGold.label>призыв золота</SHG_SummonMineableGold.label>
+    <SHG_SummonMineableGold.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из золота.</SHG_SummonMineableGold.description>
+    <SHG_SummonMineableUranium.label>призыв урана</SHG_SummonMineableUranium.label>
+    <SHG_SummonMineableUranium.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из урана.</SHG_SummonMineableUranium.description>
+    <SHG_SummonMineablePlasteel.label>призыв пластали</SHG_SummonMineablePlasteel.label>
+    <SHG_SummonMineablePlasteel.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из пластали.</SHG_SummonMineablePlasteel.description>
+    <SHG_SummonMineableJade.label>призыв нефрита</SHG_SummonMineableJade.label>
+    <SHG_SummonMineableJade.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из нефрита.</SHG_SummonMineableJade.description>
+    <SHG_SummonMineableComponentIndustrial.label>призыв компонентов</SHG_SummonMineableComponentIndustrial.label>
+    <SHG_SummonMineableComponentIndustrial.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из пустой породы с вкраплениями компонентов.</SHG_SummonMineableComponentIndustrial.description>
+    <SHG_SummonMineableComponentSpacer.label>призыв продвинутых компонентов</SHG_SummonMineableComponentSpacer.label>
+    <SHG_SummonMineableComponentSpacer.description>Раз в квадрум носители этого гена могут призвать в выбранное место столб из пустой породы с вкраплениями продвинутых компонентов.</SHG_SummonMineableComponentSpacer.description>
+</LanguageData>

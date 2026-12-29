@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_TemporaryForcefield.label>силовое поле</SHG_TemporaryForcefield.label>
+    <SHG_TemporaryForcefield.description>Вокруг персонажа непрерывно создаётся силовое поле, защищающее его от урона.</SHG_TemporaryForcefield.description>
+    <SHG_TemporaryForcefield.comps.0.gizmoTip>Постоянное силовое поле защищает персонажа от большинства угроз.</SHG_TemporaryForcefield.comps.0.gizmoTip>
+</LanguageData>

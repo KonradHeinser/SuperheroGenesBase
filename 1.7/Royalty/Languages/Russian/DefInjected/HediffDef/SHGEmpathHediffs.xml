@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_PsionicManipulator.label>псионик-манипулятор</SHG_Psionist_PsionicManipulator.label>
+    <SHG_Psionist_PsionicManipulator.description>Множитель социального влияния эмпата равен 1,5 * психочувствительность.</SHG_Psionist_PsionicManipulator.description>
+    <SHG_Psionist_PsionicTerrorizer.label>псионик-устрашитель</SHG_Psionist_PsionicTerrorizer.label>
+    <SHG_Psionist_PsionicTerrorizer.description>Множитель шанса успешного ареста и силы подавления (при включённом дополнении Ideology) у эмпата равен 1,5 * психочувствительность.</SHG_Psionist_PsionicTerrorizer.description>
+    <SHG_Psionist_PsionicInfluencer.label>псионик-дипломат</SHG_Psionist_PsionicInfluencer.label>
+    <SHG_Psionist_PsionicInfluencer.description>Множитель эффективности переговоров эмпата равен 1,5 * психочувствительность.</SHG_Psionist_PsionicInfluencer.description>
+    <SHG_Psionist_PsionicMissionary.label>псионик-миссионер</SHG_Psionist_PsionicMissionary.label>
+    <SHG_Psionist_PsionicMissionary.description>Множитель частоты проповедей и силы обращения эмпата равен 1,5 * психочувствительность.</SHG_Psionist_PsionicMissionary.description>
+    <SHG_Psionist_PsionicBond.label>псионическая связь</SHG_Psionist_PsionicBond.label>
+    <SHG_Psionist_PsionicBond.description>Чем больше членов фракции в этом состоянии, тем сильнее эффект. Предел — 5 пар.</SHG_Psionist_PsionicBond.description>
+    <SHG_Psionist_PsionicBond.stages.0.label>в одиночку</SHG_Psionist_PsionicBond.stages.0.label>
+    <SHG_Psionist_PsionicBond.stages.1.label>в паре</SHG_Psionist_PsionicBond.stages.1.label>
+    <SHG_Psionist_PsionicBond.stages.2.label>2 пары</SHG_Psionist_PsionicBond.stages.2.label>
+    <SHG_Psionist_PsionicBond.stages.3.label>3 пары</SHG_Psionist_PsionicBond.stages.3.label>
+    <SHG_Psionist_PsionicBond.stages.4.label>4 пары</SHG_Psionist_PsionicBond.stages.4.label>
+    <SHG_Psionist_PsionicBond.stages.5.label>5 пар</SHG_Psionist_PsionicBond.stages.5.label>
+    <SHG_Psionist_DropTheirGuard.label>бдительность усыплена</SHG_Psionist_DropTheirGuard.label>
+    <SHG_Psionist_DropTheirGuard.description>Привязанность к умиротворителю, внушённая силой мысли.</SHG_Psionist_DropTheirGuard.description>
+    <SHG_Psionist_BelovedLeader.label>любимый вождь</SHG_Psionist_BelovedLeader.label>
+    <SHG_Psionist_BelovedLeader.description>Привязанность к объединителю, внушённая силой мысли.</SHG_Psionist_BelovedLeader.description>
+    <SHG_Psionist_UnshakableTeam.label>несокрушимая команда</SHG_Psionist_UnshakableTeam.label>
+    <SHG_Psionist_UnshakableTeam.description>Чем больше членов фракции в этом состоянии, тем сильнее эффект. Предел — 20 человек.</SHG_Psionist_UnshakableTeam.description>
+    <SHG_Psionist_UnshakableTeam.stages.0.label>в одиночку</SHG_Psionist_UnshakableTeam.stages.0.label>
+    <SHG_Psionist_UnshakableTeam.stages.1.label>дуэт</SHG_Psionist_UnshakableTeam.stages.1.label>
+    <SHG_Psionist_UnshakableTeam.stages.2.label>трио</SHG_Psionist_UnshakableTeam.stages.2.label>
+    <SHG_Psionist_UnshakableTeam.stages.3.label>малая команда</SHG_Psionist_UnshakableTeam.stages.3.label>
+    <SHG_Psionist_UnshakableTeam.stages.4.label>команда</SHG_Psionist_UnshakableTeam.stages.4.label>
+    <SHG_Psionist_UnshakableTeam.stages.5.label>большая команда</SHG_Psionist_UnshakableTeam.stages.5.label>
+    <SHG_Psionist_UnshakableTeam.stages.6.label>мини-легион</SHG_Psionist_UnshakableTeam.stages.6.label>
+    <SHG_Psionist_UnshakableTeam.stages.7.label>крошечный легион</SHG_Psionist_UnshakableTeam.stages.7.label>
+    <SHG_Psionist_UnshakableTeam.stages.8.label>небольшой легион</SHG_Psionist_UnshakableTeam.stages.8.label>
+    <SHG_Psionist_UnshakableTeam.stages.9.label>малый легион</SHG_Psionist_UnshakableTeam.stages.9.label>
+    <SHG_Psionist_UnshakableTeam.stages.10.label>внушительный легион</SHG_Psionist_UnshakableTeam.stages.10.label>
+    <SHG_Psionist_UnshakableTeam.stages.11.label>имя нам — легион</SHG_Psionist_UnshakableTeam.stages.11.label>
+    <SHG_Psionist_OneOfAMillion.label>один из миллиона</SHG_Psionist_OneOfAMillion.label>
+    <SHG_Psionist_OneOfAMillion.description>Чем больше рядом персонажей игрока, тем меньше урона получает этот персонаж.</SHG_Psionist_OneOfAMillion.description>
+</LanguageData>

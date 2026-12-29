@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_LesserSuperRegeneration.label>малая сверхрегенерация</SHG_LesserSuperRegeneration.label>
+    <SHG_LesserSuperRegeneration.description>Сверхлюди с этим геном могут отращивать по одной части тела каждые 24 часа. Конечности требуют больше времени, поскольку на восстановление нервов каждого пальца руки или ноги уходит ещё по суткам. Ген распознаёт только утраченные части тела, поэтому от шрамов и других неизлечимых травм не поможет.</SHG_LesserSuperRegeneration.description>
+    <SHG_SuperRegeneration.label>сверхрегенерация</SHG_SuperRegeneration.label>
+    <SHG_SuperRegeneration.description>У сверхлюдей с этим геном непрерывно идёт регенерация. Она залечивает обычные раны, а со временем восстанавливает даже утраченные части тела.</SHG_SuperRegeneration.description>
+    <SHG_Restraint.label>сдержанность</SHG_Restraint.label>
+    <SHG_Restraint.description>Сверхлюди с этим геном могут по своему желанию ограничивать максимальный урон, который наносят в ближнем бою.</SHG_Restraint.description>
+</LanguageData>

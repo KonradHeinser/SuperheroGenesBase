@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_CommandAnimal.label>зов сверхчеловека</SHG_CommandAnimal.label>
+    <SHG_CommandAnimal.beginLetter>На зов сверхчеловека откликается {0}. Теперь [PAWN_pronoun] будет нападать на всех врагов колонии.</SHG_CommandAnimal.beginLetter>
+    <SHG_CommandAnimal.recoveryMessage>{0} возвращается в дикую природу, чтобы отдохнуть.</SHG_CommandAnimal.recoveryMessage>
+    <SHG_CommandAnimal.baseInspectLine>Психическое состояние: зов сверхчеловека</SHG_CommandAnimal.baseInspectLine>
+    <SHG_HackMech.label>ак-ак-ак</SHG_HackMech.label>
+    <SHG_HackMech.beginLetter>После взлома под контролем сверхчеловека оказывается {0}. Некоторое время [PAWN_pronoun] будет нападать на всех врагов колонии.</SHG_HackMech.beginLetter>
+    <SHG_HackMech.recoveryMessage>{0} снова проявляет враждебность.</SHG_HackMech.recoveryMessage>
+    <SHG_HackMech.baseInspectLine>Психическое состояние: взлом</SHG_HackMech.baseInspectLine>
+    <SHG_Beguile.label>дурман</SHG_Beguile.label>
+    <SHG_Beguile.beginLetter>Сверхчеловек одурманил цель ({0}). Теперь [PAWN_pronoun] некоторое время будет буйствовать.</SHG_Beguile.beginLetter>
+    <SHG_Beguile.recoveryMessage>{0} снова проявляет враждебность.</SHG_Beguile.recoveryMessage>
+    <SHG_Beguile.baseInspectLine>Психическое состояние: дурман</SHG_Beguile.baseInspectLine>
+    <SHG_Bloodlust.label>жажда убийства</SHG_Bloodlust.label>
+    <SHG_Bloodlust.beginLetter>{0} впадает в убийственную ярость.</SHG_Bloodlust.beginLetter>
+    <SHG_Bloodlust.recoveryMessage>{0} снова проявляет враждебность.</SHG_Bloodlust.recoveryMessage>
+    <SHG_Bloodlust.baseInspectLine>Психическое состояние: жажда убийства</SHG_Bloodlust.baseInspectLine>
+</LanguageData>

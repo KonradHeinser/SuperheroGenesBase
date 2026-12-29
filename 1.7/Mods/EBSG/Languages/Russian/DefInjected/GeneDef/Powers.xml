@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_TemporaryForcefield.label>временное силовое поле</SHG_TemporaryForcefield.label>
+    <SHG_TemporaryForcefield.description>Раз в день носители этого гена могут окружить себя силовым полем, поглощающим до 500 единиц урона.</SHG_TemporaryForcefield.description>
+    <SHG_CopySelf.label>создание двойника</SHG_CopySelf.label>
+    <SHG_CopySelf.description>Раз в квадрум носители этого гена могут создать свою постоянную копию.</SHG_CopySelf.description>
+</LanguageData>

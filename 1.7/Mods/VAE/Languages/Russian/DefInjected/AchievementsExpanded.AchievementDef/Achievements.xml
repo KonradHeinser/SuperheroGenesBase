@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_BloodPillsObtained_Tier1.label>Феноменальная космическая мощь и крохотная жилплощадь</SHG_BloodPillsObtained_Tier1.label>
+    <SHG_BloodPillsObtained_Tier1.description>Получите таблетку сверхчеловека, способную превратить любого персонажа в супергероя.</SHG_BloodPillsObtained_Tier1.description>
+    <SHG_BloodPillsObtained_Tier2.label>Собираете новую Лигу?</SHG_BloodPillsObtained_Tier2.label>
+    <SHG_BloodPillsObtained_Tier2.description>Накопите 10 таблеток сверхчеловека. Может, пора уже пустить парочку в ход?</SHG_BloodPillsObtained_Tier2.description>
+    <SHG_IsThisThingOn.label>Оно вообще работает?</SHG_IsThisThingOn.label>
+    <SHG_IsThisThingOn.description>Примените «Психическое отключение», чтобы временно лишить персонажа психочувствительности.</SHG_IsThisThingOn.description>
+    <SHG_IllWakeYouUpLater.label>Потом разбужу</SHG_IllWakeYouUpLater.label>
+    <SHG_IllWakeYouUpLater.description>Примените к персонажу способность «Возрождение».</SHG_IllWakeYouUpLater.description>
+    <SHG_ShakingInYourBoots.label>Коленки трясутся</SHG_ShakingInYourBoots.label>
+    <SHG_ShakingInYourBoots.description>Напугайте любого персонажа. Сила страха не имеет значения.</SHG_ShakingInYourBoots.description>
+    <SHG_GamblingIsFun.label>Азарт — дело весёлое</SHG_GamblingIsFun.label>
+    <SHG_GamblingIsFun.description>Пусть под действие способности астрального псионика «Планета хаоса» попадут в общей сложности 50 персонажей.</SHG_GamblingIsFun.description>
+    <SHG_WhyIsThereALimit.label>А зачем ограничение?</SHG_WhyIsThereALimit.label>
+    <SHG_WhyIsThereALimit.description>Создайте «Несокрушимую команду» с помощью псионика-объединителя и задумайтесь, почему в ней может быть всего 20 человек.</SHG_WhyIsThereALimit.description>
+    <SHG_Stasis.label>Стазис</SHG_Stasis.label>
+    <SHG_Stasis.description>Погрузите персонажа в стазис. На первое время поможет, но надолго проблему не решит.</SHG_Stasis.description>
+    <SHG_EmpiresWillFall.label>Империи падут</SHG_EmpiresWillFall.label>
+    <SHG_EmpiresWillFall.description>Пусть псионик-завоеватель громко заявит о своих притязаниях на мировое господство.</SHG_EmpiresWillFall.description>
+    <SHG_Rampaaage.label>БУЙСТВООО!</SHG_Rampaaage.label>
+    <SHG_Rampaaage.description>Доведите персонажа до буйства с помощью способности жреца крови «Жажда убийства».</SHG_Rampaaage.description>
+    <SHG_ItsLikeRemovingAndRegrowingALimb.label>Как оторвать конечность и отрастить заново</SHG_ItsLikeRemovingAndRegrowingALimb.label>
+    <SHG_ItsLikeRemovingAndRegrowingALimb.description>В облике морской звезды примените способность гемоморфа «Начать деление». Пожалуйста, не пытайтесь повторить это дома.</SHG_ItsLikeRemovingAndRegrowingALimb.description>
+    <SHG_MasterThief.label>Искусный вор</SHG_MasterThief.label>
+    <SHG_MasterThief.description>Добейтесь, чтобы на похитителя крови одновременно действовали усиления от всех трёх видов кражи.</SHG_MasterThief.description>
+    <SHG_BathingInBlood.label>Купание в крови</SHG_BathingInBlood.label>
+    <SHG_BathingInBlood.description>Добейтесь, чтобы на гемовоина одновременно действовали все три базовых усиления.</SHG_BathingInBlood.description>
+    <SHG_GiveMeAMinute.label>Дайте мне минутку!</SHG_GiveMeAMinute.label>
+    <SHG_GiveMeAMinute.description>Пусть чемпион крови с истинной регенерацией потеряет любую часть тела. Всё будет хорошо. Со временем.</SHG_GiveMeAMinute.description>
+</LanguageData>

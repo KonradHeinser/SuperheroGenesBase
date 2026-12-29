@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer.label>гемомант</SHG_Hemomancer.label>
+    <SHG_Hemomancer.description>Власть над кровью позволяет персонажу замедлять кровотечение из открытых ран.</SHG_Hemomancer.description>
+    <SHG_GainRandomHemomancy.label>выбор гена гемомантии</SHG_GainRandomHemomancy.label>
+    <SHG_GainRandomHemomancy.description>Новые гены появятся, как только вы ПЕРЕСТАНЕТЕ ПЯЛИТЬСЯ НА ВСЯКУЮ ВСЯЧИНУ В РЕЖИМЕ РАЗРАБОТЧИКА И СНИМЕТЕ ИГРУ С ПАУЗЫ, ЧИТЕР! А если вы тоже делаете моды, то добро пожаловать! От этой подсказки вам мало проку, зато в файле SHG_ArchetypesMain.xml есть данные для случайного выбора генов при этом состоянии.</SHG_GainRandomHemomancy.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Pools_EndurePain.label>стойкость к боли</SHG_Pools_EndurePain.label>
+    <SHG_Pools_EndurePain.description>Сверхлюди с этим геном могут на время пожертвовать врождённой сверхпрочностью, чтобы на пару часов перестать чувствовать боль и повысить сопротивление всем видам обычного урона.</SHG_Pools_EndurePain.description>
+    <SHG_Pools_HealAllies.label>аура исцеления</SHG_Pools_HealAllies.label>
+    <SHG_Pools_HealAllies.description>Сверхлюди с этим геном могут на время пожертвовать врождённым сверхбыстрым заживлением, чтобы на сутки ускорить заживление ран у всех союзников поблизости.</SHG_Pools_HealAllies.description>
+    <SHG_Pools_EmergencyShutdown.label>аварийное отключение</SHG_Pools_EmergencyShutdown.label>
+    <SHG_Pools_EmergencyShutdown.description>Сверхлюди с этим геном могут на время пожертвовать врождённым сверхинтеллектом, чтобы дистанционно запустить аварийное отключение любого механоида примерно на полчаса.</SHG_Pools_EmergencyShutdown.description>
+    <SHG_LesserPortent.label>малое предвидение</SHG_LesserPortent.label>
+    <SHG_LesserPortent.description>Сверхлюди с этим геном могут на время пожертвовать врождённым сверхвосприятием, чтобы несколько часов предугадывать действия окружающих существ. Это повышает точность и шанс уклонения.</SHG_LesserPortent.description>
+    <SHG_Pools_CalmingAura.label>аура спокойствия</SHG_Pools_CalmingAura.label>
+    <SHG_Pools_CalmingAura.description>Сверхлюди с этим геном могут на время пожертвовать врождённым сверхъестественным обаянием, чтобы на сутки успокоить всех в большом радиусе вокруг себя.</SHG_Pools_CalmingAura.description>
+    <SHG_Pools_SniperSquad.label>аура снайпера</SHG_Pools_SniperSquad.label>
+    <SHG_Pools_SniperSquad.description>Сверхлюди с этим геном могут на время пожертвовать врождённой сверхточностью, чтобы на сутки поделиться своей меткостью со всеми вокруг.</SHG_Pools_SniperSquad.description>
+    <SHG_Pools_WindStep.label>шаг ветра</SHG_Pools_WindStep.label>
+    <SHG_Pools_WindStep.description>Сверхлюди с этим геном могут на время пожертвовать врождённой сверхскоростью, чтобы сутки парить над землёй.</SHG_Pools_WindStep.description>
+    <SHG_Pools_CrushingStrength.label>сокрушительная сила</SHG_Pools_CrushingStrength.label>
+    <SHG_Pools_CrushingStrength.description>Сверхлюди с этим геном могут разом высвободить всю свою сверхсилу и на час значительно увеличить урон в ближнем бою. После этого сверхсила на время иссякнет.</SHG_Pools_CrushingStrength.description>
+</LanguageData>

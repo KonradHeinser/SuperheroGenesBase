@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_FireBlast.label>огненный взрыв</SHG_FireBlast.label>
+    <SHG_FireBlast.description>Вызвать взрыв горючего, который сожжёт всё в зоне поражения.</SHG_FireBlast.description>
+    <SHG_AcidBlast.label>кислотный взрыв</SHG_AcidBlast.label>
+    <SHG_AcidBlast.description>Вызвать кислотный взрыв, который зальёт обширную площадь едким веществом.</SHG_AcidBlast.description>
+    <SHG_LightningBlast.label>электрический взрыв</SHG_LightningBlast.label>
+    <SHG_LightningBlast.description>Вызвать мощный электрический взрыв, который поразит током всё в зоне действия. Разряд слишком разрушителен, чтобы дать эффект ЭМИ.</SHG_LightningBlast.description>
+    <SHG_IceBlast.label>ледяной взрыв</SHG_IceBlast.label>
+    <SHG_IceBlast.description>Вызвать ледяной взрыв, наносящий тяжёлые обморожения.</SHG_IceBlast.description>
+    <SHG_ToxBlast.label>ядовитый взрыв</SHG_ToxBlast.label>
+    <SHG_ToxBlast.description>Вызвать ядовитый взрыв. В образовавшемся облаке яда организм накапливает токсины.</SHG_ToxBlast.description>
+    <SHG_EMPBlast.label>ЭМИ-взрыв</SHG_EMPBlast.label>
+    <SHG_EMPBlast.description>Вызвать электрический взрыв, который на время выведет из строя электронику в зоне поражения.</SHG_EMPBlast.description>
+    <SHG_FoamBlast.label>пенный взрыв</SHG_FoamBlast.label>
+    <SHG_FoamBlast.description>Вызвать взрыв пены, преграждающей огню путь.</SHG_FoamBlast.description>
+    <SHG_PetrificationBlast.label>окаменяющий взрыв</SHG_PetrificationBlast.label>
+    <SHG_PetrificationBlast.description>Вызвать окаменяющий взрыв. Частицы заряженного камня попадут в кровь всех в зоне взрыва. Одного взрыва недостаточно для полного окаменения. Крупные существа и те, у кого есть естественная защита от ударов, лучше сопротивляются окаменению.</SHG_PetrificationBlast.description>
+    <SHG_WaterBlast.label>водяной взрыв</SHG_WaterBlast.label>
+    <SHG_WaterBlast.description>Вызвать взрыв воды под давлением, наносящий небольшой урон и тушащий огонь. На цели останется странная водянистая пена. Она неприятна на ощупь, но, подобно огнетушащей пене, покрывает тело слоем, который некоторое время не даёт загореться снова.</SHG_WaterBlast.description>
+</LanguageData>

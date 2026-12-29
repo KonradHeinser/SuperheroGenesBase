@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Debuffer_Base.label>псионик-ослабитель</SHG_Psionist_Debuffer_Base.label>
+    <SHG_Psionist_Debuffer_Base.description>Психическое поле персонажа постоянно ослабляет врагов поблизости. Чтобы не загромождать вкладку, остальные эффекты скрыты, но они по-прежнему должны действовать на врагов в пределах поля.</SHG_Psionist_Debuffer_Base.description>
+    <SHG_Psionist_Debuffer_Debuff.label>во власти ослабителя</SHG_Psionist_Debuffer_Debuff.label>
+    <SHG_Psionist_Debuffer_Debuff.description>Персонаж попал под действие ауры псионика-ослабителя. Если вы видите эту запись, на персонажа действуют все штрафы ослабителя. Отдельные эффекты скрыты, чтобы не загромождать вкладку.</SHG_Psionist_Debuffer_Debuff.description>
+    <SHG_Psionist_TunnelVisionAura.label>аура туннельного зрения</SHG_Psionist_TunnelVisionAura.label>
+    <SHG_Psionist_TunnelVisionAura.description>Персонаж создаёт вокруг себя психическое поле, которое снижает точность ближайших врагов и мешает им уклоняться.</SHG_Psionist_TunnelVisionAura.description>
+    <SHG_Psionist_TunnelVision_Debuff.label>аура туннельного зрения</SHG_Psionist_TunnelVision_Debuff.label>
+    <SHG_Psionist_TunnelVision_Debuff.description>Под действием ауры псионика-ослабителя персонаж чаще промахивается и в него легче попасть.</SHG_Psionist_TunnelVision_Debuff.description>
+    <SHG_Psionist_PsychicAura_Dull.label>психическая аура (притупление)</SHG_Psionist_PsychicAura_Dull.label>
+    <SHG_Psionist_PsychicAura_Dull.description>Персонаж создаёт вокруг себя психическое поле, которое ослабляет и положительные, и отрицательные психические воздействия на ближайших врагов.</SHG_Psionist_PsychicAura_Dull.description>
+    <SHG_Psionist_PsychicAura_Dull_Debuff.label>психическая аура</SHG_Psionist_PsychicAura_Dull_Debuff.label>
+    <SHG_Psionist_PsychicAura_Dull_Debuff.description>Под действием ауры псионика-ослабителя все положительные и отрицательные психические эффекты слабее действуют на персонажа.</SHG_Psionist_PsychicAura_Dull_Debuff.description>
+    <SHG_Psionist_PsychicAura_Sensitive.label>психическая аура (чувствительность)</SHG_Psionist_PsychicAura_Sensitive.label>
+    <SHG_Psionist_PsychicAura_Sensitive.description>Персонаж создаёт вокруг себя психическое поле, которое повышает чувствительность ближайших врагов к психическим воздействиям.</SHG_Psionist_PsychicAura_Sensitive.description>
+    <SHG_Psionist_PsychicAura_Sensitive_Debuff.label>психическая аура</SHG_Psionist_PsychicAura_Sensitive_Debuff.label>
+    <SHG_Psionist_PsychicAura_Sensitive_Debuff.description>Под действием ауры псионика-ослабителя персонаж уязвимее для психических воздействий.</SHG_Psionist_PsychicAura_Sensitive_Debuff.description>
+    <SHG_Psionist_MolassesAura.label>аура вязкости</SHG_Psionist_MolassesAura.label>
+    <SHG_Psionist_MolassesAura.description>Персонаж создаёт вокруг себя психическое поле, которое замедляет ближайших врагов и мешает им уклоняться.</SHG_Psionist_MolassesAura.description>
+    <SHG_Psionist_Molasses_Debuff.label>аура вязкости</SHG_Psionist_Molasses_Debuff.label>
+    <SHG_Psionist_Molasses_Debuff.description>Под действием ауры псионика-ослабителя персонаж двигается медленнее и в него легче попасть.</SHG_Psionist_Molasses_Debuff.description>
+    <SHG_Psionist_AuraBurst.label>всплеск ауры</SHG_Psionist_AuraBurst.label>
+    <SHG_Psionist_AuraBurst.description>Ослабитель увеличивает радиус своей ауры до 22 клеток.</SHG_Psionist_AuraBurst.description>
+    <SHG_Psionist_GlassAura.label>аура хрупкости</SHG_Psionist_GlassAura.label>
+    <SHG_Psionist_GlassAura.description>Персонаж создаёт вокруг себя психическое поле, которое ослабляет естественную броню ближайших врагов и замедляет заживление их ран.</SHG_Psionist_GlassAura.description>
+    <SHG_Psionist_Glass_Debuff.label>аура хрупкости</SHG_Psionist_Glass_Debuff.label>
+    <SHG_Psionist_Glass_Debuff.description>Под действием ауры псионика-истощителя естественная броня персонажа стала слабее, а раны заживают медленнее.</SHG_Psionist_Glass_Debuff.description>
+    <SHG_Psionist_WoundErodingAura.label>аура растравления ран</SHG_Psionist_WoundErodingAura.label>
+    <SHG_Psionist_WoundErodingAura.description>Персонаж создаёт вокруг себя психическое поле, которое непрерывно растравляет раны ближайших врагов. Если ран несколько, обычно они просто медленнее заживают, а не усугубляются.</SHG_Psionist_WoundErodingAura.description>
+    <SHG_Psionist_WoundEroding_Debuff.label>аура растравления ран</SHG_Psionist_WoundEroding_Debuff.label>
+    <SHG_Psionist_WoundEroding_Debuff.description>Под действием ауры псионика-истощителя раны персонажа становятся всё тяжелее. Если ран несколько, эффект распределяется между ними.</SHG_Psionist_WoundEroding_Debuff.description>
+    <SHG_Psionist_EnergyBurnerAura.label>аура истощения</SHG_Psionist_EnergyBurnerAura.label>
+    <SHG_Psionist_EnergyBurnerAura.description>Персонаж создаёт вокруг себя психическое поле, которое непрерывно расходует запас питательных веществ ближайших врагов и снижает их урон в ближнем бою.</SHG_Psionist_EnergyBurnerAura.description>
+    <SHG_Psionist_EnergyBurner_Debuff.label>аура истощения</SHG_Psionist_EnergyBurner_Debuff.label>
+    <SHG_Psionist_EnergyBurner_Debuff.description>Под действием ауры псионика-истощителя персонаж постоянно теряет питательные вещества и наносит меньше урона в ближнем бою.</SHG_Psionist_EnergyBurner_Debuff.description>
+    <SHG_Psionist_ChannelAura.label>направление ауры</SHG_Psionist_ChannelAura.label>
+    <SHG_Psionist_ChannelAura.description>Истощитель увеличивает радиус своей ауры до 37 клеток.</SHG_Psionist_ChannelAura.description>
+    <SHG_Psionist_NauseousAura.label>аура тошноты</SHG_Psionist_NauseousAura.label>
+    <SHG_Psionist_NauseousAura.description>Персонаж создаёт вокруг себя психическое поле, которое вызывает у ближайших врагов частые приступы рвоты.</SHG_Psionist_NauseousAura.description>
+    <SHG_Psionist_Nauseous_Debuff.label>аура тошноты</SHG_Psionist_Nauseous_Debuff.label>
+    <SHG_Psionist_Nauseous_Debuff.description>Из-за ауры псионика-губителя персонажа часто рвёт.</SHG_Psionist_Nauseous_Debuff.description>
+    <SHG_Psionist_SiphonAura.stages.0.label>нет целей</SHG_Psionist_SiphonAura.stages.0.label>
+    <SHG_Psionist_SiphonAura.stages.13.label>высший уровень</SHG_Psionist_SiphonAura.stages.13.label>
+    <SHG_Psionist_SiphonAura.label>аура вытягивания</SHG_Psionist_SiphonAura.label>
+    <SHG_Psionist_SiphonAura.description>Персонаж создаёт вокруг себя психическое поле, которое увеличивает получаемый урон и замедляет заживление ран и выработку иммунитета у ближайших персонажей, которыми не управляет игрок. Чем больше таких персонажей рядом, тем быстрее у носителя идёт регенерация и вырабатывается иммунитет и тем меньше урона он получает. В отличие от большинства аур, эта действует постоянно и её радиус нельзя увеличить.</SHG_Psionist_SiphonAura.description>
+    <SHG_Psionist_Siphon_Debuff.label>аура вытягивания</SHG_Psionist_Siphon_Debuff.label>
+    <SHG_Psionist_Siphon_Debuff.description>Под действием ауры псионика-губителя персонаж получает больше урона, его раны заживают медленнее, а иммунитет вырабатывается дольше.</SHG_Psionist_Siphon_Debuff.description>
+    <SHG_Psionist_RuinTheWorld.label>погибель мира</SHG_Psionist_RuinTheWorld.label>
+    <SHG_Psionist_RuinTheWorld.description>Губитель увеличивает радиус своей ауры до 75 клеток.</SHG_Psionist_RuinTheWorld.description>
+</LanguageData>

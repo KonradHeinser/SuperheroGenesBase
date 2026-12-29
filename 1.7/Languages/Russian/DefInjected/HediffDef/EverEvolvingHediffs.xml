@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_EverEvolving_Foodless.comps.0.prependString>Ход эволюции: </SHG_EverEvolving_Foodless.comps.0.prependString>
+    <SHG_EverEvolving_Foodless.label>непрерывная эволюция (отказ от пищи)</SHG_EverEvolving_Foodless.label>
+    <SHG_EverEvolving_Foodless.description>Благодаря принятому веществу или внешнему воздействию персонаж преодолел ограничения собственного генетического кода. Это направление эволюции улучшает усвоение пищи, поэтому персонажу нужно меньше есть. С каждым шагом достижение следующего уровня занимает чуть больше времени. Предельное изменение скорости нарастания голода составляет -99%.</SHG_EverEvolving_Foodless.description>
+    <SHG_EverEvolving_Enlightenment.comps.0.prependString>Ход эволюции: </SHG_EverEvolving_Enlightenment.comps.0.prependString>
+    <SHG_EverEvolving_Enlightenment.label>непрерывная эволюция (просветление)</SHG_EverEvolving_Enlightenment.label>
+    <SHG_EverEvolving_Enlightenment.description>Благодаря принятому веществу или внешнему воздействию персонаж преодолел ограничения собственного генетического кода. Это направление эволюции помогает эффективнее обрабатывать новую информацию, ускоряя освоение навыков и исследования.</SHG_EverEvolving_Enlightenment.description>
+</LanguageData>

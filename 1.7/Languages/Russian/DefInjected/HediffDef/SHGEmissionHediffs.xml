@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_LimitlessPotential.label>скрытая опасность</SHG_Radiomancer_LimitlessPotential.label>
+    <SHG_Radiomancer_LimitlessPotential.description>Радиомант воздействовал на мозг персонажа небольшой дозой очищенной радиоактивной энергии. Теперь нужно следить, не появятся ли побочные эффекты.</SHG_Radiomancer_LimitlessPotential.description>
+    <SHG_Radiomancer_ExplosiveBlows.label>взрывные удары</SHG_Radiomancer_ExplosiveBlows.label>
+    <SHG_Radiomancer_ExplosiveBlows.description>Каждое попадание в ближнем бою наносит дополнительный урон всем врагам поблизости.</SHG_Radiomancer_ExplosiveBlows.description>
+    <SHG_Radiomancer_ExplosiveBlows.comps.2.appendString> зар. в запасе</SHG_Radiomancer_ExplosiveBlows.comps.2.appendString>
+</LanguageData>

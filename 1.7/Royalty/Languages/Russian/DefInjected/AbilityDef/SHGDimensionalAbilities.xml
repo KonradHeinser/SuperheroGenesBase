@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_GentleGas.label>разлом (спокойная газовая планета)</SHG_Psionist_GentleGas.label>
+    <SHG_Psionist_GentleGas.description>Окутать выбранное место огромным облаком дыма. Оно помешает работе большинства турелей и затруднит стрельбу сквозь дым.</SHG_Psionist_GentleGas.description>
+    <SHG_Psionist_Ocean.label>разлом (океан)</SHG_Psionist_Ocean.label>
+    <SHG_Psionist_Ocean.description>Залить выбранную область водой и потушить пожары. Повсюду останутся лужи, которые высохнут за несколько часов.\n\nВода потушит и горящих людей, но мысли о том, что они промокли насквозь, у них не возникнет.</SHG_Psionist_Ocean.description>
+    <SHG_Psionist_Psychedelic.label>разлом (психоделическая планета)</SHG_Psionist_Psychedelic.label>
+    <SHG_Psionist_Psychedelic.description>Открыть разлом на необитаемую психоделическую планету и выпустить тучи экзотических спор, от которых люди впадут в ярость берсерка.</SHG_Psionist_Psychedelic.description>
+    <SHG_Psionist_Asteroid.label>разлом (пояс астероидов)</SHG_Psionist_Asteroid.label>
+    <SHG_Psionist_Asteroid.description>Открыть разлом в пояс астероидов, откуда на выбранную область обрушится несколько небольших астероидов.</SHG_Psionist_Asteroid.description>
+    <SHG_Psionist_ViolentGas_Minor.label>малый разлом (бурная газовая планета)</SHG_Psionist_ViolentGas_Minor.label>
+    <SHG_Psionist_ViolentGas_Minor.description>Открыть небольшой разлом на бурную газовую планету и вызвать над выбранной областью краткую сухую грозу. Молнии будут бить около часа, после чего гроза утихнет.</SHG_Psionist_ViolentGas_Minor.description>
+    <SHG_Psionist_ViolentGas_Moderate.label>разлом (бурная газовая планета)</SHG_Psionist_ViolentGas_Moderate.label>
+    <SHG_Psionist_ViolentGas_Moderate.description>Открыть разлом на бурную газовую планету и вызвать над выбранной областью сухую грозу. Молнии будут бить около трёх часов, после чего гроза утихнет.</SHG_Psionist_ViolentGas_Moderate.description>
+    <SHG_Psionist_ViolentGas_Major.label>большой разлом (бурная газовая планета)</SHG_Psionist_ViolentGas_Major.label>
+    <SHG_Psionist_ViolentGas_Major.description>Открыть большой разлом на бурную газовую планету и вызвать над выбранной областью затяжную сухую грозу. Молнии будут бить около шести часов, после чего гроза утихнет.</SHG_Psionist_ViolentGas_Major.description>
+    <SHG_Psionist_IcePlanet.label>разлом (лёд)</SHG_Psionist_IcePlanet.label>
+    <SHG_Psionist_IcePlanet.description>Открыть разлом на ледяную планету. У всех в зоне действия мгновенно наступит переохлаждение на 60%. Защититься от этого невозможно.\n\nПри 62% переохлаждение угрожает жизни, а при 100% наступает смерть. Если жертвам и без того слишком холодно, переохлаждение усугубится и они быстро потеряют сознание. Самого псионика это тоже коснётся, если он окажется в зоне действия.</SHG_Psionist_IcePlanet.description>
+    <SHG_Psionist_Eldritch.label>разлом (жуткая планета)</SHG_Psionist_Eldritch.label>
+    <SHG_Psionist_Eldritch.description>Открыть разлом на жуткую планету и мгновенно повергнуть в ужас всех в зоне действия.</SHG_Psionist_Eldritch.description>
+    <SHG_Psionist_Chaotic.label>разлом (планета хаоса)</SHG_Psionist_Chaotic.label>
+    <SHG_Psionist_Chaotic.description>Открыть разлом на планету хаоса и выпустить смесь экзотических спор с неуправляемым действием. В отличие от спор с психоделической планеты, они воздействуют не только на участки мозга, отвечающие за гнев, и результат бывает самым разным.</SHG_Psionist_Chaotic.description>
+    <SHG_Psionist_PsychicAnomaly.label>разлом (психическая аномалия)</SHG_Psionist_PsychicAnomaly.label>
+    <SHG_Psionist_PsychicAnomaly.description>Подключиться к психической аномалии и на сутки свести к минимуму любой прирост нейроперегрева.\n\nИз-за особенностей расчёта нейроперегрева для особо затратных способностей может потребоваться снять ограничитель. Дело в том, что игра вычисляет множитель нейроперегрева в момент применения способности, а не заранее.</SHG_Psionist_PsychicAnomaly.description>
+    <SHG_Psionist_Star.label>разлом (звезда)</SHG_Psionist_Star.label>
+    <SHG_Psionist_Star.description>Открыть разлом к звезде, из которого хлынет мощный поток света и тепла. Разлом закроется примерно через сутки.</SHG_Psionist_Star.description>
+    <SHG_Psionist_Utopia.label>разлом (утопия)</SHG_Psionist_Utopia.label>
+    <SHG_Psionist_Utopia.description>Открыть разлом на утопическую планету и успокоить всех поблизости. Они станут работать продуктивнее и легче переносить тяготы своего далеко не идеального мира.</SHG_Psionist_Utopia.description>
+</LanguageData>

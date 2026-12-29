@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Flaw_Bloodthirsty.stages.0.label>кровожадность</SHG_Flaw_Bloodthirsty.stages.0.label>
+    <SHG_Flaw_Bloodthirsty.stages.0.description>Надо убивать... Слишком давно мне не доводилось никого убивать.</SHG_Flaw_Bloodthirsty.stages.0.description>
+    <SHG_Flaw_SuperMoodyAura.stages.0.label>аура тоски</SHG_Flaw_SuperMoodyAura.stages.0.label>
+    <SHG_Flaw_SuperMoodyAura.stages.0.description>Мне почему-то немного грустно.</SHG_Flaw_SuperMoodyAura.stages.0.description>
+    <SHG_Flaw_SuperRecluse.stages.0.label>отшельник в одиночестве</SHG_Flaw_SuperRecluse.stages.0.label>
+    <SHG_Flaw_SuperRecluse.stages.0.description>Какое облегчение — не нужно думать о других.</SHG_Flaw_SuperRecluse.stages.0.description>
+    <SHG_Flaw_SuperRecluse.stages.1.label>отшельник в маленькой группе</SHG_Flaw_SuperRecluse.stages.1.label>
+    <SHG_Flaw_SuperRecluse.stages.1.description>Хорошо, что мне приходится думать не о таком уж большом числе людей. В одиночестве было бы лучше, но и так неплохо.</SHG_Flaw_SuperRecluse.stages.1.description>
+    <SHG_Flaw_SuperRecluse.stages.2.label>отшельник в группе</SHG_Flaw_SuperRecluse.stages.2.label>
+    <SHG_Flaw_SuperRecluse.stages.2.description>Людей здесь становится как-то уж слишком много.</SHG_Flaw_SuperRecluse.stages.2.description>
+    <SHG_Flaw_SuperRecluse.stages.3.label>отшельник в толпе</SHG_Flaw_SuperRecluse.stages.3.label>
+    <SHG_Flaw_SuperRecluse.stages.3.description>Вокруг слишком много людей. Как тяжело думать обо всех сразу!</SHG_Flaw_SuperRecluse.stages.3.description>
+    <SHG_Flaw_SuperRecluse.stages.4.label>отшельник в давке</SHG_Flaw_SuperRecluse.stages.4.label>
+    <SHG_Flaw_SuperRecluse.stages.4.description>Мне приходится работать с такой уймой людей. Сил моих нет.</SHG_Flaw_SuperRecluse.stages.4.description>
+    <SHG_Flaw_TheLonelyKnight.stages.0.label>одинокий рыцарь</SHG_Flaw_TheLonelyKnight.stages.0.label>
+    <SHG_Flaw_TheLonelyKnight.stages.0.description>Ничто не мешает мне сосредоточиться. Хорошо.</SHG_Flaw_TheLonelyKnight.stages.0.description>
+    <SHG_Flaw_TheLonelyKnight.stages.1.label>одинокий рыцарь в маленькой группе</SHG_Flaw_TheLonelyKnight.stages.1.label>
+    <SHG_Flaw_TheLonelyKnight.stages.1.description>Даже самые могучие герои принимают помощь, когда она нужна. Главное, чтобы помощники не стали обузой.</SHG_Flaw_TheLonelyKnight.stages.1.description>
+    <SHG_Flaw_TheLonelyKnight.stages.2.label>одинокий рыцарь в группе</SHG_Flaw_TheLonelyKnight.stages.2.label>
+    <SHG_Flaw_TheLonelyKnight.stages.2.description>Людей здесь становится слишком много. Может, кому-то стоит перебраться в место побезопаснее.</SHG_Flaw_TheLonelyKnight.stages.2.description>
+    <SHG_Flaw_TheLonelyKnight.stages.3.label>одинокий рыцарь в толпе</SHG_Flaw_TheLonelyKnight.stages.3.label>
+    <SHG_Flaw_TheLonelyKnight.stages.3.description>Вокруг слишком много людей. Как тяжело думать обо всех сразу!</SHG_Flaw_TheLonelyKnight.stages.3.description>
+    <SHG_Flaw_TheLonelyKnight.stages.4.label>одинокий рыцарь в давке</SHG_Flaw_TheLonelyKnight.stages.4.label>
+    <SHG_Flaw_TheLonelyKnight.stages.4.description>Мне приходится работать с такой уймой людей. Может, мне лучше уйти.</SHG_Flaw_TheLonelyKnight.stages.4.description>
+    <Pyrophobia.stages.0.label>страх огня</Pyrophobia.stages.0.label>
+    <Pyrophobia.stages.0.description>От этого пламени мне не по себе. Такой обжигающий жар! Кажется, ещё миг, и оно набросится на меня!</Pyrophobia.stages.0.description>
+    <SHG_Hydrophobia.stages.0.label>водобоязнь</SHG_Hydrophobia.stages.0.label>
+    <SHG_Hydrophobia.stages.0.description>Страшно даже смотреть на воду. Скорей бы отсюда!</SHG_Hydrophobia.stages.0.description>
+    <SHG_Hydrophobia.stages.1.label>водобоязнь</SHG_Hydrophobia.stages.1.label>
+    <SHG_Hydrophobia.stages.1.description>От воды мне не по себе. Что притаилось в глубине и только ждёт, когда я потеряю бдительность?</SHG_Hydrophobia.stages.1.description>
+</LanguageData>

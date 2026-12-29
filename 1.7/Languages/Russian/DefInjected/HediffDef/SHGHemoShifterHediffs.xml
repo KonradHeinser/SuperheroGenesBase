@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_Hemoshift.label>гемоморфоз</SHG_Hemomancer_Hemoshift.label>
+    <SHG_Hemomancer_Hemoshift.description>Под действием гемогена строение тела персонажа слегка изменилось. Теперь ему присущи некоторые свойства определённого животного.</SHG_Hemomancer_Hemoshift.description>
+    <SHG_Hemomancer_Hemoshift.stages.0.label>черепаха</SHG_Hemomancer_Hemoshift.stages.0.label>
+    <SHG_Hemomancer_Hemoshift.stages.1.label>кролик</SHG_Hemomancer_Hemoshift.stages.1.label>
+    <SHG_Hemomancer_Hemoshift.stages.2.label>собака</SHG_Hemomancer_Hemoshift.stages.2.label>
+    <SHG_Hemomancer_Hemoshift.stages.3.label>кошка</SHG_Hemomancer_Hemoshift.stages.3.label>
+    <SHG_Hemomancer_Hemoshift.stages.4.label>змея</SHG_Hemomancer_Hemoshift.stages.4.label>
+    <SHG_Hemomancer_Hemoshift.stages.5.label>морская звезда</SHG_Hemomancer_Hemoshift.stages.5.label>
+    <SHG_Hemomancer_Hemoshift.stages.6.label>медведь</SHG_Hemomancer_Hemoshift.stages.6.label>
+    <SHG_Hemomancer_Hemoshift.stages.7.label>хамелеон</SHG_Hemomancer_Hemoshift.stages.7.label>
+    <SHG_Hemomancer_StarfishSplit.label>деление</SHG_Hemomancer_StarfishSplit.label>
+    <SHG_Hemomancer_StarfishSplit.description>Из сгустка гемогена в теле персонажа постепенно формируется его ребёнок. Смена облика этому не мешает. В случае смерти персонажа сгусток превратится в бесполезную массу, которую организм быстро уничтожит, если персонаж воскреснет.</SHG_Hemomancer_StarfishSplit.description>
+    <SHG_Hemomancer_BearHibernating.label>спячка</SHG_Hemomancer_BearHibernating.label>
+    <SHG_Hemomancer_BearHibernating.description>Гемоморф впал в спячку и почти не нуждается в пище.</SHG_Hemomancer_BearHibernating.description>
+    <SHG_Hemomancer_ChameleonInvisibility.label>хамелеон</SHG_Hemomancer_ChameleonInvisibility.label>
+    <SHG_Hemomancer_ChameleonInvisibility.description>Гемоморф сливается с окружением.</SHG_Hemomancer_ChameleonInvisibility.description>
+</LanguageData>

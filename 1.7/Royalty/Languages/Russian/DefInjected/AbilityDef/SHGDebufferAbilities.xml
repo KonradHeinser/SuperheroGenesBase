@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_PsychicAura_Dull.label>включить ауру притупления</SHG_Psionist_PsychicAura_Dull.label>
+    <SHG_Psionist_PsychicAura_Dull.description>Ослабить воздействие многих психических способностей на ближайших врагов. Если ни один мод не добавляет врагов, усиливающих своих соратников псионикой, пользы от этого мало, ведь штрафы от большинства аур тоже уменьшатся.</SHG_Psionist_PsychicAura_Dull.description>
+    <SHG_Psionist_PsychicAura_Sensitive.label>включить ауру чувствительности</SHG_Psionist_PsychicAura_Sensitive.label>
+    <SHG_Psionist_PsychicAura_Sensitive.description>Усилить воздействие многих психических способностей на ближайших врагов.</SHG_Psionist_PsychicAura_Sensitive.description>
+    <SHG_Psionist_AuraBurst.label>всплеск ауры</SHG_Psionist_AuraBurst.label>
+    <SHG_Psionist_AuraBurst.description>Временно увеличить радиус ауры ослабителя до 22 клеток.</SHG_Psionist_AuraBurst.description>
+    <SHG_Psionist_ChannelAura.label>направление ауры</SHG_Psionist_ChannelAura.label>
+    <SHG_Psionist_ChannelAura.description>Увеличить радиус ауры ослабителя до 37 клеток, оглушить псионика и окружить его психическим щитом. Щит защищает лишь от обычных дальнобойных атак, так что между истощителем и врагами лучше оставить хотя бы одну стену. Множители этой способности и всплеска ауры перемножаются.</SHG_Psionist_ChannelAura.description>
+    <SHG_Psionist_RuinTheWorld.label>погибель мира</SHG_Psionist_RuinTheWorld.label>
+    <SHG_Psionist_RuinTheWorld.description>Увеличить радиус ауры ослабителя до 75 клеток, оглушить псионика и окружить его психическим щитом. Щит защищает лишь от обычных дальнобойных атак, так что между истощителем и врагами лучше оставить хотя бы одну стену. Множители этой способности и всплеска ауры перемножаются.</SHG_Psionist_RuinTheWorld.description>
+</LanguageData>

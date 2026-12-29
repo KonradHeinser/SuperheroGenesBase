@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Proj_Bolt_Fire.label>огненный сгусток</SHG_Proj_Bolt_Fire.label>
+    <SHG_Proj_Bolt_Acid.label>кислотный сгусток</SHG_Proj_Bolt_Acid.label>
+    <SHG_Proj_Bolt_Lightning.label>разряд молнии</SHG_Proj_Bolt_Lightning.label>
+    <SHG_Proj_Bolt_Ice.label>ледяной сгусток</SHG_Proj_Bolt_Ice.label>
+    <SHG_Proj_Bolt_Toxic.label>ядовитый сгусток</SHG_Proj_Bolt_Toxic.label>
+    <SHG_Proj_Bolt_EMP.label>электрический разряд</SHG_Proj_Bolt_EMP.label>
+    <SHG_Proj_Bolt_Foam.label>сгусток пены</SHG_Proj_Bolt_Foam.label>
+    <SHG_Proj_Bolt_Petrification.label>окаменяющий сгусток</SHG_Proj_Bolt_Petrification.label>
+    <SHG_Proj_Bolt_Water.label>струя воды</SHG_Proj_Bolt_Water.label>
+</LanguageData>

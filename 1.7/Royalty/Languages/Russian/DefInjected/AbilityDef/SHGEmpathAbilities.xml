@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_DropTheirGuard.label>усыпление бдительности</SHG_Psionist_DropTheirGuard.label>
+    <SHG_Psionist_DropTheirGuard.description>Помочь другому персонажу почувствовать себя спокойнее рядом с умиротворителем.</SHG_Psionist_DropTheirGuard.description>
+    <SHG_Psionist_PsionicBond.label>псионическая связь</SHG_Psionist_PsionicBond.label>
+    <SHG_Psionist_PsionicBond.description>Установить связь с целью, повысив скорость работы и точность обоих участников.\n\nОдин персонаж не может получать бонусы сразу от нескольких связей. Но если несколько умиротворителей установят связи с другими персонажами, каждая пара с эффектом «Псионическая связь» увеличит общий бонус.</SHG_Psionist_PsionicBond.description>
+    <SHG_Psionist_BelovedLeader.label>любимый вождь</SHG_Psionist_BelovedLeader.label>
+    <SHG_Psionist_BelovedLeader.description>Произнести короткую речь, наполнив слова психической энергией, чтобы все ближайшие союзники почувствовали себя гораздо спокойнее рядом с объединителем.</SHG_Psionist_BelovedLeader.description>
+    <SHG_Psionist_UnshakableTeam.label>несокрушимая команда</SHG_Psionist_UnshakableTeam.label>
+    <SHG_Psionist_UnshakableTeam.description>Включить персонажа в псионическую сеть. При первом применении способности объединитель автоматически получает состояние «Несокрушимая команда», если другой объединитель ещё не подключил его к сети.</SHG_Psionist_UnshakableTeam.description>
+    <SHG_Psionist_OneOfAMillion.label>один из миллиона</SHG_Psionist_OneOfAMillion.label>
+    <SHG_Psionist_OneOfAMillion.description>На сутки снизить получаемый урон в зависимости от числа союзников поблизости. Если рядом не останется союзников, действие эффекта прекратится досрочно.</SHG_Psionist_OneOfAMillion.description>
+</LanguageData>

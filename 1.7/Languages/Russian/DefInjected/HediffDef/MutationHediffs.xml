@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SecondHeart.label>второе сердце</SecondHeart.label>
+    <SecondHeart.description>У персонажа есть второе сердце, которое ценой собственного разрушения один раз вернёт его к жизни. Когда второе сердце исчезнет, лёгкие сами изменят форму, чтобы работать в полную силу. По мере восстановления сердца они вновь начнут постепенно уменьшаться.</SecondHeart.description>
+    <SecondHeart.stages.0.label>второе сердце</SecondHeart.stages.0.label>
+    <SecondHeart.stages.1.label>почти сформировавшееся второе сердце</SecondHeart.stages.1.label>
+    <SecondHeart.stages.2.label>наполовину сформировавшееся второе сердце</SecondHeart.stages.2.label>
+    <SecondHeart.stages.3.label>восстановление второго сердца</SecondHeart.stages.3.label>
+    <SecondHeart.stages.4.label>второе сердце отсутствует</SecondHeart.stages.4.label>
+    <SecondHeart.stages.5.label>воскрешение</SecondHeart.stages.5.label>
+    <SHG_HALK.label>ХАЛК</SHG_HALK.label>
+    <SHG_HALK.description>Этот персонаж — Ходячая Агрессивная Лавина Крушения. Ничего общего с вымышленными суперсупергероями из древних историй.</SHG_HALK.description>
+    <SHG_HALK.stages.0.label>покой</SHG_HALK.stages.0.label>
+    <SHG_HALK.stages.1.label>бой</SHG_HALK.stages.1.label>
+    <SHG_HALK.stages.2.label>БУЙСТВО!!!</SHG_HALK.stages.2.label>
+    <SHG_UncontrollableMindReading.label>неконтролируемое чтение мыслей</SHG_UncontrollableMindReading.label>
+    <SHG_UncontrollableMindReading.description>Вы знаете, о чём думают окружающие, и знаете, что они сделают, ещё до того, как они сами об этом подумают.</SHG_UncontrollableMindReading.description>
+</LanguageData>

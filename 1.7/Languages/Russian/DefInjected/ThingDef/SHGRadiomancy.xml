@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_RadiationOrb.label>радиоактивная сфера</SHG_RadiationOrb.label>
+    <SHG_RadiationOrb.description>Сгусток нестабильной энергии в сферической оболочке из неизвестного материала. Радиоманты могут поглотить его, чтобы восполнить запас энергии. Хотя многим не по себе от одной мысли о том, чтобы носить такое с собой, исследование не выявило вредных последствий соседства со сферами. В ходе того же исследования внезапно обнаружился весьма неприятный побочный эффект прокола оболочки — мгновенная смерть от взрыва.</SHG_RadiationOrb.description>
+    <SHG_RadiationOrb.ingestible.ingestCommandString>Поглотить «{0}»</SHG_RadiationOrb.ingestible.ingestCommandString>
+    <SHG_RadiationOrb.ingestible.ingestReportString>Поглощает «{0}».</SHG_RadiationOrb.ingestible.ingestReportString>
+</LanguageData>

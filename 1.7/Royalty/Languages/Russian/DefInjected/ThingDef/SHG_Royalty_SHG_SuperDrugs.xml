@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_PsionistCreatingPill.label>таблетка псионика</SHG_PsionistCreatingPill.label>
+    <SHG_PsionistCreatingPill.description>Даёт ген псионика без побочных эффектов. Ген передаётся по наследству, даже если другие гены персонажа не наследуются. Если ген псионика уже есть, таблетка пропадёт зря. У персонажа появится пси-связь, если её ещё нет, но для освоения особых способностей псионика придётся искать пси-тренеры.</SHG_PsionistCreatingPill.description>
+</LanguageData>

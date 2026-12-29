@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Petrification.label>окаменение</SHG_Petrification.label>
+    <SHG_Petrification.description>Заряженная сверхчеловеком каменная пыль течёт по венам персонажа, постепенно оседая на стенках сосудов и в мышцах. Этот слой действует как подкожная броня, сковывая движения, но защищая от ударов. На восстановление после полного окаменения уходит не меньше 3/4 суток. Само полное окаменение обычно длится не дольше нескольких часов.</SHG_Petrification.description>
+    <SHG_Petrification.stages.0.label>вялость</SHG_Petrification.stages.0.label>
+    <SHG_Petrification.stages.1.label>затруднённые движения</SHG_Petrification.stages.1.label>
+    <SHG_Petrification.stages.2.label>скованность</SHG_Petrification.stages.2.label>
+    <SHG_Petrification.stages.3.label>свинцовая тяжесть</SHG_Petrification.stages.3.label>
+    <SHG_Petrification.stages.4.label>полное окаменение</SHG_Petrification.stages.4.label>
+    <SHG_Fear.label>страх</SHG_Fear.label>
+    <SHG_Fear.description>Персонаж испытывает страх под действием способности или атаки, заряженной психической энергией. Сердце бьётся чаще, возможны безрассудные поступки, а в крайних случаях — сердечная недостаточность. Чем сильнее страх, тем непредсказуемее поведение. От запредельного ужаса персонаж на время замкнётся в собственном сознании и не сможет пошевелиться.</SHG_Fear.description>
+    <SHG_Fear.stages.0.label>нервозность</SHG_Fear.stages.0.label>
+    <SHG_Fear.stages.1.label>тревога</SHG_Fear.stages.1.label>
+    <SHG_Fear.stages.2.label>испуг</SHG_Fear.stages.2.label>
+    <SHG_Fear.stages.3.label>ужас</SHG_Fear.stages.3.label>
+    <SHG_Fear.stages.4.label>паралич</SHG_Fear.stages.4.label>
+    <SHG_WateryFoam.label>водянистая пена</SHG_WateryFoam.label>
+    <SHG_WateryFoam.description>Струя воды под давлением рассекла кожу персонажа, и к месту пореза прилип сгусток пены. Она неприятна на ощупь, но, подобно огнетушащей пене, покрывает тело слоем, который ненадолго защищает от возгорания.</SHG_WateryFoam.description>
+    <SHG_BloodPillHigh.label>кровавая таблетка</SHG_BloodPillHigh.label>
+    <SHG_BloodPillHigh.description>Предотвращает заражение свежих ран, ускоряет заживление и помогает справиться с уже имеющимися инфекциями.</SHG_BloodPillHigh.description>
+</LanguageData>

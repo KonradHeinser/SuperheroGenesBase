@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Flaw_Weaponless.label>без оружия</SHG_Flaw_Weaponless.label>
+    <SHG_Flaw_Weaponless.description>Сверхлюди с этим геном не могут пользоваться никаким оружием, кроме собственных кулаков и, пожалуй, некоторых особых приспособлений.</SHG_Flaw_Weaponless.description>
+    <SHG_Flaw_Appareless.label>без одежды</SHG_Flaw_Appareless.label>
+    <SHG_Flaw_Appareless.description>Сверхлюди с этим геном не могут носить никакую одежду.</SHG_Flaw_Appareless.description>
+    <SHG_Flaw_Equipmentless.label>без снаряжения</SHG_Flaw_Equipmentless.label>
+    <SHG_Flaw_Equipmentless.description>Сверхлюди с этим геном не могут пользоваться никаким снаряжением.\n\n\nМышцы в комплект не входят. Возможны дополнительные условия и ограничения. Пожалуйста, не переписывайтесь во время драки.</SHG_Flaw_Equipmentless.description>
+</LanguageData>

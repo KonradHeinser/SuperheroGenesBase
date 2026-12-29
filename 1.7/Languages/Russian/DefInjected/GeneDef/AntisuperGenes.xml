@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <AntisuperDurability.label>крайняя хрупкость</AntisuperDurability.label>
+    <AntisuperDurability.description>Кожа сверхлюдей с этим геном настолько непрочна, что любой мало-мальски сильный удар может оказаться смертельным. Без крепкой брони им не обойтись.</AntisuperDurability.description>
+    <AntisuperHealing.label>крайне слабое заживление</AntisuperHealing.label>
+    <AntisuperHealing.description>У сверхлюдей с этим геном антитела и гемоглобин гораздо хуже справляются со своей работой. Им приходится всячески оберегать себя от болезней и травм.</AntisuperHealing.description>
+    <AntisuperIntelligence.label>крайне низкий интеллект</AntisuperIntelligence.label>
+    <AntisuperIntelligence.description>У сверхлюдей с этим геном мозг куда более гладкий, чем у обычных людей. Из-за этого они гораздо медленнее усваивают и применяют новые сведения.</AntisuperIntelligence.description>
+    <AntisuperPerception.label>крайне слабое восприятие</AntisuperPerception.label>
+    <AntisuperPerception.description>Сверхлюди с этим геном с трудом замечают даже то, что обычному человеку прямо-таки бросается в глаза.</AntisuperPerception.description>
+    <AntisuperPersuasion.label>крайняя непривлекательность</AntisuperPersuasion.label>
+    <AntisuperPersuasion.description>Этот ген чудовищно обезобразил сверхлюдей. Их речь тоже пострадала.</AntisuperPersuasion.description>
+    <AntisuperPrecision.label>крайняя неуклюжесть</AntisuperPrecision.label>
+    <AntisuperPrecision.description>Сверхлюди с этим геном исключительно неуклюжи, что сильно мешает им в бою.</AntisuperPrecision.description>
+    <AntisuperSpeed.label>крайняя медлительность</AntisuperSpeed.label>
+    <AntisuperSpeed.description>Сверхлюди с этим геном так чудовищно медлительны, что с трудом поспевают даже за одноногим человеком.</AntisuperSpeed.description>
+    <AntisuperStrength.label>крайняя слабость</AntisuperStrength.label>
+    <AntisuperStrength.description>Сверхлюди с этим геном до жалости слабы. Им трудно сражаться врукопашную и носить с собой хоть что-нибудь.</AntisuperStrength.description>
+</LanguageData>

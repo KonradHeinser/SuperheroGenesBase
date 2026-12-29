@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_DissipateEnergy.label>рассеивание энергии</SHG_Radiomancer_DissipateEnergy.label>
+    <SHG_Radiomancer_DissipateEnergy.description>Безопасно высвободить часть накопленной радиомантом энергии в окружающую среду. Из-за длительного применения и долгой перезарядки это далеко не самый удобный способ избавиться от радиации.</SHG_Radiomancer_DissipateEnergy.description>
+    <SHG_Radiomancer_GatherEnergy.label>сбор энергии</SHG_Radiomancer_GatherEnergy.label>
+    <SHG_Radiomancer_GatherEnergy.description>Поглотить немного энергии из окружающего воздуха. Из-за длительного применения и долгой перезарядки это далеко не самый удобный источник радиации.</SHG_Radiomancer_GatherEnergy.description>
+</LanguageData>

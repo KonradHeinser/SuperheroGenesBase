@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_RampantRegeneration.label>бурная регенерация</SHG_Radiomancer_RampantRegeneration.label>
+    <SHG_Radiomancer_RampantRegeneration.description>Радиоманты с этим геном могут направить немного радиоактивной энергии в кровь персонажа, отчего его раны начнут заживать с невероятной скоростью.</SHG_Radiomancer_RampantRegeneration.description>
+    <SHG_Radiomancer_MiniatureSun.label>миниатюрное солнце</SHG_Radiomancer_MiniatureSun.label>
+    <SHG_Radiomancer_MiniatureSun.description>Радиоманты с этим геном могут создать крошечную звезду. Она излучает огромное количество тепла и света, а через сутки рассеивается.</SHG_Radiomancer_MiniatureSun.description>
+    <SHG_Radiomancer_MiniatureSun.customEffectDescriptions.0>Радиомант с геном солнечной подзарядки может подзаряжаться рядом со звездой.</SHG_Radiomancer_MiniatureSun.customEffectDescriptions.0>
+    <SHG_Radiomancer_ExcitableCells.label>возбудимые клетки</SHG_Radiomancer_ExcitableCells.label>
+    <SHG_Radiomancer_ExcitableCells.description>Радиоманты с этим геном могут направить немного радиоактивной энергии в кровь персонажа, отчего он начнёт с невероятной скоростью справляться с инфекциями.</SHG_Radiomancer_ExcitableCells.description>
+    <SHG_Radiomancer_EverEvolving.label>непрерывная эволюция</SHG_Radiomancer_EverEvolving.label>
+    <SHG_Radiomancer_EverEvolving.description>Радиоманты с этим геном могут потратить много радиации, чтобы необратимо изменить свои соматические клетки. Это навсегда снизит потребность в пище и может дать случайный ген радиоманта.</SHG_Radiomancer_EverEvolving.description>
+    <SHG_Radiomancer_EverEvolving.customEffectDescriptions.0>Чем больше у персонажа генов радиоманта, тем меньше шанс получить новый.</SHG_Radiomancer_EverEvolving.customEffectDescriptions.0>
+    <SHG_Radiomancer_EverEvolving.customEffectDescriptions.1>Чтобы достичь предельного эффекта непрерывной эволюции и полностью избавиться от потребности в пище, потребуется больше десяти лет.</SHG_Radiomancer_EverEvolving.customEffectDescriptions.1>
+    <SHG_Radiomancer_EverEvolving.customEffectDescriptions.2>Полученные таким способом гены можно извлечь, но они не передаются по наследству.</SHG_Radiomancer_EverEvolving.customEffectDescriptions.2>
+    <SHG_Radiomancer_Mutate.label>мутация</SHG_Radiomancer_Mutate.label>
+    <SHG_Radiomancer_Mutate.description>Радиоманты с этим геном могут потратить немного радиации, чтобы вызвать у себя генетическую мутацию сверхчеловека. Она заменит уже имеющуюся мутацию, если та есть.</SHG_Radiomancer_Mutate.description>
+    <SHG_Radiomancer_ReformPart.label>восстановление части тела</SHG_Radiomancer_ReformPart.label>
+    <SHG_Radiomancer_ReformPart.description>Радиоманты с этим геном могут сосредоточить мощный поток радиации на клетках в выбранной области и вызвать быстрое восстановление утраченной части тела.</SHG_Radiomancer_ReformPart.description>
+    <SHG_Radiomancer_ReverseAging.label>обращение старения вспять</SHG_Radiomancer_ReverseAging.label>
+    <SHG_Radiomancer_ReverseAging.description>Радиоманты с этим геном могут слегка облучить другого персонажа, омолодив его внутренние органы и уменьшив биологический возраст на год.</SHG_Radiomancer_ReverseAging.description>
+    <SHG_Radiomancer_RefocusEnergy.label>перенаправление энергии</SHG_Radiomancer_RefocusEnergy.label>
+    <SHG_Radiomancer_RefocusEnergy.description>Радиоманты с этим геном могут использовать внутренний запас энергии как источник или как накопитель. В зависимости от выбранной способности на пару дней усталость будет накапливаться быстрее или медленнее. Противоположная способность на пару дней станет недоступна.</SHG_Radiomancer_RefocusEnergy.description>
+    <SHG_Radiomancer_RefocusEnergy.customEffectDescriptions.0>Если у радиоманта есть и ген «Без сна», обе способности не принесут ему ни пользы, ни вреда. По сути, они будут просто вырабатывать или сжигать энергию. Взаимная блокировка сохранится.</SHG_Radiomancer_RefocusEnergy.customEffectDescriptions.0>
+</LanguageData>

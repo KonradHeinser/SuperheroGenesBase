@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Tyrant_BreakWills.label>сломить волю</SHG_Psionist_Tyrant_BreakWills.label>
+    <SHG_Psionist_Tyrant_BreakWills.logRulesInitiator.rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] силой мысли подавляет чужую волю. Под воздействие попадает [RECIPIENT_nameDef].</li>
+    </SHG_Psionist_Tyrant_BreakWills.logRulesInitiator.rulesStrings>
+    <SHG_Psionist_EmpathOpinionManipulation.label>влияние эмпата</SHG_Psionist_EmpathOpinionManipulation.label>
+    <SHG_Psionist_EmpathOpinionManipulation.logRulesInitiator.rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] силой мысли внушает симпатию к себе. Под воздействие на время попадает [RECIPIENT_nameDef].</li>
+    </SHG_Psionist_EmpathOpinionManipulation.logRulesInitiator.rulesStrings>
+</LanguageData>

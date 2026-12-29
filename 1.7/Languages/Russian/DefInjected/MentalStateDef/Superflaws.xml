@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hydrophobia.label>паническое бегство от воды</SHG_Hydrophobia.label>
+    <SHG_Hydrophobia.beginLetterLabel>бегство от воды</SHG_Hydrophobia.beginLetterLabel>
+    <SHG_Hydrophobia.beginLetter>{0} в панике бежит прочь от водоёма.</SHG_Hydrophobia.beginLetter>
+    <SHG_Hydrophobia.recoveryMessage>{0} больше не убегает от воды.</SHG_Hydrophobia.recoveryMessage>
+    <SHG_Hydrophobia.baseInspectLine>Психическое состояние: бегство от воды</SHG_Hydrophobia.baseInspectLine>
+</LanguageData>

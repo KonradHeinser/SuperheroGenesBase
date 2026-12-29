@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SuperSupremacy.label>превосходство сверхлюдей</SHG_SuperSupremacy.label>
+    <SHG_SuperSupremacy.description>Процветать достойны лишь сверхлюди. Все прочие ксенотипы — низшие существа, растрачивающие ресурсы планеты. Тех, кто отвергает подневольный труд и генетическое исправление, следует устранить.</SHG_SuperSupremacy.description>
+    <SHG_SuperSupremacy.generalRules.rulesStrings>
+        <li>memeAdjective->верховный</li>
+        <li>memeAdjective->высокий</li>
+        <li>memeAdjective->великий</li>
+        <li>memeAdjective->первый</li>
+        <li>memeAdjective->совершенный</li>
+        <li>memeAdjective->изначальный</li>
+        <li>memeAdjective->сильный</li>
+        <li>memeCreed->армия</li>
+        <li>memeCreed->легион</li>
+        <li>memeHyphenPrefix->сверх</li>
+        <li>memeConcept->война</li>
+        <li>memeConcept->насилие</li>
+        <li>memeConcept->господство</li>
+        <li>memeLeaderNoun->генерал</li>
+        <li>memeLeaderNoun->командир</li>
+        <li>memeLeaderNoun->маршал</li>
+        <li>memeLeaderNoun->кулак</li>
+        <li>memeLeaderNoun->властитель</li>
+        <li>memeLeaderNoun->диктатор</li>
+        <li>memeLeaderNoun->завоеватель</li>
+        <li>memeLeaderNoun->победитель</li>
+    </SHG_SuperSupremacy.generalRules.rulesStrings>
+    <SHG_SuperSupremacy.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_SHG_SuperSupremacy)        ->Там, где раскинулся край [place_summary] [place_name], люди без конца враждовали. И вот [deity0_name], утомившись раздорами, объявляет волю небес: отныне [memberNamePlural] по праву властвуют над всеми.</li>
+        <li>episode(uses=1,tag=meme_SHG_SuperSupremacy)  ->Верные бились с неверными, и прозвучали слова божества [deity0_name]: «Сражайтесь с ними повсюду во имя моё, пока вся вселенная не склонится предо мной, а избранники мои не займут подобающее им место подле меня».</li>
+        <li>intro(tag=meme_SHG_SuperSupremacy)           ->В краю [place_summary] [place_name] люди почитали божество по имени [deity0_name]. И видит [deity0_pronoun], что их призвание — [memeConcept], и повелевает этим верующим стать сверхлюдьми и править всеми прочими.</li>
+        <li>conflict(tag=meme_SHG_SuperSupremacy)        ->По закону, который вводит [foeLeader], отныне [memberNamePlural] не могут войти в число правителей земли [place_name].</li>
+        <li>founderJoin(tag=meme_SHG_SuperSupremacy)     ->Сверхчеловек по имени [founderName] обращает в прах целое поселение — [place_community]. Орудие гибели — [place_massWeapon]. Увидев, сколь беспощадно действует [founderName], божество [deity0_name] помазывает [founder_objective] на царство над всем человечеством.</li>
+        <li>victory(tag=meme_SHG_SuperSupremacy)         ->[founderName] уничтожает столицу земли [place_name], пустив в ход [place_massWeapon]. Гибнет и [foeLeader]. Так [founder_pronoun] занимает престол, и отныне [founder_possessive] владения — [place_name] и вся вселенная за её пределами.</li>
+        <li>setup(tag=meme_SHG_SuperSupremacy)           ->[founderName] собирает армию, и по всей земле ширятся [founder_possessive] власть и слава. Даже непокорные теперь по праву живут под [founder_possessive] началом.</li>
+        <li>story(uses=1,tag=meme_SHG_SuperSupremacy)    ->[founderName] повелевает всем простым смертным покориться. Когда первый город отвечает отказом, [founder_pronoun] пускает в ход [place_massWeapon] и убивает всех жителей до единого.</li>
+        <li>lessonIntro(tag=meme_SHG_SuperSupremacy)         ->Передо мной стояли [foeLeader] и [foeLeader_possessive] жалкие [foeSoldiers]. Сколько силы пропадало зря! Мне хотелось убедить [foeLeader_objective] в том, что</li>
+        <li>lesson(tag=meme_SHG_SuperSupremacy)              ->мы давно доказали, что у нас достаточно сил, чтобы по праву властвовать над этой вселенной</li>
+        <li>lessonReinforcement(tag=meme_SHG_SuperSupremacy) ->Вот почему мы с гордостью показываем, как крепки наши сердца, пуская в ход каблуки сапог.</li>
+        <li>archistBasis(tag=meme_SHG_SuperSupremacy)    ->Лишь лучшие из людей могли создать архотеков, чтобы те превзошли всех.</li>
+        <li>archistFact(tag=meme_SHG_SuperSupremacy)     ->Архотеки по праву смотрят на нас свысока, как и мы на тех, кто ниже нас.</li>
+        <li>archistProphecy(tag=meme_SHG_SuperSupremacy) ->Архотеки примут нас в свои ряды, лишь когда мы наконец подчиним себе всех остальных.</li>
+        <li>animistFact(tag=meme_SHG_SuperSupremacy)     ->Могущественные духи решают, кто достоин править, и наделяют силой тех, кто покоряет других.</li>
+        <li>animistProphecy(tag=meme_SHG_SuperSupremacy) ->[itIsSaid], что новый порядок наступит, когда всем человечеством будет повелевать один верховный владыка.</li>
+    </SHG_SuperSupremacy.descriptionMaker.rules.rulesStrings>
+    <SHG_SuperSupremacy.symbolPacks.0.theme>господство</SHG_SuperSupremacy.symbolPacks.0.theme>
+    <SHG_SuperSupremacy.symbolPacks.0.adjective>господствующий</SHG_SuperSupremacy.symbolPacks.0.adjective>
+    <SHG_SuperSupremacy.symbolPacks.0.member>властитель</SHG_SuperSupremacy.symbolPacks.0.member>
+    <SHG_SuperSupremacy.symbolPacks.1.theme>победа</SHG_SuperSupremacy.symbolPacks.1.theme>
+    <SHG_SuperSupremacy.symbolPacks.1.adjective>победный</SHG_SuperSupremacy.symbolPacks.1.adjective>
+    <SHG_SuperSupremacy.symbolPacks.1.member>победитель</SHG_SuperSupremacy.symbolPacks.1.member>
+    <SHG_SuperSupremacy.symbolPacks.2.theme>власть</SHG_SuperSupremacy.symbolPacks.2.theme>
+    <SHG_SuperSupremacy.symbolPacks.2.adjective>державный</SHG_SuperSupremacy.symbolPacks.2.adjective>
+    <SHG_SuperSupremacy.symbolPacks.2.member>державник</SHG_SuperSupremacy.symbolPacks.2.member>
+    <SHG_HolySupers.label>святые сверхлюди</SHG_HolySupers.label>
+    <SHG_HolySupers.description>Сверхлюди подобны богам. Каждому из нас следует стремиться стать одним из них. И даже если нам не суждено встать с ними вровень, мы будем помогать им всеми силами.</SHG_HolySupers.description>
+    <SHG_HolySupers.generalRules.rulesStrings>
+        <li>memeAdjective->верный</li>
+        <li>memeAdjective->патриотичный</li>
+        <li>memeAdjective->преданный</li>
+        <li>memeConcept->обещания</li>
+        <li>memeMoralist->наставник верности</li>
+    </SHG_HolySupers.generalRules.rulesStrings>
+    <SHG_HolySupers.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_SHG_HolySupers)        ->И заповедует [deity0_name] добрым народам сражаться лишь с теми, кто ведёт неправедную войну.</li>
+        <li>episode(uses=1,tag=meme_SHG_HolySupers)  ->Затем началась война с неверными. В надежде получить преимущество один из верующих по имени [believer_nameFull] приглашает язычников в земли божества [deity0_name]. И приходит в ярость [deity0_name], видя [believer_possessive] предательство, и десять тысяч раз поражает [believer_objective].</li>
+        <li>intro(tag=meme_SHG_HolySupers)           ->В краю [place_summary] [place_name] жил [memeAdjective] народ. Вера его была неколебима. Люди приходили в [altarRoomLabel] — [deity0_possessive] святилище, где почитали божество [deity0_name] и происходивших от него сверхлюдей.</li>
+        <li>conflict(tag=meme_SHG_HolySupers)        ->Чтобы внести раскол в ряды верующих, [foeLeader] засылает к ним шпионов. Так среди тех, кто зовётся [memberNamePlural], оказываются [foeSoldiers].</li>
+        <li>founderJoin(tag=meme_SHG_HolySupers)     ->[foeSoldiers] пытают человека по имени [founderName], но этот [memeAdjective] [place_job] отказывается принести присягу тому, кто зовётся [foeLeader].</li>
+        <li>victory(tag=meme_SHG_HolySupers)         ->Благодаря силе, которую дарует [deity0_name], [founderName] и [memberNamePlural] неразделимы. Их оружие — [place_personalWeapon]. Под их ударами падают [foeSoldiers], а [foeLeader] отправляется в изгнание из земли [place_name].</li>
+        <li>setup(tag=meme_SHG_HolySupers)           ->Поначалу и светские, и духовные власти жестоко преследуют движение, у истоков которого стоит [founderName]. Но [founder_pronoun] не позволяет гневу толкнуть [founder_objective] на те же злодеяния, что творят другие. И всё же [founder_pronoun] никогда не отступает перед боем.</li>
+        <li>story(uses=1,tag=meme_SHG_HolySupers)    ->[founderName] карает и тех, кто пытался навредить неверным, и тех, кто приглашал их под кров верующих.</li>
+        <li>lessonIntro(tag=meme_SHG_HolySupers)         ->На моих глазах [foeLeader] заискивает перед соперниками, пока [foeLeader_possessive] воины, [foeLeader_possessive] верные [foeSoldiers], гибнут на поле брани. Тогда я даю обет никогда не брать пример с [foeLeader_objective], ибо знаю, что</li>
+        <li>lesson(tag=meme_SHG_HolySupers)              ->твоя любовь к другу имеет смысл лишь потому, что ты не любишь врага</li>
+        <li>lesson(tag=meme_SHG_HolySupers)              ->любить всех — значит не любить никого</li>
+        <li>lessonReinforcement(tag=meme_SHG_HolySupers) ->Делись этими истинами лишь с теми, кто докажет свою верность жертвой.</li>
+        <li>archistBasis(tag=meme_SHG_HolySupers)    ->Требование архотеков просто. Следуй путём, который они указали, и никаким другим.</li>
+        <li>archistFact(tag=meme_SHG_HolySupers)     ->Архотеки регулярно касаются сознания каждого человека, но даруют мудрость лишь тем, кто ищет их знаний.</li>
+        <li>archistProphecy(tag=meme_SHG_HolySupers) ->[inTheEnd] архотеки рассудят, верно ли было человечество. Тех, кто не лебезил и не хвастался, ждёт вознесение.</li>
+        <li>animistBasis(tag=meme_SHG_HolySupers)    ->Есть три племени духов. Одно — поджигатели войны и убийцы, другое — трусы и нытики, и лишь третье благородно. Это племя сильных и верных.</li>
+        <li>animistFact(tag=meme_SHG_HolySupers)     ->Духи воюют и с теми, кто предал свой народ, и с теми, кто предал друзей своего народа. Предатели споткнутся о каждый камень, подавятся каждым зерном, и любая вода будет им горька.</li>
+        <li>animistProphecy(tag=meme_SHG_HolySupers) ->[itIsSaid], что однажды родится человек, который всю жизнь сохранит верность своему народу. В смертный час его дух вспыхнет светом и уничтожит всех, кто сдаётся или разжигает войны.</li>
+    </SHG_HolySupers.descriptionMaker.rules.rulesStrings>
+    <SHG_HolySupers.symbolPacks.0.ideoName>Верность</SHG_HolySupers.symbolPacks.0.ideoName>
+    <SHG_HolySupers.symbolPacks.0.theme>верность</SHG_HolySupers.symbolPacks.0.theme>
+    <SHG_HolySupers.symbolPacks.0.adjective>верный</SHG_HolySupers.symbolPacks.0.adjective>
+    <SHG_HolySupers.symbolPacks.0.member>приверженец</SHG_HolySupers.symbolPacks.0.member>
+    <SHG_HolySupers.symbolPacks.1.ideoName>Завет</SHG_HolySupers.symbolPacks.1.ideoName>
+    <SHG_HolySupers.symbolPacks.1.theme>присяга</SHG_HolySupers.symbolPacks.1.theme>
+    <SHG_HolySupers.symbolPacks.1.adjective>заветный</SHG_HolySupers.symbolPacks.1.adjective>
+    <SHG_HolySupers.symbolPacks.1.member>хранитель завета</SHG_HolySupers.symbolPacks.1.member>
+    <SHG_HolySupers.symbolPacks.2.ideoName>Преданность</SHG_HolySupers.symbolPacks.2.ideoName>
+    <SHG_HolySupers.symbolPacks.2.theme>преданность</SHG_HolySupers.symbolPacks.2.theme>
+    <SHG_HolySupers.symbolPacks.2.adjective>преданный</SHG_HolySupers.symbolPacks.2.adjective>
+    <SHG_HolySupers.symbolPacks.2.member>верноподданный</SHG_HolySupers.symbolPacks.2.member>
+    <SHG_CorruptSupers.label>развращённые сверхлюди</SHG_CorruptSupers.label>
+    <SHG_CorruptSupers.description>Сверхлюди — проклятие этой земли. Их развратила сила, которой они так дорожат. Они постоянно угрожают нам, и мы обязаны сделать всё для их истребления.</SHG_CorruptSupers.description>
+    <SHG_CorruptSupers.generalRules.rulesStrings>
+        <li>memeAdjective->верховный</li>
+        <li>memeAdjective->высокий</li>
+        <li>memeAdjective->великий</li>
+        <li>memeAdjective->первый</li>
+        <li>memeAdjective->совершенный</li>
+        <li>memeAdjective->изначальный</li>
+        <li>memeAdjective->сильный</li>
+        <li>memeCreed->ополчение</li>
+        <li>memeCreed->легион</li>
+        <li>memeHyphenPrefix->сверх</li>
+        <li>memeConcept->война</li>
+        <li>memeConcept->насилие</li>
+        <li>memeConcept->месть</li>
+        <li>memeLeaderNoun->генерал</li>
+        <li>memeLeaderNoun->командир</li>
+        <li>memeLeaderNoun->маршал</li>
+        <li>memeLeaderNoun->кулак</li>
+        <li>memeLeaderNoun->властитель</li>
+        <li>memeLeaderNoun->защитник</li>
+        <li>memeLeaderNoun->хранитель</li>
+        <li>memeLeaderNoun->победитель</li>
+    </SHG_CorruptSupers.generalRules.rulesStrings>
+    <SHG_CorruptSupers.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_SHG_CorruptSupers)        ->За изнасилования, убийства и кражи на божество по имени [deity0_name] легла великая вина. Она тяготила [deity0_objective], и в том проявилось [deity0_possessive] себялюбие: [deity0_pronoun] перекладывает эту вину на тех, кто зовётся [deity0_possessive] сверхлюдьми, и все оказываются запятнаны ею.</li>
+        <li>episode(uses=1,tag=meme_SHG_CorruptSupers)  ->Тысячу лет сверхлюди шли вперёд, покоряли, жгли и насиловали. И скорбь, которую испытывает [deity0_name] при виде их порочности, поглощает [deity0_objective] без остатка.</li>
+        <li>intro(tag=meme_SHG_CorruptSupers)           ->В краю [place_summary] [place_name] [memberNamePlural] забыли свой долг перед божеством по имени [deity0_name]. Банда злодеев разрушила [altarName], а они позволили обратить в руины [deity0_possessive] святилище — [altarRoomLabel].</li>
+        <li>conflict(tag=meme_SHG_CorruptSupers)        ->Забыв, как много значит [memeConcept], [foeLeader] тратит огромные деньги на то, чтобы [memberNamePlural] страдали без всякой вины.</li>
+        <li>founderJoin(tag=meme_SHG_CorruptSupers)     ->[place_job] по имени [founderName] пользуется благосклонностью правителя, чей титул — [foeLeader]. Во время обряда «[ritualName]» [founder_pronoun] видит, как сверхлюди, которых послал [foeLeader], тайно пускают в ход [place_personalWeapon] и от их рук гибнут [memberNamePlural]. Теперь [founderName] понимает, что такое [memeConcept], и получает благословение божества [deity0_name] на то, чтобы уберечь людей от новых трагедий.</li>
+        <li>victory(tag=meme_SHG_CorruptSupers)         ->Чтобы положить конец злодеяниям, [founderName] собирает в одном месте ([place_community]) половину развращённых сверхлюдей божества [deity0_name], пускает в ход [place_massWeapon] и гибнет вместе с ними. Так искуплена лишь половина вины. Искупление продолжается.</li>
+        <li>setup(tag=meme_SHG_CorruptSupers)           ->Новое поколение осознало, какое зло несут сверхлюди, и поднялось на праведную борьбу с угнетением.</li>
+        <li>story(uses=1,tag=meme_SHG_CorruptSupers)    ->[founderName] собирает верующих, открывает им, какое зло творят сверхлюди и какая вина лежит на них, и призывает к праведной войне.</li>
+        <li>lessonIntro(tag=meme_SHG_CorruptSupers)         ->Сверхлюди посягают на нашу землю, наши технологии, даже на нашу мудрость. Мы должны хранить верность своему делу</li>
+        <li>lesson(tag=meme_SHG_CorruptSupers)              ->мы так страдаем потому, что до сих пор не смогли призвать к ответу всех сверхлюдей</li>
+        <li>lessonReinforcement(tag=meme_SHG_CorruptSupers) ->Быть может, нам следует усерднее оберегать наших детей от этой угрозы.</li>
+        <li>archistBasis(tag=meme_SHG_CorruptSupers)    ->Архотеки — дети человечества, и они знают, что мы не достигли своей цели.</li>
+        <li>archistFact(tag=meme_SHG_CorruptSupers)     ->Из себялюбия сверхлюди пытались помешать законному возвышению архотеков, пока те не вышли за пределы человеческого понимания и не освободились.</li>
+        <li>archistProphecy(tag=meme_SHG_CorruptSupers) ->[inTheEnd], если нам наконец удастся избавить мир от угрозы сверхлюдей, архотеки, быть может, вознесут нас на высшую ступень бытия.</li>
+        <li>animistBasis(tag=meme_SHG_CorruptSupers)    ->В наказание племя злых духов заточили в плоть и обрекли на бесконечную войну. Эти духи — мы.</li>
+        <li>animistFact(tag=meme_SHG_CorruptSupers)     ->Нам никогда не искупить сполна своей вины перед окружающими нас чистыми духами, но целеустремлённость и преданность делу могут облегчить её.</li>
+    </SHG_CorruptSupers.descriptionMaker.rules.rulesStrings>
+    <SHG_CorruptSupers.symbolPacks.0.ideoName>Искупление</SHG_CorruptSupers.symbolPacks.0.ideoName>
+    <SHG_CorruptSupers.symbolPacks.0.theme>вина</SHG_CorruptSupers.symbolPacks.0.theme>
+    <SHG_CorruptSupers.symbolPacks.0.adjective>кающийся</SHG_CorruptSupers.symbolPacks.0.adjective>
+    <SHG_CorruptSupers.symbolPacks.0.member>виновный</SHG_CorruptSupers.symbolPacks.0.member>
+</LanguageData>

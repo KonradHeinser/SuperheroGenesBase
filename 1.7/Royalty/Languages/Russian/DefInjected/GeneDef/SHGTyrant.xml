@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Tyrant.label>псионик-тиран</SHG_Psionist_Tyrant.label>
+    <SHG_Psionist_Tyrant.description>Псионики-тираны с рождения стремятся забрать себе всё, что им приглянется, и умеют добиваться своего с помощью псионики.</SHG_Psionist_Tyrant.description>
+    <SHG_Psionist_Dread.label>ужас</SHG_Psionist_Dread.label>
+    <SHG_Psionist_Dread.description>Ген позволяет на час повергнуть персонажа в ужас.</SHG_Psionist_Dread.description>
+    <SHG_Psionist_GraspHeart.label>сжатие сердца</SHG_Psionist_GraspHeart.label>
+    <SHG_Psionist_GraspHeart.description>Ген позволяет внушить персонажу ощущение, будто тиран сдавливает ему сердце.</SHG_Psionist_GraspHeart.description>
+    <SHG_Psionist_DestroyResistance.label>сломить сопротивление</SHG_Psionist_DestroyResistance.label>
+    <SHG_Psionist_DestroyResistance.description>Ген позволяет значительно снизить сопротивление персонажа, подобно способности «Слово доверия».</SHG_Psionist_DestroyResistance.description>
+    <SHG_Psionist_Legion.label>легион</SHG_Psionist_Legion.label>
+    <SHG_Psionist_Legion.description>Ген позволяет избавить персонажей поблизости от боли и повысить их устойчивость к стрессу и страху.</SHG_Psionist_Legion.description>
+    <SHG_Psionist_TyrantCorruptor.label>псионик-растлитель</SHG_Psionist_TyrantCorruptor.label>
+    <SHG_Psionist_TyrantCorruptor.description>Псионики-растлители славятся умением сеять хаос в рядах врагов. Враги сломлены, а всё их добро вдруг оказывается ничьим — бери не хочу.</SHG_Psionist_TyrantCorruptor.description>
+    <SHG_Psionist_InstigateConflict.label>разжигание конфликта</SHG_Psionist_InstigateConflict.label>
+    <SHG_Psionist_InstigateConflict.description>Ген позволяет заставить персонажей передраться между собой.</SHG_Psionist_InstigateConflict.description>
+    <SHG_Psionist_RendMinds.label>разрыв разума</SHG_Psionist_RendMinds.label>
+    <SHG_Psionist_RendMinds.description>Ген позволяет значительно снизить сопротивление сразу нескольких персонажей, подобно способности «Слово доверия».</SHG_Psionist_RendMinds.description>
+    <SHG_Psionist_InternalDebate.label>внутренний спор</SHG_Psionist_InternalDebate.label>
+    <SHG_Psionist_InternalDebate.description>Ген позволяет на время оглушить персонажа, вызвав в его сознании внутренний конфликт.</SHG_Psionist_InternalDebate.description>
+    <SHG_Psionist_Despair.label>отчаяние</SHG_Psionist_Despair.label>
+    <SHG_Psionist_Despair.description>Ген позволяет на полчаса повергнуть в ужас целую группу персонажей.</SHG_Psionist_Despair.description>
+    <SHG_Psionist_TyrantConqueror.label>псионик-завоеватель</SHG_Psionist_TyrantConqueror.label>
+    <SHG_Psionist_TyrantConqueror.description>Чего бы ни пожелал завоеватель, пока он жив, он найдёт способ это заполучить. А если по пути удастся кого-нибудь сокрушить, тем лучше.</SHG_Psionist_TyrantConqueror.description>
+    <SHG_Psionist_EmpiresWillFall.label>империи падут</SHG_Psionist_EmpiresWillFall.label>
+    <SHG_Psionist_EmpiresWillFall.description>Ген даёт могущественную способность, которая может ввергнуть значительную часть людей на карте в убийственную ярость.</SHG_Psionist_EmpiresWillFall.description>
+    <SHG_Psionist_YouWillSubmit.label>вы покоритесь</SHG_Psionist_YouWillSubmit.label>
+    <SHG_Psionist_YouWillSubmit.description>Ген позволяет значительно снизить сопротивление целой группы персонажей и затуманить их разум ложным ощущением счастья, ещё больше облегчая вербовку.</SHG_Psionist_YouWillSubmit.description>
+    <SHG_Psionist_GazeIntoTheAbyss.label>взгляд в бездну</SHG_Psionist_GazeIntoTheAbyss.label>
+    <SHG_Psionist_GazeIntoTheAbyss.description>Ген позволяет на полчаса парализовать страхом целую группу персонажей.</SHG_Psionist_GazeIntoTheAbyss.description>
+</LanguageData>

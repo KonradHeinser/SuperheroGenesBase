@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_ShiftNormal.label>гемоморфоз (обычный облик)</SHG_Hemomancer_ShiftNormal.label>
+    <SHG_Hemomancer_ShiftNormal.description>Вернуть тело в исходное состояние.</SHG_Hemomancer_ShiftNormal.description>
+    <SHG_Hemomancer_Turtle.label>гемоморфоз (черепаха)</SHG_Hemomancer_Turtle.label>
+    <SHG_Hemomancer_Turtle.description>Усилить защиту от ударов и проникающих повреждений ценой снижения подвижности.</SHG_Hemomancer_Turtle.description>
+    <SHG_Hemomancer_Rabbit.label>гемоморфоз (кролик)</SHG_Hemomancer_Rabbit.label>
+    <SHG_Hemomancer_Rabbit.description>Повысить скорость передвижения ценой ухудшения пищеварения.</SHG_Hemomancer_Rabbit.description>
+    <SHG_Hemomancer_Dog.label>гемоморфоз (собака)</SHG_Hemomancer_Dog.label>
+    <SHG_Hemomancer_Dog.description>Снизить порог нервного срыва ценой ухудшения фильтрации крови.</SHG_Hemomancer_Dog.description>
+    <SHG_Hemomancer_Cat.label>гемоморфоз (кошка)</SHG_Hemomancer_Cat.label>
+    <SHG_Hemomancer_Cat.description>Повысить шанс уворота в рукопашной ценой ухудшения речи.</SHG_Hemomancer_Cat.description>
+    <SHG_Hemomancer_Snake.label>гемоморфоз (змея)</SHG_Hemomancer_Snake.label>
+    <SHG_Hemomancer_Snake.description>Обрести невосприимчивость к токсинам и способность почти мгновенно выпускать ядовитый сгусток на небольшое расстояние.</SHG_Hemomancer_Snake.description>
+    <SHG_Hemomancer_Starfish.label>гемоморфоз (морская звезда)</SHG_Hemomancer_Starfish.label>
+    <SHG_Hemomancer_Starfish.description>Обрести способность к бесполому размножению. После её применения потомство появится через сутки.</SHG_Hemomancer_Starfish.description>
+    <SHG_Hemomancer_Bear.label>гемоморфоз (медведь)</SHG_Hemomancer_Bear.label>
+    <SHG_Hemomancer_Bear.description>Повысить урон в ближнем бою ценой снижения точности стрельбы и обрести способность впадать в спячку.</SHG_Hemomancer_Bear.description>
+    <SHG_Hemomancer_Chameleon.label>гемоморфоз (хамелеон)</SHG_Hemomancer_Chameleon.label>
+    <SHG_Hemomancer_Chameleon.description>Обрести способность становиться невидимым.</SHG_Hemomancer_Chameleon.description>
+    <SHG_Hemomancer_ShiftSnakeBolt.label>змеиный сгусток яда</SHG_Hemomancer_ShiftSnakeBolt.label>
+    <SHG_Hemomancer_ShiftSnakeBolt.description>Выпустить ядовитый сгусток в ближайшего врага. Урон тот же, что у обычного ядовитого сгустка, но дальность гораздо меньше. Выстрел происходит почти мгновенно, так что прервать его невозможно.</SHG_Hemomancer_ShiftSnakeBolt.description>
+    <SHG_Hemomancer_ShiftStarfishStartSplitting.label>начать деление</SHG_Hemomancer_ShiftStarfishStartSplitting.label>
+    <SHG_Hemomancer_ShiftStarfishStartSplitting.description>Собрать большое количество гемогена в сгусток, из которого начнёт развиваться человек. Процесс займёт 1 день. Прервать его может только смерть. Во время развития гемоморф может свободно менять облик.</SHG_Hemomancer_ShiftStarfishStartSplitting.description>
+    <SHG_Hemomancer_ShiftBearHibernation.label>спячка</SHG_Hemomancer_ShiftBearHibernation.label>
+    <SHG_Hemomancer_ShiftBearHibernation.description>Потратить немного гемогена и впасть в спячку на 1 день, почти полностью избавившись на это время от потребности в пище.</SHG_Hemomancer_ShiftBearHibernation.description>
+    <SHG_Hemomancer_ShiftChameleonInvisibility.label>хамелеон</SHG_Hemomancer_ShiftChameleonInvisibility.label>
+    <SHG_Hemomancer_ShiftChameleonInvisibility.description>Потратить много гемогена и стать невидимым на полчаса. Каждое повторное применение продлевает невидимость ещё на час.</SHG_Hemomancer_ShiftChameleonInvisibility.description>
+</LanguageData>

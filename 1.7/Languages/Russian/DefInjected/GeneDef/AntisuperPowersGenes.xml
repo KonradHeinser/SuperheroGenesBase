@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_AntiPower_Durability.label>антиспособность (прочность)</SHG_AntiPower_Durability.label>
+    <SHG_AntiPower_Durability.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы.</SHG_AntiPower_Durability.description>
+    <SHG_AntiPower_Healing.label>антиспособность (заживление)</SHG_AntiPower_Healing.label>
+    <SHG_AntiPower_Healing.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы и даже может его ускорить.</SHG_AntiPower_Healing.description>
+    <SHG_AntiPower_Intelligence.label>антиспособность (интеллект)</SHG_AntiPower_Intelligence.label>
+    <SHG_AntiPower_Intelligence.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы и даже может его ускорить.</SHG_AntiPower_Intelligence.description>
+    <SHG_AntiPower_Perception.label>антиспособность (восприятие)</SHG_AntiPower_Perception.label>
+    <SHG_AntiPower_Perception.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы и даже может его ускорить.</SHG_AntiPower_Perception.description>
+    <SHG_AntiPower_Persuasion.label>антиспособность (обаяние)</SHG_AntiPower_Persuasion.label>
+    <SHG_AntiPower_Persuasion.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы и даже может его ускорить.</SHG_AntiPower_Persuasion.description>
+    <SHG_AntiPower_Precision.label>антиспособность (точность)</SHG_AntiPower_Precision.label>
+    <SHG_AntiPower_Precision.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы и даже может его ускорить.</SHG_AntiPower_Precision.description>
+    <SHG_AntiPower_Speed.label>антиспособность (скорость)</SHG_AntiPower_Speed.label>
+    <SHG_AntiPower_Speed.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы и даже может его ускорить.</SHG_AntiPower_Speed.description>
+    <SHG_AntiPower_Strength.label>антиспособность (сила)</SHG_AntiPower_Strength.label>
+    <SHG_AntiPower_Strength.description>Носители этого гена могут обратить собственную слабость в оружие, поражающее всех вокруг без разбора.\n\nМожно применить несколько антиспособностей подряд, и их эффекты сложатся. Это не отсрочит наступление комы и даже может его ускорить.</SHG_AntiPower_Strength.description>
+</LanguageData>

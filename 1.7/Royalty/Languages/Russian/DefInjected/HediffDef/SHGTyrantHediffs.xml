@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_March.label>МАРШ</SHG_Psionist_March.label>
+    <SHG_Psionist_March.description>Психический приказ заставляет персонажа двигаться быстрее.</SHG_Psionist_March.description>
+    <SHG_Psionist_GraspHeart.label>сжатие сердца</SHG_Psionist_GraspHeart.label>
+    <SHG_Psionist_GraspHeart.description>Псионик-тиран воздействует на разум персонажа, отчего сердце бьётся с перебоями.</SHG_Psionist_GraspHeart.description>
+    <SHG_Psionist_Forfeit.label>СДАВАЙСЯ</SHG_Psionist_Forfeit.label>
+    <SHG_Psionist_Forfeit.description>Из-за психического приказа персонаж почти не может двигаться.</SHG_Psionist_Forfeit.description>
+    <SHG_Psionist_Legion.label>легион</SHG_Psionist_Legion.label>
+    <SHG_Psionist_Legion.description>Псионик-тиран подавляет боль и страх персонажа. Чем выше психочувствительность персонажа, тем сильнее меняются его восприимчивость к страху и порог нервного срыва.</SHG_Psionist_Legion.description>
+    <SHG_Psionist_EmpiresWillFall.label>крушение империй</SHG_Psionist_EmpiresWillFall.label>
+    <SHG_Psionist_EmpiresWillFall.description>Завоеватель яснее мыслит, когда может беспрепятственно сеять хаос и разрушение. Королевства сгорят, и на их пепелище он воздвигнет свою империю.</SHG_Psionist_EmpiresWillFall.description>
+    <SHG_Psionist_YouWillSubmit.label>вы покоритесь</SHG_Psionist_YouWillSubmit.label>
+    <SHG_Psionist_YouWillSubmit.description>Псионик-завоеватель полностью подчинил себе разум персонажа, затуманив его мысли.</SHG_Psionist_YouWillSubmit.description>
+</LanguageData>

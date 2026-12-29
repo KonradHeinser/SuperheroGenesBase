@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_FireBurst.label>волна огня</SHG_FireBurst.label>
+    <SHG_FireBurst.description>Носители этого гена могут поджечь всё вокруг себя.\n\nОт огня эта способность не защищает, так что позаботьтесь о защите.</SHG_FireBurst.description>
+    <SHG_AcidBurst.label>волна кислоты</SHG_AcidBurst.label>
+    <SHG_AcidBurst.description>Носители этого гена могут выплеснуть волну кислоты, разъедающей всё вокруг.</SHG_AcidBurst.description>
+    <SHG_LightningBurst.label>волна молний</SHG_LightningBurst.label>
+    <SHG_LightningBurst.description>Носители этого гена могут выпустить волну молний, поражающую током всё вокруг. Молнии настолько мощные, что электроника сгорает дотла, а не просто отключается.</SHG_LightningBurst.description>
+    <SHG_IceBurst.label>волна холода</SHG_IceBurst.label>
+    <SHG_IceBurst.description>Носители этого гена могут выпустить волну леденящего холода, вызывающую обморожения у всех вокруг.</SHG_IceBurst.description>
+    <SHG_ToxicBurst.label>волна яда</SHG_ToxicBurst.label>
+    <SHG_ToxicBurst.description>Носители этого гена могут выпустить волну токсинов, отравляющую всех вокруг.</SHG_ToxicBurst.description>
+    <SHG_EMPBurst.label>волна ЭМИ</SHG_EMPBurst.label>
+    <SHG_EMPBurst.description>Носители этого гена могут выпустить волну электричества, на время отключающую всю электронику вокруг.</SHG_EMPBurst.description>
+    <SHG_FoamBurst.label>волна пены</SHG_FoamBurst.label>
+    <SHG_FoamBurst.description>Носители этого гена могут выпустить волну пены, которая гасит все пожары поблизости и покрывает окружающих защитным слоем.</SHG_FoamBurst.description>
+    <SHG_PetrificationBurst.label>волна окаменения</SHG_PetrificationBurst.label>
+    <SHG_PetrificationBurst.description>Носители этого гена могут выпустить волну заряженной каменной пыли, которая, подобно яду, проникает в кровь всех вокруг. Пыль скапливается вокруг вен и мышц, постепенно уплотняясь и всё сильнее сковывая движения.</SHG_PetrificationBurst.description>
+    <SHG_PetrificationBurst.customEffectDescriptions.0>Само по себе окаменение не убивает и со временем проходит.</SHG_PetrificationBurst.customEffectDescriptions.0>
+    <SHG_PetrificationBurst.customEffectDescriptions.1>Окаменение слабее действует на крупных существ и цели с более прочной естественной бронёй.</SHG_PetrificationBurst.customEffectDescriptions.1>
+    <SHG_WaterBurst.label>волна воды</SHG_WaterBurst.label>
+    <SHG_WaterBurst.description>Носители этого гена могут выпустить во все стороны струи воды под давлением. Вода тушит огонь и оставляет на всех вокруг хлопья странной водянистой пены. Ощущение крайне неприятное, зато защищает она почти как огнетушащая пена.</SHG_WaterBurst.description>
+    <SHG_SmokeBomb.label>дымовая шашка</SHG_SmokeBomb.label>
+    <SHG_SmokeBomb.description>Носители этого гена могут выпустить дым, который на время оглушит всех вокруг.</SHG_SmokeBomb.description>
+</LanguageData>

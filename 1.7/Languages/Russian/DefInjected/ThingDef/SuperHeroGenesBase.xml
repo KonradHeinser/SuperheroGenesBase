@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SuperLeaving.label>сверхчеловек (взлёт)</SuperLeaving.label>
+    <SuperArriving.label>летящий персонаж</SuperArriving.label>
+    <SuperLanding.label>приземление сверхчеловека</SuperLanding.label>
+    <SHG_FlightPod.label>летящий персонаж</SHG_FlightPod.label>
+    <SHG_FlightPod.description>Сверхчеловек, способный самостоятельно перемещаться в разные точки мира.</SHG_FlightPod.description>
+</LanguageData>

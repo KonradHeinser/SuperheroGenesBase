@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_LesserSuperRegeneration.label>малая сверхрегенерация</SHG_LesserSuperRegeneration.label>
+    <SHG_LesserSuperRegeneration.description>Каждые сутки отрастает одна часть тела. Конечности обычно требуют больше времени, поскольку на каждый палец руки или ноги уходит ещё по суткам.</SHG_LesserSuperRegeneration.description>
+    <SHG_SuperRegeneration.label>сверхрегенерация</SHG_SuperRegeneration.label>
+    <SHG_SuperRegeneration.description>Тело сверхчеловека непрерывно регенерирует. Со временем восстановятся даже утраченные части тела. На восстановление сложных частей тела, например рук, уходит больше времени, поскольку нужно заново вырастить и все их подвижные части. Даже на один палец может уйти немало времени.</SHG_SuperRegeneration.description>
+    <SHG_Restraint.label>сдержанность</SHG_Restraint.label>
+    <SHG_Restraint.description>Насколько сильно персонаж сдерживает свои удары.</SHG_Restraint.description>
+    <SHG_Restraint.stages.1.label>сдерживаться</SHG_Restraint.stages.1.label>
+    <SHG_Restraint.stages.2.label>сильно сдерживаться</SHG_Restraint.stages.2.label>
+</LanguageData>

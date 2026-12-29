@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_Shifter.label>оборотень</SHG_Hemomancer_Shifter.label>
+    <SHG_Hemomancer_Shifter.description>С помощью гемогена оборотни слегка меняют строение тела, перенимая свойства животных без внешних изменений.</SHG_Hemomancer_Shifter.description>
+    <SHG_Hemomancer_Shifter.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_Shifter.customEffectDescriptions.0>
+    <SHG_Hemomancer_Turtle.label>гемоморфоз (черепаха)</SHG_Hemomancer_Turtle.label>
+    <SHG_Hemomancer_Turtle.description>Оборотни с этим геном могут изменить своё тело, усилив естественную броню ценой снижения подвижности.</SHG_Hemomancer_Turtle.description>
+    <SHG_Hemomancer_Turtle.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_Turtle.customEffectDescriptions.0>
+    <SHG_Hemomancer_Rabbit.label>гемоморфоз (кролик)</SHG_Hemomancer_Rabbit.label>
+    <SHG_Hemomancer_Rabbit.description>Оборотни с этим геном могут изменить своё тело, повысив скорость передвижения ценой ухудшения пищеварения.</SHG_Hemomancer_Rabbit.description>
+    <SHG_Hemomancer_Rabbit.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_Rabbit.customEffectDescriptions.0>
+    <SHG_Hemomancer_Dog.label>гемоморфоз (собака)</SHG_Hemomancer_Dog.label>
+    <SHG_Hemomancer_Dog.description>Оборотни с этим геном могут изменить своё тело, снизив порог нервного срыва ценой ухудшения фильтрации крови.</SHG_Hemomancer_Dog.description>
+    <SHG_Hemomancer_Dog.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_Dog.customEffectDescriptions.0>
+    <SHG_Hemomancer_Cat.label>гемоморфоз (кошка)</SHG_Hemomancer_Cat.label>
+    <SHG_Hemomancer_Cat.description>Оборотни с этим геном могут изменить своё тело, повысив шанс уворота в рукопашной ценой ухудшения речи.</SHG_Hemomancer_Cat.description>
+    <SHG_Hemomancer_Cat.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_Cat.customEffectDescriptions.0>
+    <SHG_Hemomancer_Morph.label>гемоморф</SHG_Hemomancer_Morph.label>
+    <SHG_Hemomancer_Morph.description>С помощью гемогена гемоморфы могут приспосабливать своё тело к более специфическим задачам. Обычно у таких превращений нет постоянных побочных эффектов, как у оборотней, но из-за причудливой природы этих способностей пользоваться ими бывает сложнее.</SHG_Hemomancer_Morph.description>
+    <SHG_Hemomancer_Snake.label>гемоморфоз (змея)</SHG_Hemomancer_Snake.label>
+    <SHG_Hemomancer_Snake.description>Гемоморфы с этим геном могут изменить своё тело, приобретая невосприимчивость к токсинам и способность почти мгновенно выпускать ядовитый сгусток на небольшое расстояние.</SHG_Hemomancer_Snake.description>
+    <SHG_Hemomancer_Starfish.label>гемоморфоз (морская звезда)</SHG_Hemomancer_Starfish.label>
+    <SHG_Hemomancer_Starfish.description>Гемоморфы с этим геном могут изменить своё тело и обрести способность к бесполому размножению. После её применения потомство появится через сутки.</SHG_Hemomancer_Starfish.description>
+    <SHG_Hemomancer_Bear.label>гемоморфоз (медведь)</SHG_Hemomancer_Bear.label>
+    <SHG_Hemomancer_Bear.description>Гемоморфы с этим геном могут изменить своё тело, повысив урон в ближнем бою ценой снижения точности стрельбы. Они также получают способность впадать в спячку.</SHG_Hemomancer_Bear.description>
+    <SHG_Hemomancer_Bear.customEffectDescriptions.0>Сила эффекта зависит от мастерства.</SHG_Hemomancer_Bear.customEffectDescriptions.0>
+    <SHG_Hemomancer_Chameleon.label>гемоморфоз (хамелеон)</SHG_Hemomancer_Chameleon.label>
+    <SHG_Hemomancer_Chameleon.description>Гемоморфы с этим геном могут изменить своё тело и обрести способность становиться невидимыми.</SHG_Hemomancer_Chameleon.description>
+</LanguageData>

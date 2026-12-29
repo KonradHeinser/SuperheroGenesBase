@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Debuffer.label>псионик-ослабитель</SHG_Psionist_Debuffer.label>
+    <SHG_Psionist_Debuffer.description>Псиоников-ослабителей постоянно окружают ауры, под действием которых врагов легче убить.</SHG_Psionist_Debuffer.description>
+    <SHG_Psionist_TunnelVisionAura.label>аура туннельного зрения</SHG_Psionist_TunnelVisionAura.label>
+    <SHG_Psionist_TunnelVisionAura.description>Вокруг носителя постоянно действует аура, которая снижает точность и шанс уворота в рукопашной.</SHG_Psionist_TunnelVisionAura.description>
+    <SHG_Psionist_MolassesAura.label>аура вязкости</SHG_Psionist_MolassesAura.label>
+    <SHG_Psionist_MolassesAura.description>Вокруг носителя постоянно действует аура, которая снижает скорость передвижения и шанс уворота в рукопашной.</SHG_Psionist_MolassesAura.description>
+    <SHG_Psionist_PsychicAlterationAura.label>аура психических изменений</SHG_Psionist_PsychicAlterationAura.label>
+    <SHG_Psionist_PsychicAlterationAura.description>Вокруг носителя постоянно действует аура, которая меняет психочувствительность.</SHG_Psionist_PsychicAlterationAura.description>
+    <SHG_Psionist_AuraBurst.label>всплеск ауры</SHG_Psionist_AuraBurst.label>
+    <SHG_Psionist_AuraBurst.description>Псионики с этим геном могут разом высвободить много энергии, чтобы временно расширить свою ауру.</SHG_Psionist_AuraBurst.description>
+    <SHG_Psionist_DebufferDebilitator.label>псионик-истощитель</SHG_Psionist_DebufferDebilitator.label>
+    <SHG_Psionist_DebufferDebilitator.description>Ауры псиоников-истощителей часто проникают прямо в тела врагов, отчего убить их становится гораздо легче.</SHG_Psionist_DebufferDebilitator.description>
+    <SHG_Psionist_GlassAura.label>аура хрупкости</SHG_Psionist_GlassAura.label>
+    <SHG_Psionist_GlassAura.description>Вокруг носителя постоянно действует аура, которая ослабляет естественную броню и замедляет заживление ран.</SHG_Psionist_GlassAura.description>
+    <SHG_Psionist_WoundErodingAura.label>аура растравления ран</SHG_Psionist_WoundErodingAura.label>
+    <SHG_Psionist_WoundErodingAura.description>Вокруг носителя постоянно действует аура, которая непрерывно растравляет раны врагов.</SHG_Psionist_WoundErodingAura.description>
+    <SHG_Psionist_EnergyBurnerAura.label>аура истощения</SHG_Psionist_EnergyBurnerAura.label>
+    <SHG_Psionist_EnergyBurnerAura.description>Вокруг носителя постоянно действует аура, которая непрерывно лишает врагов сил и питательных веществ.</SHG_Psionist_EnergyBurnerAura.description>
+    <SHG_Psionist_ChannelAura.label>направление ауры</SHG_Psionist_ChannelAura.label>
+    <SHG_Psionist_ChannelAura.description>Псионики с этим геном получают усиленную версию всплеска ауры. Она оглушает самого ослабителя и окружает его психическим щитом.</SHG_Psionist_ChannelAura.description>
+    <SHG_Psionist_DebufferRuiner.label>псионик-губитель</SHG_Psionist_DebufferRuiner.label>
+    <SHG_Psionist_DebufferRuiner.description>Редкий враг переживёт первую встречу с псиоником-губителем, ведь тот способен сделать уязвимыми сразу множество противников.</SHG_Psionist_DebufferRuiner.description>
+    <SHG_Psionist_NauseousAura.label>аура тошноты</SHG_Psionist_NauseousAura.label>
+    <SHG_Psionist_NauseousAura.description>Аура носителя вызывает у ближайших врагов частые приступы рвоты и вынуждает их останавливаться.</SHG_Psionist_NauseousAura.description>
+    <SHG_Psionist_SiphonAura.label>аура вытягивания</SHG_Psionist_SiphonAura.label>
+    <SHG_Psionist_SiphonAura.description>Вокруг носителя постоянно действует аура, которая увеличивает получаемый урон и замедляет заживление ран и выработку иммунитета у ближайших персонажей, которыми не управляет игрок. Чем больше таких персонажей рядом, тем быстрее у носителя идёт регенерация и вырабатывается иммунитет и тем меньше урона он получает.</SHG_Psionist_SiphonAura.description>
+    <SHG_Psionist_RuinTheWorld.label>погибель мира</SHG_Psionist_RuinTheWorld.label>
+    <SHG_Psionist_RuinTheWorld.description>Псионики с этим геном получают усиленную версию способности «Направление ауры», которая ещё больше увеличивает радиус действия ауры.</SHG_Psionist_RuinTheWorld.description>
+</LanguageData>

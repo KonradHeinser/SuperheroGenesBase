@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Pools_EndurePain.label>стойкость к боли</SHG_Pools_EndurePain.label>
+    <SHG_Pools_EndurePain.description>На несколько часов стать невосприимчивым к боли и устойчивым к урону. Затем на время иссякнет запас прочности, который даёт базовый ген супергероя.</SHG_Pools_EndurePain.description>
+    <SHG_Pools_EmergencyShutdown.verbProperties.label>отключение</SHG_Pools_EmergencyShutdown.verbProperties.label>
+    <SHG_Pools_EmergencyShutdown.label>взломать механоида</SHG_Pools_EmergencyShutdown.label>
+    <SHG_Pools_EmergencyShutdown.description>Взломать механоида и отключить его примерно на полчаса. Сверхчеловек примерно на сутки лишится прибавки к интеллекту от базового гена супергероя.</SHG_Pools_EmergencyShutdown.description>
+    <SHG_LesserPortent.label>малое предвидение</SHG_LesserPortent.label>
+    <SHG_LesserPortent.description>Обострить чувства, чтобы предугадывать действия окружающих, точнее бить в ближнем бою и чаще уклоняться. Когда эффект закончится, примерно на сутки исчезнет прибавка к восприятию от базового гена супергероя.</SHG_LesserPortent.description>
+    <SHG_Pools_CalmingAura.label>аура спокойствия</SHG_Pools_CalmingAura.label>
+    <SHG_Pools_CalmingAura.description>На сутки создать ауру, которая улучшает настроение всех союзников поблизости. У самого сверхчеловека при этом портится настроение и снижается способность убеждать.</SHG_Pools_CalmingAura.description>
+    <SHG_Pools_SniperSquad.label>отряд снайперов</SHG_Pools_SniperSquad.label>
+    <SHG_Pools_SniperSquad.description>На сутки создать ауру, повышающую точность всех союзников поблизости. При этом у самого сверхчеловека снижаются точность и способность к работе.</SHG_Pools_SniperSquad.description>
+    <SHG_Pools_CrushingStrength.label>сокрушительная сила</SHG_Pools_CrushingStrength.label>
+    <SHG_Pools_CrushingStrength.description>На час значительно увеличить урон в ближнем бою. Затем на время иссякнет запас силы, который даёт базовый ген супергероя.</SHG_Pools_CrushingStrength.description>
+    <SHG_Pools_HealAllies.label>исцелить союзников</SHG_Pools_HealAllies.label>
+    <SHG_Pools_HealAllies.description>На сутки создать ауру исцеления для союзников. В это время сверхчеловек лишится бонуса к заживлению от базового гена супергероя, а его раны не смогут заживать естественным путём.</SHG_Pools_HealAllies.description>
+    <SHG_Pools_WindStep.label>шаг ветра</SHG_Pools_WindStep.label>
+    <SHG_Pools_WindStep.description>На сутки подняться в воздух. Наземные препятствия больше не помешают передвижению, но на это время исчезнет прибавка к скорости от базового гена супергероя и появится дополнительный штраф к подвижности.</SHG_Pools_WindStep.description>
+</LanguageData>

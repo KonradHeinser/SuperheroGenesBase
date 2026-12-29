@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Flaw_Bloodthirsty.label>кровожадность</SHG_Flaw_Bloodthirsty.label>
+    <SHG_Flaw_Bloodthirsty.description>Персонаж постоянно жаждет убивать и получает за свои труды немного гемогена.</SHG_Flaw_Bloodthirsty.description>
+    <SHG_Flaw_SuperMoodyAura.label>аура вселенской тоски</SHG_Flaw_SuperMoodyAura.label>
+    <SHG_Flaw_SuperMoodyAura.description>Персонаж постоянно излучает уныние.</SHG_Flaw_SuperMoodyAura.description>
+    <SHG_Flaw_SuperMoodyAura_Debuff.label>действие ауры вселенской тоски</SHG_Flaw_SuperMoodyAura_Debuff.label>
+    <SHG_Flaw_SuperMoodyAura_Debuff.description>Грустите.</SHG_Flaw_SuperMoodyAura_Debuff.description>
+    <SHG_Flaw_OverchargedPocket.label>перегруженный сгусток энергии</SHG_Flaw_OverchargedPocket.label>
+    <SHG_Flaw_OverchargedPocket.description>Постарайтесь не умирать, иначе, скорее всего, прихватите с собой всех вокруг.</SHG_Flaw_OverchargedPocket.description>
+    <SHG_Flaw_Moonbound.label>связь с луной</SHG_Flaw_Moonbound.label>
+    <SHG_Flaw_Moonbound.description>При освещённости выше 40% псионик полностью теряет психочувствительность.</SHG_Flaw_Moonbound.description>
+    <SHG_Flaw_Sunbound.label>связь с солнцем</SHG_Flaw_Sunbound.label>
+    <SHG_Flaw_Sunbound.description>При освещённости ниже 60% псионик полностью теряет психочувствительность.</SHG_Flaw_Sunbound.description>
+</LanguageData>

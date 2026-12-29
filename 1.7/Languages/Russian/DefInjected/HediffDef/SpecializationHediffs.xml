@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Fortress.label>крепость</SHG_Fortress.label>
+    <SHG_Fortress.description>Благодаря специализации на сверхпрочности сверхчеловек на время стал почти неуязвим для урона.</SHG_Fortress.description>
+    <SHG_Fortress.stages.0.label>почти полное восстановление</SHG_Fortress.stages.0.label>
+    <SHG_Fortress.stages.1.label>восстановление</SHG_Fortress.stages.1.label>
+    <SHG_Fortress.stages.2.label>восстановление наполовину</SHG_Fortress.stages.2.label>
+    <SHG_Fortress.stages.3.label>восстановление</SHG_Fortress.stages.3.label>
+    <SHG_Fortress.stages.4.label>восстановление</SHG_Fortress.stages.4.label>
+    <SHG_Fortress.stages.5.label>восстановление</SHG_Fortress.stages.5.label>
+    <SHG_Fortress.stages.6.label>базовые свойства восстановлены</SHG_Fortress.stages.6.label>
+    <SHG_Fortress.stages.7.label>истощение</SHG_Fortress.stages.7.label>
+    <SHG_Fortress.stages.8.label>действие ослабевает</SHG_Fortress.stages.8.label>
+    <SHG_Fortress.stages.9.label>ходячий танк</SHG_Fortress.stages.9.label>
+    <SHG_Fortress.stages.10.label>ходячий танк</SHG_Fortress.stages.10.label>
+    <SHG_Regenerator.label>регенерация</SHG_Regenerator.label>
+    <SHG_Regenerator.description>Благодаря специализации на сверхбыстром заживлении сверхчеловек на время значительно ускорил свою регенерацию.</SHG_Regenerator.description>
+    <SHG_Regenerator.stages.0.label>заживление почти восстановлено</SHG_Regenerator.stages.0.label>
+    <SHG_Regenerator.stages.1.label>заживление восстанавливается</SHG_Regenerator.stages.1.label>
+    <SHG_Regenerator.stages.2.label>заживление наполовину восстановлено</SHG_Regenerator.stages.2.label>
+    <SHG_Regenerator.stages.3.label>заживление восстанавливается</SHG_Regenerator.stages.3.label>
+    <SHG_Regenerator.stages.4.label>заживление восстанавливается</SHG_Regenerator.stages.4.label>
+    <SHG_Regenerator.stages.5.label>заживление восстанавливается</SHG_Regenerator.stages.5.label>
+    <SHG_Regenerator.stages.6.label>базовые свойства восстановлены</SHG_Regenerator.stages.6.label>
+    <SHG_Regenerator.stages.7.label>истощение</SHG_Regenerator.stages.7.label>
+    <SHG_Regenerator.stages.8.label>действие ослабевает</SHG_Regenerator.stages.8.label>
+    <SHG_Portent.label>предвидение</SHG_Portent.label>
+    <SHG_Portent.description>Сверхчеловек настолько обострил чувства, что может отразить большинство атак. Действие способности постепенно ослабевает. Когда оно закончится, восприятие притупится примерно на 10 дней. Это снизит бонусы от базового гена супергероя и сверхвосприятия (а при включённой настройке активируемых супергенов — от соответствующей активной способности).</SHG_Portent.description>
+    <SHG_Portent.stages.0.label>восприятие почти восстановлено</SHG_Portent.stages.0.label>
+    <SHG_Portent.stages.1.label>восприятие восстанавливается</SHG_Portent.stages.1.label>
+    <SHG_Portent.stages.2.label>восприятие наполовину восстановлено</SHG_Portent.stages.2.label>
+    <SHG_Portent.stages.3.label>восприятие восстанавливается</SHG_Portent.stages.3.label>
+    <SHG_Portent.stages.4.label>восприятие восстанавливается</SHG_Portent.stages.4.label>
+    <SHG_Portent.stages.5.label>восприятие восстанавливается</SHG_Portent.stages.5.label>
+    <SHG_Portent.stages.6.label>базовые свойства восстановлены</SHG_Portent.stages.6.label>
+    <SHG_Portent.stages.7.label>истощение</SHG_Portent.stages.7.label>
+    <SHG_Portent.stages.8.label>потеря концентрации</SHG_Portent.stages.8.label>
+    <SHG_Portent.stages.9.label>концентрация ослабевает</SHG_Portent.stages.9.label>
+    <SHG_Portent.stages.10.label>концентрация ослабевает</SHG_Portent.stages.10.label>
+    <SHG_HackMech.label>восстановление после взлома</SHG_HackMech.label>
+    <SHG_HackMech.description>После взлома механоида персонажу нужно прийти в себя. Он проведёт в коме около 4 дней.</SHG_HackMech.description>
+    <SHG_Beguile.label>одурманивание</SHG_Beguile.label>
+    <SHG_Beguile.description>Сверхчеловек исчерпал своё обаяние примерно на 10 дней. Это снизит бонусы от базового гена супергероя и сверхъестественного обаяния (а при включённой настройке активируемых супергенов — от соответствующей активной способности).</SHG_Beguile.description>
+    <SHG_Beguile.stages.0.label>обаяние почти восстановлено</SHG_Beguile.stages.0.label>
+    <SHG_Beguile.stages.1.label>обаяние восстанавливается</SHG_Beguile.stages.1.label>
+    <SHG_Beguile.stages.2.label>обаяние наполовину восстановлено</SHG_Beguile.stages.2.label>
+    <SHG_Beguile.stages.3.label>обаяние восстанавливается</SHG_Beguile.stages.3.label>
+    <SHG_Beguile.stages.4.label>обаяние восстанавливается</SHG_Beguile.stages.4.label>
+    <SHG_Beguile.stages.5.label>обаяние восстанавливается</SHG_Beguile.stages.5.label>
+    <SHG_Beguile.stages.6.label>базовые свойства восстановлены</SHG_Beguile.stages.6.label>
+    <SHG_Beguile.stages.7.label>истощение</SHG_Beguile.stages.7.label>
+    <SHG_Snapshot.label>стрельба навскидку</SHG_Snapshot.label>
+    <SHG_Snapshot.description>Благодаря специализации на сверхточности сверхчеловек на время повысил меткость и скорость стрельбы.</SHG_Snapshot.description>
+    <SHG_Snapshot.stages.0.label>точность почти восстановлена</SHG_Snapshot.stages.0.label>
+    <SHG_Snapshot.stages.1.label>точность восстанавливается</SHG_Snapshot.stages.1.label>
+    <SHG_Snapshot.stages.2.label>точность наполовину восстановлена</SHG_Snapshot.stages.2.label>
+    <SHG_Snapshot.stages.3.label>точность восстанавливается</SHG_Snapshot.stages.3.label>
+    <SHG_Snapshot.stages.4.label>точность восстанавливается</SHG_Snapshot.stages.4.label>
+    <SHG_Snapshot.stages.5.label>точность восстанавливается</SHG_Snapshot.stages.5.label>
+    <SHG_Snapshot.stages.6.label>базовые свойства восстановлены</SHG_Snapshot.stages.6.label>
+    <SHG_Snapshot.stages.7.label>истощение</SHG_Snapshot.stages.7.label>
+    <SHG_Snapshot.stages.8.label>потеря концентрации</SHG_Snapshot.stages.8.label>
+    <SHG_Snapshot.stages.9.label>концентрация ослабевает</SHG_Snapshot.stages.9.label>
+    <SHG_Snapshot.stages.10.label>концентрация ослабевает</SHG_Snapshot.stages.10.label>
+    <SHG_Sprinter.label>спринтер</SHG_Sprinter.label>
+    <SHG_Sprinter.description>Сверхчеловек движется со скоростью, недостижимой даже для архотехнологических машин. Когда эффект закончится, организму понадобится время на восстановление. Сверхчеловек проведёт в коме около 10 дней.</SHG_Sprinter.description>
+    <SHG_Sprinter.stages.0.label>кома</SHG_Sprinter.stages.0.label>
+    <SHG_Sprinter.stages.1.label>действие ослабевает</SHG_Sprinter.stages.1.label>
+    <SHG_Sprinter.stages.2.label>замедление</SHG_Sprinter.stages.2.label>
+    <SHG_Sprinter.stages.3.label>бег</SHG_Sprinter.stages.3.label>
+    <SHG_Sprinter.stages.4.label>спринт</SHG_Sprinter.stages.4.label>
+    <SHG_TitanStrength.label>сила титана</SHG_TitanStrength.label>
+    <SHG_TitanStrength.description>Благодаря специализации на сверхсиле сверхчеловек на время увеличил урон в ближнем бою до невероятных величин.</SHG_TitanStrength.description>
+    <SHG_TitanStrength.stages.0.label>сила почти восстановлена</SHG_TitanStrength.stages.0.label>
+    <SHG_TitanStrength.stages.1.label>сила восстанавливается</SHG_TitanStrength.stages.1.label>
+    <SHG_TitanStrength.stages.2.label>сила наполовину восстановлена</SHG_TitanStrength.stages.2.label>
+    <SHG_TitanStrength.stages.3.label>сила восстанавливается</SHG_TitanStrength.stages.3.label>
+    <SHG_TitanStrength.stages.4.label>сила восстанавливается</SHG_TitanStrength.stages.4.label>
+    <SHG_TitanStrength.stages.5.label>сила восстанавливается</SHG_TitanStrength.stages.5.label>
+    <SHG_TitanStrength.stages.6.label>базовые свойства восстановлены</SHG_TitanStrength.stages.6.label>
+    <SHG_TitanStrength.stages.7.label>истощение</SHG_TitanStrength.stages.7.label>
+    <SHG_TitanStrength.stages.8.label>сверхсверхчеловек</SHG_TitanStrength.stages.8.label>
+    <SHG_TitanStrength.stages.9.label>полубог</SHG_TitanStrength.stages.9.label>
+    <SHG_TitanStrength.stages.10.label>бог</SHG_TitanStrength.stages.10.label>
+    <SHG_TitanStrength.stages.11.label>титан</SHG_TitanStrength.stages.11.label>
+</LanguageData>

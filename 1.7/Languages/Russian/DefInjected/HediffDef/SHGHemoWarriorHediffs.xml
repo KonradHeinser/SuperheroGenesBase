@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_BloodClaws.label>кровавый коготь</SHG_Hemomancer_BloodClaws.label>
+    <SHG_Hemomancer_BloodClaws.labelNoun>кровавый коготь</SHG_Hemomancer_BloodClaws.labelNoun>
+    <SHG_Hemomancer_BloodClaws.description>Когти на руках, которыми можно быстро атаковать в ближнем бою.</SHG_Hemomancer_BloodClaws.description>
+    <SHG_Hemomancer_BloodClaws.comps.0.tools.0.label>коготь</SHG_Hemomancer_BloodClaws.comps.0.tools.0.label>
+    <SHG_Hemomancer_BloodClawsBuff.label>кровавые когти</SHG_Hemomancer_BloodClawsBuff.label>
+    <SHG_Hemomancer_BloodClawsBuff.description>Накапливаемое усиление урона в ближнем бою. Сила эффекта зависит от мастерства гемомантии.</SHG_Hemomancer_BloodClawsBuff.description>
+    <SHG_Hemomancer_BloodClawsBuff.stages.0.label>уровень 1</SHG_Hemomancer_BloodClawsBuff.stages.0.label>
+    <SHG_Hemomancer_BloodClawsBuff.stages.1.label>уровень 2</SHG_Hemomancer_BloodClawsBuff.stages.1.label>
+    <SHG_Hemomancer_BloodClawsBuff.stages.2.label>уровень 3</SHG_Hemomancer_BloodClawsBuff.stages.2.label>
+    <SHG_Hemomancer_BloodClawsBuff.stages.3.label>уровень 4</SHG_Hemomancer_BloodClawsBuff.stages.3.label>
+    <SHG_Hemomancer_BloodClawsBuff.stages.4.label>уровень 5</SHG_Hemomancer_BloodClawsBuff.stages.4.label>
+    <SHG_Hemomancer_BloodClawsBuff.stages.5.label>высший уровень</SHG_Hemomancer_BloodClawsBuff.stages.5.label>
+    <SHG_Hemomancer_BloodArmor.label>кровавая броня</SHG_Hemomancer_BloodArmor.label>
+    <SHG_Hemomancer_BloodArmor.description>Слой гемогена на теле усиливает защиту от ударов и проникающих повреждений в зависимости от мастерства гемомантии.</SHG_Hemomancer_BloodArmor.description>
+    <SHG_Hemomancer_BloodArmor.stages.0.label>уровень 1</SHG_Hemomancer_BloodArmor.stages.0.label>
+    <SHG_Hemomancer_BloodArmor.stages.1.label>уровень 2</SHG_Hemomancer_BloodArmor.stages.1.label>
+    <SHG_Hemomancer_BloodArmor.stages.2.label>уровень 3</SHG_Hemomancer_BloodArmor.stages.2.label>
+    <SHG_Hemomancer_BloodArmor.stages.3.label>уровень 4</SHG_Hemomancer_BloodArmor.stages.3.label>
+    <SHG_Hemomancer_BloodArmor.stages.4.label>уровень 5</SHG_Hemomancer_BloodArmor.stages.4.label>
+    <SHG_Hemomancer_BloodArmor.stages.5.label>высший уровень</SHG_Hemomancer_BloodArmor.stages.5.label>
+    <SHG_Hemomancer_BloodInfusement.label>прилив крови</SHG_Hemomancer_BloodInfusement.label>
+    <SHG_Hemomancer_BloodInfusement.description>Тело насыщено гемогеном. Общая скорость работы возросла, а потребность во сне снизилась. Скорость работы зависит от мастерства гемомантии.</SHG_Hemomancer_BloodInfusement.description>
+    <SHG_Hemomancer_BloodInfusement.stages.0.label>уровень 1</SHG_Hemomancer_BloodInfusement.stages.0.label>
+    <SHG_Hemomancer_BloodInfusement.stages.1.label>уровень 2</SHG_Hemomancer_BloodInfusement.stages.1.label>
+    <SHG_Hemomancer_BloodInfusement.stages.2.label>уровень 3</SHG_Hemomancer_BloodInfusement.stages.2.label>
+    <SHG_Hemomancer_BloodInfusement.stages.3.label>уровень 4</SHG_Hemomancer_BloodInfusement.stages.3.label>
+    <SHG_Hemomancer_BloodInfusement.stages.4.label>уровень 5</SHG_Hemomancer_BloodInfusement.stages.4.label>
+    <SHG_Hemomancer_BloodInfusement.stages.5.label>высший уровень</SHG_Hemomancer_BloodInfusement.stages.5.label>
+    <SHG_Hemomancer_BloodAndDarkness.label>кровь и тьма</SHG_Hemomancer_BloodAndDarkness.label>
+    <SHG_Hemomancer_BloodAndDarkness.description>Персонаж временно ослеп и в течение часа будет терять вдвое больше крови.</SHG_Hemomancer_BloodAndDarkness.description>
+    <SHG_Hemomancer_TrueRegeneration.label>истинная регенерация</SHG_Hemomancer_TrueRegeneration.label>
+    <SHG_Hemomancer_TrueRegeneration.description>Тело чемпиона крови непрерывно регенерирует. Со временем восстановятся даже утраченные части тела. На восстановление сложных частей тела, например рук, уходит больше времени, поскольку нужно заново вырастить и все их подвижные части. Даже на один палец может уйти немало времени.</SHG_Hemomancer_TrueRegeneration.description>
+</LanguageData>

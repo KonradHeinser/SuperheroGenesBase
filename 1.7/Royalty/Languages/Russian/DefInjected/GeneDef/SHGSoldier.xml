@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Soldier.label>солдат-псионик</SHG_Psionist_Soldier.label>
+    <SHG_Psionist_Soldier.description>Солдаты-псионики умеют усиливать собственные боевые навыки и извлекать максимум пользы из повышенной психочувствительности.</SHG_Psionist_Soldier.description>
+    <SHG_Psionist_EmergencyPatch.label>экстренная помощь</SHG_Psionist_EmergencyPatch.label>
+    <SHG_Psionist_EmergencyPatch.description>Ген позволяет солдату-псионику силой мысли затянуть собственные раны.</SHG_Psionist_EmergencyPatch.description>
+    <SHG_Psionist_PsionicFlight.label>псионический полёт</SHG_Psionist_PsionicFlight.label>
+    <SHG_Psionist_PsionicFlight.description>Солдат-псионик с этим геном постоянно парит над землёй. Чем выше его психочувствительность, тем больше прибавка к скорости.</SHG_Psionist_PsionicFlight.description>
+    <SHG_Psionist_Stasis.label>стазис</SHG_Psionist_Stasis.label>
+    <SHG_Psionist_Stasis.description>Ген позволяет на час погрузить персонажа в стазис, частично защитив его от большинства видов урона и немного исцелив.</SHG_Psionist_Stasis.description>
+    <SHG_Psionist_Fearless.label>бесстрашие</SHG_Psionist_Fearless.label>
+    <SHG_Psionist_Fearless.description>Ген постоянно подавляет активность участков мозга, отвечающих за страх и стресс. Солдат-псионик совершенно не ощущает их последствий.</SHG_Psionist_Fearless.description>
+    <SHG_Psionist_SoldierCommando.label>псионик-коммандос</SHG_Psionist_SoldierCommando.label>
+    <SHG_Psionist_SoldierCommando.description>Псионики-коммандос часто специализируются на определённом виде боя, и мало кто может превзойти их в избранной области.</SHG_Psionist_SoldierCommando.description>
+    <SHG_Psionist_PsionicInfusement.label>псионическое насыщение</SHG_Psionist_PsionicInfusement.label>
+    <SHG_Psionist_PsionicInfusement.description>Ген насыщает психической энергией каждый удар псионика-коммандос в ближнем бою. Прибавка к урону зависит от психочувствительности.</SHG_Psionist_PsionicInfusement.description>
+    <SHG_Psionist_CompelledDuel.label>принуждение к дуэли</SHG_Psionist_CompelledDuel.label>
+    <SHG_Psionist_CompelledDuel.description>Ген позволяет заставить находящегося вдалеке персонажа подойти к псионику-коммандос и вступить с ним в рукопашную.</SHG_Psionist_CompelledDuel.description>
+    <SHG_Psionist_Entrench.label>закрепление на позиции</SHG_Psionist_Entrench.label>
+    <SHG_Psionist_Entrench.description>Ген позволяет псионику-коммандос на время значительно повысить точность стрельбы и защиту, почти полностью пожертвовав подвижностью.</SHG_Psionist_Entrench.description>
+    <SHG_Psionist_PsionicShield.label>псионический щит</SHG_Psionist_PsionicShield.label>
+    <SHG_Psionist_PsionicShield.description>Ген позволяет создать на месте небольшой барьер, который не пропускает пули внутрь, но не мешает солдату вести огонь наружу. Щит действует 1 час.</SHG_Psionist_PsionicShield.description>
+    <SHG_Psionist_SoldierImmortal.label>бессмертный псионик</SHG_Psionist_SoldierImmortal.label>
+    <SHG_Psionist_SoldierImmortal.description>Бессмертные псионики всё же смертны, но их тела зачастую так насыщены психической энергией, что убить их очень трудно.</SHG_Psionist_SoldierImmortal.description>
+    <SHG_Psionist_PsionicArmor.label>псионическая броня</SHG_Psionist_PsionicArmor.label>
+    <SHG_Psionist_PsionicArmor.description>Всё тело бессмертного псионика постоянно окружает невидимый психический барьер, защищающий от большинства физических атак, а также от сильной жары и холода.</SHG_Psionist_PsionicArmor.description>
+    <SHG_Psionist_PsionicMetabolism.label>псионический метаболизм</SHG_Psionist_PsionicMetabolism.label>
+    <SHG_Psionist_PsionicMetabolism.description>Ген значительно повышает эффективность метаболизма бессмертного псионика, но лишает его преимуществ, которые помогают большинству псиоников справляться с нейроперегревом.</SHG_Psionist_PsionicMetabolism.description>
+    <SHG_Psionist_PsionicRegeneration.label>псионическая регенерация</SHG_Psionist_PsionicRegeneration.label>
+    <SHG_Psionist_PsionicRegeneration.description>Бессмертный псионик постоянно расходует пси-концентрацию, которую даёт ген псионика, на постепенное исцеление всех ран. Утраченные части тела так восстановить нельзя.</SHG_Psionist_PsionicRegeneration.description>
+</LanguageData>

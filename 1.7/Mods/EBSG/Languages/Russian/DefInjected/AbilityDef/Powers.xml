@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_TemporaryForcefield.label>силовое поле</SHG_TemporaryForcefield.label>
+    <SHG_TemporaryForcefield.description>Создать вокруг персонажа барьер, поглощающий до 500 единиц урона. Барьер не исчезает через сутки, но повторное применение заменит его новым.</SHG_TemporaryForcefield.description>
+    <SHG_CopySelf.label>создание двойника</SHG_CopySelf.label>
+    <SHG_CopySelf.description>Создать постоянного двойника с теми же болезнями, травмами и другими состояниями, что и у оригинала. Двойник появится без снаряжения, но через квадрум сможет и сам создать свою копию.</SHG_CopySelf.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <DRG_AdministerResource.label>дать пакет с ресурсом</DRG_AdministerResource.label>
+    <DRG_AdministerResource.verb>дать пакет с ресурсом персонажу</DRG_AdministerResource.verb>
+    <DRG_AdministerResource.gerund>даёт пакет с ресурсом персонажу</DRG_AdministerResource.gerund>
+    <DRG_DeliverResourceToPrisoner.label>доставлять пакеты с ресурсом заключённым</DRG_DeliverResourceToPrisoner.label>
+    <DRG_DeliverResourceToPrisoner.verb>доставить пакет с ресурсом для</DRG_DeliverResourceToPrisoner.verb>
+    <DRG_DeliverResourceToPrisoner.gerund>доставляет пакет с ресурсом для</DRG_DeliverResourceToPrisoner.gerund>
+</LanguageData>

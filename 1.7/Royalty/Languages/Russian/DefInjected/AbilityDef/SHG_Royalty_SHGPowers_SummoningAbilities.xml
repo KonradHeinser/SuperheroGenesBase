@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SummonAnimaTree.label>призыв древа души</SHG_SummonAnimaTree.label>
+    <SHG_SummonAnimaTree.description>Призвать в выбранное место древо души. Оно сможет расти даже на каменном полу.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Взаимодействовать с деревом можно будет так же, как с обычным древом души.</SHG_SummonAnimaTree.description>
+</LanguageData>

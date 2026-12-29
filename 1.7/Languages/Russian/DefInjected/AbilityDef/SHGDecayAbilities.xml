@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_CellularDestabilization.label>дестабилизация клеток</SHG_Radiomancer_CellularDestabilization.label>
+    <SHG_Radiomancer_CellularDestabilization.description>Облучить персонажа, вызвав рвоту и ослабив его иммунную систему. Облучение может также вызвать карциному.</SHG_Radiomancer_CellularDestabilization.description>
+    <SHG_Radiomancer_DrainEnergy.description>Установить связь между радиомантом и другим персонажем, чтобы ослабить цель и ускорить восстановление запаса радиации.</SHG_Radiomancer_DrainEnergy.description>
+    <SHG_Radiomancer_DrainEnergy.label>вытягивание энергии</SHG_Radiomancer_DrainEnergy.label>
+    <SHG_Radiomancer_WeakenSkin.description>Установить связь между радиомантом и другим персонажем, чтобы ослабить цель и ускорить восстановление запаса радиации.</SHG_Radiomancer_WeakenSkin.description>
+    <SHG_Radiomancer_WeakenSkin.label>ослабление кожи</SHG_Radiomancer_WeakenSkin.label>
+    <SHG_Radiomancer_SapStrength.description>Установить связь между радиомантом и другим персонажем, чтобы ослабить цель и ускорить восстановление запаса радиации.</SHG_Radiomancer_SapStrength.description>
+    <SHG_Radiomancer_SapStrength.label>истощение сил</SHG_Radiomancer_SapStrength.label>
+    <SHG_Radiomancer_DrainLife.description>Установить связь между радиомантом и другим персонажем, чтобы ослабить цель и ускорить восстановление запаса радиации.</SHG_Radiomancer_DrainLife.description>
+    <SHG_Radiomancer_DrainLife.label>вытягивание жизни</SHG_Radiomancer_DrainLife.label>
+    <SHG_Radiomancer_SlowSynapses.description>Установить связь между радиомантом и другим персонажем, чтобы ослабить цель и ускорить восстановление запаса радиации.</SHG_Radiomancer_SlowSynapses.description>
+    <SHG_Radiomancer_SlowSynapses.label>замедление синапсов</SHG_Radiomancer_SlowSynapses.label>
+    <SHG_Radiomancer_RapidAging.label>ускоренное старение</SHG_Radiomancer_RapidAging.label>
+    <SHG_Radiomancer_RapidAging.description>Направить небольшую дозу радиации в тело другого персонажа. Его клетки начнут стремительно разрушаться, и за час он постареет на целое десятилетие.</SHG_Radiomancer_RapidAging.description>
+    <SHG_Radiomancer_DangerousAura.label>опасная аура</SHG_Radiomancer_DangerousAura.label>
+    <SHG_Radiomancer_DangerousAura.description>Окружить радиоманта радиоактивной аурой, ослабляющей всех, кроме радиомантов. Аура сохраняется до рассеивания и постепенно расходует запас радиации.</SHG_Radiomancer_DangerousAura.description>
+    <SHG_Radiomancer_DangerousAura_Deactivate.label>рассеять ауру</SHG_Radiomancer_DangerousAura_Deactivate.label>
+    <SHG_Radiomancer_DangerousAura_Deactivate.description>Перестать излучать энергию во все стороны.</SHG_Radiomancer_DangerousAura_Deactivate.description>
+</LanguageData>

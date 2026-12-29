@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_BloodClaws.label>кровавые когти</SHG_Hemomancer_BloodClaws.label>
+    <SHG_Hemomancer_BloodClaws.description>Повысить урон всех атак в ближнем бою в зависимости от уровня эффекта. Каждый раз уровень повышается на один, вплоть до 6. Ежедневно теряется один уровень.\n\nНа максимальном уровне повторное применение отсрочит снижение уровня на сутки.</SHG_Hemomancer_BloodClaws.description>
+    <SHG_Hemomancer_BloodArmor.label>кровавая броня</SHG_Hemomancer_BloodArmor.label>
+    <SHG_Hemomancer_BloodArmor.description>Усилить защиту от ударов и проникающих повреждений в зависимости от уровня эффекта. Каждый раз уровень повышается на один, вплоть до 6. Ежедневно теряется один уровень.\n\nНа максимальном уровне повторное применение отсрочит снижение уровня на сутки.</SHG_Hemomancer_BloodArmor.description>
+    <SHG_Hemomancer_BloodInfusement.label>прилив крови</SHG_Hemomancer_BloodInfusement.label>
+    <SHG_Hemomancer_BloodInfusement.description>Повысить общую скорость работы и замедлить накопление усталости в зависимости от уровня эффекта. Каждый раз уровень повышается на один, вплоть до 6. Ежедневно теряется один уровень.\n\nНа максимальном уровне повторное применение отсрочит снижение уровня на сутки.</SHG_Hemomancer_BloodInfusement.description>
+    <SHG_Hemomancer_BloodSpear.label>кровавое копьё</SHG_Hemomancer_BloodSpear.label>
+    <SHG_Hemomancer_BloodSpear.description>Метнуть в цель кровавое копьё. Оно наносит большой урон существам из плоти и крови, но плохо пробивает броню.</SHG_Hemomancer_BloodSpear.description>
+    <SHG_Hemomancer_HemogenBarrier.label>гемогеновый барьер</SHG_Hemomancer_HemogenBarrier.label>
+    <SHG_Hemomancer_HemogenBarrier.description>Создать небольшой щит из гемогена, который не пропускает внутрь никакие снаряды. Людям он не мешает, а вот взрывные снаряды могут сдетонировать при столкновении со щитом. Щит держится около часа.</SHG_Hemomancer_HemogenBarrier.description>
+    <SHG_Hemomancer_EverlastingWar.label>вечная война</SHG_Hemomancer_EverlastingWar.label>
+    <SHG_Hemomancer_EverlastingWar.description>Воскресить всех в выбранной области — и врагов, и союзников. Чемпиону крови не обязательно видеть погибших, но после воскрешения они пару дней не смогут двигаться. Расход указан на одно тело.</SHG_Hemomancer_EverlastingWar.description>
+    <SHG_Hemomancer_BloodAndDarkness.label>кровь и тьма</SHG_Hemomancer_BloodAndDarkness.label>
+    <SHG_Hemomancer_BloodAndDarkness.description>Вспышкой гемогена на час ослепить всех в выбранной области и вдвое ускорить кровотечение из их ран. Расход указан на одну цель. Если чемпион крови окажется в зоне действия, его тоже заденет.</SHG_Hemomancer_BloodAndDarkness.description>
+</LanguageData>

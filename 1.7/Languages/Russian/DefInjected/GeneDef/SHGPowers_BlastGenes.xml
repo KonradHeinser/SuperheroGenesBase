@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_FireBlast.label>огненный взрыв</SHG_FireBlast.label>
+    <SHG_FireBlast.description>Обладатели этой силы могут создать огненный шар, который при взрыве заливает землю горючим.\n\nСпособность не даёт невосприимчивости к огню. Позаботьтесь о защите.</SHG_FireBlast.description>
+    <SHG_AcidBlast.label>кислотный взрыв</SHG_AcidBlast.label>
+    <SHG_AcidBlast.description>Обладатели этой силы могут создать сгусток кислоты. При взрыве она обжигает кожу.\n\nСпособность не даёт невосприимчивости к кислоте. Позаботьтесь о защите.</SHG_AcidBlast.description>
+    <SHG_LightningBlast.label>электрический взрыв</SHG_LightningBlast.label>
+    <SHG_LightningBlast.description>Обладатели этой силы могут создать шаровую молнию, взрыв которой поражает и живую плоть, и электронику.</SHG_LightningBlast.description>
+    <SHG_IceBlast.label>ледяной взрыв</SHG_IceBlast.label>
+    <SHG_IceBlast.description>Обладатели этой силы могут создать ледяной шар, взрыв которого быстро замораживает противников.\n\nСпособность не даёт невосприимчивости к холоду. Позаботьтесь о защите.</SHG_IceBlast.description>
+    <SHG_ToxBlast.label>ядовитый взрыв</SHG_ToxBlast.label>
+    <SHG_ToxBlast.description>Обладатели этой силы могут создать шар яда, который при взрыве образует облако, вызывающее отравление.\n\nСпособность не даёт невосприимчивости к токсинам. Позаботьтесь о защите.</SHG_ToxBlast.description>
+    <SHG_EMPBlast.label>ЭМИ-взрыв</SHG_EMPBlast.label>
+    <SHG_EMPBlast.description>Обладатели этой силы могут создать шар электричества, взрыв которого выводит из строя электронику поблизости. Для нанесения урона заряда недостаточно.</SHG_EMPBlast.description>
+    <SHG_FoamBlast.label>пенный взрыв</SHG_FoamBlast.label>
+    <SHG_FoamBlast.description>Обладатели этой силы могут создать шар пены, который при взрыве гасит пламя и защищает участок от возгорания.</SHG_FoamBlast.description>
+    <SHG_PetrificationBlast.label>окаменяющий взрыв</SHG_PetrificationBlast.label>
+    <SHG_PetrificationBlast.description>Обладатели этой силы могут создать шар из заряженного камня, который, подобно яду, проникает в кровь цели.</SHG_PetrificationBlast.description>
+    <SHG_PetrificationBlast.customEffectDescriptions.0>Само по себе окаменение не убивает и со временем проходит.</SHG_PetrificationBlast.customEffectDescriptions.0>
+    <SHG_PetrificationBlast.customEffectDescriptions.1>Окаменение слабее действует на крупных существ и цели с более прочной естественной бронёй.</SHG_PetrificationBlast.customEffectDescriptions.1>
+    <SHG_WaterBlast.label>водяной взрыв</SHG_WaterBlast.label>
+    <SHG_WaterBlast.description>Обладатели этой силы могут выпустить шар воды под давлением. При взрыве он наносит небольшой урон и тушит огонь. На поражённых целях остаётся неприятная на ощупь масса, похожая на огнетушащую пену.</SHG_WaterBlast.description>
+</LanguageData>

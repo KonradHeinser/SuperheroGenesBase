@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_Thief.label>похититель крови</SHG_Hemomancer_Thief.label>
+    <SHG_Hemomancer_Thief.description>Как нетрудно догадаться по названию, похитители крови крадут у врагов кровь. И кое-что ещё.</SHG_Hemomancer_Thief.description>
+    <SHG_Hemomancer_Drain.label>высасывание крови</SHG_Hemomancer_Drain.label>
+    <SHG_Hemomancer_Drain.description>Раз в час похититель крови с этим геном может высосать кровь у цели.</SHG_Hemomancer_Drain.description>
+    <SHG_Hemomancer_Drain.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_Drain.customEffectDescriptions.0>
+    <SHG_Hemomancer_StealPerceptiveness.label>кража восприятия</SHG_Hemomancer_StealPerceptiveness.label>
+    <SHG_Hemomancer_StealPerceptiveness.description>Раз в час похититель крови с этим геном может высосать кровь у цели. На цели на час остаётся метка, которая снижает её точность и усиливает похитителя.</SHG_Hemomancer_StealPerceptiveness.description>
+    <SHG_Hemomancer_StealPerceptiveness.customEffectDescriptions.0>Дальность и сила усиления зависят от мастерства.</SHG_Hemomancer_StealPerceptiveness.customEffectDescriptions.0>
+    <SHG_Hemomancer_StealDefense.label>кража защиты</SHG_Hemomancer_StealDefense.label>
+    <SHG_Hemomancer_StealDefense.description>Раз в час похититель крови с этим геном может высосать кровь у цели. На цели на час остаётся метка, которая полностью лишает её естественной брони, если та есть. Если у похитителя есть естественная броня, она усиливается.\n\nУ большинства персонажей нет естественной брони. Её дают особые гены вроде гена супергероя, некоторые импланты вроде железы каменной кожи и такие усиления, как «Стазис» солдата-псионика.</SHG_Hemomancer_StealDefense.description>
+    <SHG_Hemomancer_StealDefense.customEffectDescriptions.0>Дальность и сила усиления зависят от мастерства.</SHG_Hemomancer_StealDefense.customEffectDescriptions.0>
+    <SHG_Hemomancer_StealStrength.label>кража силы</SHG_Hemomancer_StealStrength.label>
+    <SHG_Hemomancer_StealStrength.description>Раз в час похититель крови с этим геном может высосать кровь у цели. На цели на час остаётся метка, которая ослабляет её и усиливает похитителя.</SHG_Hemomancer_StealStrength.description>
+    <SHG_Hemomancer_StealStrength.customEffectDescriptions.0>Дальность и сила усиления зависят от мастерства.</SHG_Hemomancer_StealStrength.customEffectDescriptions.0>
+    <SHG_Hemomancer_Reaper.label>жнец</SHG_Hemomancer_Reaper.label>
+    <SHG_Hemomancer_Reaper.description>Исцеляя союзников и обескровливая врагов, жнецы нередко решают, кому жить, а кому умереть.</SHG_Hemomancer_Reaper.description>
+    <SHG_Hemomancer_Reap.label>жатва</SHG_Hemomancer_Reap.label>
+    <SHG_Hemomancer_Reap.description>Раз в час жнец с этим геном может высосать у цели большую часть крови. Если цель уже ранена, это обычно её убивает.</SHG_Hemomancer_Reap.description>
+    <SHG_Hemomancer_Reap.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_Reap.customEffectDescriptions.0>
+    <SHG_Hemomancer_Sow.label>посев</SHG_Hemomancer_Sow.label>
+    <SHG_Hemomancer_Sow.description>Жнецы с этим геном могут мгновенно исцелить большинство травм цели и даже восстановить утраченные конечности.</SHG_Hemomancer_Sow.description>
+    <SHG_Hemomancer_Sow.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_Sow.customEffectDescriptions.0>
+    <SHG_Hemomancer_MarkForDeath.label>метка смерти</SHG_Hemomancer_MarkForDeath.label>
+    <SHG_Hemomancer_MarkForDeath.description>Жнецы с этим геном могут пометить персонажа, полностью лишив его естественной брони. Кровь из его ран будет вытекать втрое быстрее обычного.\n\nЕсли через 5 часов после наложения метки смерти цель будет жива, ослабление исчезнет. На следующие 19 часов цель получит одноразовую способность мгновенно исцелить большинство ран.</SHG_Hemomancer_MarkForDeath.description>
+    <SHG_Hemomancer_MarkForDeath.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_MarkForDeath.customEffectDescriptions.0>
+    <SHG_Hemomancer_BloodBoil.label>кипящая кровь</SHG_Hemomancer_BloodBoil.label>
+    <SHG_Hemomancer_BloodBoil.description>Жнецы с этим геном могут выпустить во все стороны невидимые шарики гемогена. У всех поблизости мгновенно испарится часть крови, что вызовет тяжёлые ожоги.\n\nЖнец вернёт часть гемогена в зависимости от числа задетых людей. Вокруг него образуется облако, затрудняющее стрельбу.</SHG_Hemomancer_BloodBoil.description>
+</LanguageData>

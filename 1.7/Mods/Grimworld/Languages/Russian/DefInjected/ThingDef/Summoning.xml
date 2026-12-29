@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_MineableGWAdamantium.label>сверхплотный адамантий (Grimworld)</SHG_MineableGWAdamantium.label>
+    <SHG_MineableGWAdamantium.description>Столб из глубин земли, состоящий в основном из адамантия.</SHG_MineableGWAdamantium.description>
+    <SHG_MineableGWAuramite.label>сверхплотный аурамит (Grimworld)</SHG_MineableGWAuramite.label>
+    <SHG_MineableGWAuramite.description>Столб из глубин земли, в котором аурамит окружён большим количеством пустой породы.</SHG_MineableGWAuramite.description>
+    <SHG_MineableGWCeramite.label>сверхплотный керамит (Grimworld)</SHG_MineableGWCeramite.label>
+    <SHG_MineableGWCeramite.description>Столб из глубин земли, состоящий в основном из керамита.</SHG_MineableGWCeramite.description>
+</LanguageData>

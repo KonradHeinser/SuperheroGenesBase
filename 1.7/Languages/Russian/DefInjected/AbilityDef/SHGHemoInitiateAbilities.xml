@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_ConvertBlood.label>преобразование крови</SHG_Hemomancer_ConvertBlood.label>
+    <SHG_Hemomancer_ConvertBlood.description>Превратить часть крови посвящённого в гемоген.</SHG_Hemomancer_ConvertBlood.description>
+    <SHG_Hemomancer_Hemoclotting.label>свёртывание крови</SHG_Hemomancer_Hemoclotting.label>
+    <SHG_Hemomancer_Hemoclotting.description>Затянуть раны персонажа и на сутки предотвратить кровотечение из любых новых ран.\n\nЕсли у персонажа нет ран, требующих лечения, гемоген будет потрачен впустую.</SHG_Hemomancer_Hemoclotting.description>
+    <SHG_Hemomancer_Bloodlust.label>жажда убийства</SHG_Hemomancer_Bloodlust.label>
+    <SHG_Hemomancer_Bloodlust.description>Ввергнуть цель в убийственную ярость. Она перестанет чувствовать боль, станет точнее бить в ближнем бою и наносить больше урона.</SHG_Hemomancer_Bloodlust.description>
+    <SHG_Hemomancer_BloodCloud.label>кровавое облако</SHG_Hemomancer_BloodCloud.label>
+    <SHG_Hemomancer_BloodCloud.description>Выпустить облако гемогена. Жрец крови и все союзники поблизости получат преимущества жажды убийства, сохраняя способность трезво мыслить.\n\nЭффект не суммируется с жаждой убийства и не усмиряет тех, кого она уже привела в ярость.</SHG_Hemomancer_BloodCloud.description>
+    <SHG_Hemomancer_ReplenishBlood.label>восполнение крови</SHG_Hemomancer_ReplenishBlood.label>
+    <SHG_Hemomancer_ReplenishBlood.description>Выпустить облако гемогена, которое затянет раны жреца крови и всех союзников поблизости и полностью восполнит потерянную ими кровь.\n\nРасход указан на одного персонажа. В большой группе может уйти весь запас гемогена, ведь он расходуется и на раненых, и на здоровых.</SHG_Hemomancer_ReplenishBlood.description>
+</LanguageData>

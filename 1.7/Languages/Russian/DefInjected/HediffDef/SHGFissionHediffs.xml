@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_RampantRegeneration.label>бурная регенерация</SHG_Radiomancer_RampantRegeneration.label>
+    <SHG_Radiomancer_RampantRegeneration.description>Раны персонажа заживают с невероятной скоростью. К сожалению, чрезвычайно велик риск, что радиоактивная энергия повредит часть клеток.</SHG_Radiomancer_RampantRegeneration.description>
+    <SHG_Radiomancer_ExcitableCells.label>возбудимые клетки</SHG_Radiomancer_ExcitableCells.label>
+    <SHG_Radiomancer_ExcitableCells.description>Организм персонажа справляется с инфекциями с невероятной скоростью. К сожалению, есть немалый риск, что радиоактивная энергия повредит часть клеток.</SHG_Radiomancer_ExcitableCells.description>
+    <SHG_Radiomancer_EverEvolving.label>непрерывная эволюция</SHG_Radiomancer_EverEvolving.label>
+    <SHG_Radiomancer_EverEvolving.description>Новые гены появятся, как только вы ПЕРЕСТАНЕТЕ ПЯЛИТЬСЯ НА ВСЯКУЮ ВСЯЧИНУ В РЕЖИМЕ РАЗРАБОТЧИКА И СНИМЕТЕ ИГРУ С ПАУЗЫ, ЧИТЕР! А если вы тоже делаете моды, то добро пожаловать! От этой подсказки вам мало проку, зато в файле SHGFissionHediffs.xml есть данные для случайного выбора генов при непрерывной эволюции.</SHG_Radiomancer_EverEvolving.description>
+    <SHG_Radiomancer_Mutate.label>мутация</SHG_Radiomancer_Mutate.label>
+    <SHG_Radiomancer_Mutate.description>Новые гены появятся, как только вы ПЕРЕСТАНЕТЕ ПЯЛИТЬСЯ НА ВСЯКУЮ ВСЯЧИНУ В РЕЖИМЕ РАЗРАБОТЧИКА И СНИМЕТЕ ИГРУ С ПАУЗЫ, ЧИТЕР! А если вы тоже делаете моды, то добро пожаловать! От этой подсказки вам мало проку, зато в файле SHGFissionHediffs.xml есть данные для случайного выбора генов при мутации.</SHG_Radiomancer_Mutate.description>
+    <SHG_Radiomancer_ReverseAging.label>обращение старения вспять</SHG_Radiomancer_ReverseAging.label>
+    <SHG_Radiomancer_ReverseAging.description>Персонаж постепенно молодеет.</SHG_Radiomancer_ReverseAging.description>
+    <SHG_Radiomancer_RefocusEnergy_Wakefulness.label>перенаправление энергии</SHG_Radiomancer_RefocusEnergy_Wakefulness.label>
+    <SHG_Radiomancer_RefocusEnergy_Wakefulness.description>Дополнительный запас энергии постоянно подпитывает организм, и персонаж чувствует себя бодрее.</SHG_Radiomancer_RefocusEnergy_Wakefulness.description>
+    <SHG_Radiomancer_RefocusEnergy_Sleepy.label>перенаправление энергии</SHG_Radiomancer_RefocusEnergy_Sleepy.label>
+    <SHG_Radiomancer_RefocusEnergy_Sleepy.description>Организм израсходовал внутренние резервы для выработки большого количества энергии. Теперь персонажа ужасно клонит в сон.</SHG_Radiomancer_RefocusEnergy_Sleepy.description>
+</LanguageData>

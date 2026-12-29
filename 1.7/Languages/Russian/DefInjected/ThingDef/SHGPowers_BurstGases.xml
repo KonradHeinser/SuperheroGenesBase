@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_AcidGas.label>кислотный туман</SHG_AcidGas.label>
+    <SHG_ToxicGas.label>ядовитый туман</SHG_ToxicGas.label>
+    <SHG_ElectricrifiedCloud.label>наэлектризованное облако</SHG_ElectricrifiedCloud.label>
+    <SHG_IceCloud.label>ледяное облако</SHG_IceCloud.label>
+    <SHG_PetrificationCloud.label>облако каменной пыли</SHG_PetrificationCloud.label>
+    <SHG_BloodMist.label>кровавый туман</SHG_BloodMist.label>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_PsychicDisconnection.label>психическое отключение</SHG_PsychicDisconnection.label>
+    <SHG_PsychicDisconnection.description>Персонаж временно отключён от психического поля. Накопленный ранее нейроперегрев некоторое время не будет снижаться и может вызвать осложнения.</SHG_PsychicDisconnection.description>
+    <SHG_Invisibility.label>невидимый сверхчеловек</SHG_Invisibility.label>
+    <SHG_Invisibility.description>Сверхчеловека больше не видно невооружённым глазом.</SHG_Invisibility.description>
+    <SHG_UntouchableBeauty.label>неприкосновенная красота</SHG_UntouchableBeauty.label>
+    <SHG_UntouchableBeauty.description>Персонаж отвлекает своей красотой тех, кто нападает на него в ближнем бою.</SHG_UntouchableBeauty.description>
+    <SHG_Regenesis.label>возрождение</SHG_Regenesis.label>
+    <SHG_Regenesis.description>Сверхчеловек погрузил персонажа в восстановительную кому.</SHG_Regenesis.description>
+    <SHG_Regenesis.stages.0.label>медленное заживление</SHG_Regenesis.stages.0.label>
+    <SHG_Regenesis.stages.1.label>заживление</SHG_Regenesis.stages.1.label>
+    <SHG_Regenesis.stages.2.label>медленное отрастание</SHG_Regenesis.stages.2.label>
+    <SHG_Regenesis.stages.3.label>быстрое отрастание</SHG_Regenesis.stages.3.label>
+    <SHG_SuperClaws.label>выдвижной клинок</SHG_SuperClaws.label>
+    <SHG_SuperClaws.labelNoun>выдвижной клинок</SHG_SuperClaws.labelNoun>
+    <SHG_SuperClaws.description>Клинки длиной примерно с предплечье. По желанию их можно выдвинуть за край кулака и порубить кого-нибудь в капусту.</SHG_SuperClaws.description>
+    <SHG_SuperClaws.comps.0.tools.0.label>коготь</SHG_SuperClaws.comps.0.tools.0.label>
+    <SHG_Powers_Flight.label>полёт</SHG_Powers_Flight.label>
+    <SHG_Powers_Flight.description>Сверхчеловек постоянно парит чуть выше земли. Возможность двигаться в любом направлении позволяет ему быстро перемещаться.</SHG_Powers_Flight.description>
+    <SHG_DetectMetalHorror.label>обнаружение металлической жути</SHG_DetectMetalHorror.label>
+    <SHG_DetectMetalHorror.description>Сверхчеловек пометил персонажа невидимой меткой, которая ищет в его теле металлическую жуть. Метка реагирует лишь на отклонения в крови и нервной системе, поэтому не покажет, где именно спряталась жуть.\n\nЕсли метка исчезнет, а состояние «Обнаружена металлическая жуть» не появится, персонаж в безопасности. Пока что.</SHG_DetectMetalHorror.description>
+    <SHG_MetalHorrorDetected.label>обнаружена металлическая жуть</SHG_MetalHorrorDetected.label>
+    <SHG_MetalHorrorDetected.description>Где-то в теле персонажа скрывается металлическая жуть. Чтобы выяснить, где именно, всё равно придётся прибегнуть к хирургии, но теперь вы хотя бы знаете, к чему готовиться. Когда жуть исчезнет, эта отметка должна пропасть сама. Обычно это происходит после операции или когда жуть вырывается наружу, но и другие способы должны сработать. Отметка сохранится и после исчезновения первоначальной поисковой метки.\n\nЕсли у вас нет мода, меняющего поведение металлической жути, для успешной операции всё равно придётся дождаться появления странной плоти.</SHG_MetalHorrorDetected.description>
+</LanguageData>

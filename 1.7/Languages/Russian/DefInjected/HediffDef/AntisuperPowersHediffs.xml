@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_AntiPower_Durability_MinorAura.stages.0.label>кома</SHG_AntiPower_Durability_MinorAura.stages.0.label>
+    <SHG_AntiPower_Durability_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Durability_MinorAura.stages.1.label>
+    <SHG_AntiPower_Durability_MinorAura.label>малая аура хрупкости</SHG_AntiPower_Durability_MinorAura.label>
+    <SHG_AntiPower_Durability_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Durability_MinorAura.description>
+    <SHG_AntiPower_Durability_Minor.label>малая аура ослабления</SHG_AntiPower_Durability_Minor.label>
+    <SHG_AntiPower_Durability_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Durability_Minor.description>
+    <SHG_AntiPower_Durability_MajorAura.stages.0.label>кома</SHG_AntiPower_Durability_MajorAura.stages.0.label>
+    <SHG_AntiPower_Durability_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Durability_MajorAura.stages.1.label>
+    <SHG_AntiPower_Durability_MajorAura.label>великая аура хрупкости</SHG_AntiPower_Durability_MajorAura.label>
+    <SHG_AntiPower_Durability_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Durability_MajorAura.description>
+    <SHG_AntiPower_Durability_Major.label>великая аура ослабления</SHG_AntiPower_Durability_Major.label>
+    <SHG_AntiPower_Durability_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Durability_Major.description>
+    <SHG_AntiPower_Healing_MinorAura.stages.0.label>кома</SHG_AntiPower_Healing_MinorAura.stages.0.label>
+    <SHG_AntiPower_Healing_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Healing_MinorAura.stages.1.label>
+    <SHG_AntiPower_Healing_MinorAura.label>малая аура замедления заживления</SHG_AntiPower_Healing_MinorAura.label>
+    <SHG_AntiPower_Healing_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Healing_MinorAura.description>
+    <SHG_AntiPower_Healing_Minor.label>малая аура ослабления</SHG_AntiPower_Healing_Minor.label>
+    <SHG_AntiPower_Healing_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Healing_Minor.description>
+    <SHG_AntiPower_Healing_MajorAura.stages.0.label>кома</SHG_AntiPower_Healing_MajorAura.stages.0.label>
+    <SHG_AntiPower_Healing_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Healing_MajorAura.stages.1.label>
+    <SHG_AntiPower_Healing_MajorAura.label>великая аура замедления заживления</SHG_AntiPower_Healing_MajorAura.label>
+    <SHG_AntiPower_Healing_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Healing_MajorAura.description>
+    <SHG_AntiPower_Healing_Major.label>великая аура ослабления</SHG_AntiPower_Healing_Major.label>
+    <SHG_AntiPower_Healing_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Healing_Major.description>
+    <SHG_AntiPower_Intelligence_MinorAura.stages.0.label>кома</SHG_AntiPower_Intelligence_MinorAura.stages.0.label>
+    <SHG_AntiPower_Intelligence_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Intelligence_MinorAura.stages.1.label>
+    <SHG_AntiPower_Intelligence_MinorAura.label>малая аура слабоумия</SHG_AntiPower_Intelligence_MinorAura.label>
+    <SHG_AntiPower_Intelligence_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Intelligence_MinorAura.description>
+    <SHG_AntiPower_Intelligence_Minor.label>малая аура ослабления</SHG_AntiPower_Intelligence_Minor.label>
+    <SHG_AntiPower_Intelligence_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Intelligence_Minor.description>
+    <SHG_AntiPower_Intelligence_MajorAura.stages.0.label>кома</SHG_AntiPower_Intelligence_MajorAura.stages.0.label>
+    <SHG_AntiPower_Intelligence_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Intelligence_MajorAura.stages.1.label>
+    <SHG_AntiPower_Intelligence_MajorAura.label>великая аура слабоумия</SHG_AntiPower_Intelligence_MajorAura.label>
+    <SHG_AntiPower_Intelligence_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Intelligence_MajorAura.description>
+    <SHG_AntiPower_Intelligence_Major.label>великая аура ослабления</SHG_AntiPower_Intelligence_Major.label>
+    <SHG_AntiPower_Intelligence_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Intelligence_Major.description>
+    <SHG_AntiPower_Perception_MinorAura.stages.0.label>кома</SHG_AntiPower_Perception_MinorAura.stages.0.label>
+    <SHG_AntiPower_Perception_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Perception_MinorAura.stages.1.label>
+    <SHG_AntiPower_Perception_MinorAura.label>малая аура притупления чувств</SHG_AntiPower_Perception_MinorAura.label>
+    <SHG_AntiPower_Perception_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Perception_MinorAura.description>
+    <SHG_AntiPower_Perception_Minor.label>малая аура ослабления</SHG_AntiPower_Perception_Minor.label>
+    <SHG_AntiPower_Perception_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Perception_Minor.description>
+    <SHG_AntiPower_Perception_MajorAura.stages.0.label>кома</SHG_AntiPower_Perception_MajorAura.stages.0.label>
+    <SHG_AntiPower_Perception_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Perception_MajorAura.stages.1.label>
+    <SHG_AntiPower_Perception_MajorAura.label>великая аура притупления чувств</SHG_AntiPower_Perception_MajorAura.label>
+    <SHG_AntiPower_Perception_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Perception_MajorAura.description>
+    <SHG_AntiPower_Perception_Major.label>великая аура ослабления</SHG_AntiPower_Perception_Major.label>
+    <SHG_AntiPower_Perception_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Perception_Major.description>
+    <SHG_AntiPower_Persuasion_MinorAura.stages.0.label>кома</SHG_AntiPower_Persuasion_MinorAura.stages.0.label>
+    <SHG_AntiPower_Persuasion_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Persuasion_MinorAura.stages.1.label>
+    <SHG_AntiPower_Persuasion_MinorAura.label>малая аура непривлекательности</SHG_AntiPower_Persuasion_MinorAura.label>
+    <SHG_AntiPower_Persuasion_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Persuasion_MinorAura.description>
+    <SHG_AntiPower_Persuasion_Minor.label>малая аура ослабления</SHG_AntiPower_Persuasion_Minor.label>
+    <SHG_AntiPower_Persuasion_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Persuasion_Minor.description>
+    <SHG_AntiPower_Persuasion_MajorAura.stages.0.label>кома</SHG_AntiPower_Persuasion_MajorAura.stages.0.label>
+    <SHG_AntiPower_Persuasion_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Persuasion_MajorAura.stages.1.label>
+    <SHG_AntiPower_Persuasion_MajorAura.label>великая аура непривлекательности</SHG_AntiPower_Persuasion_MajorAura.label>
+    <SHG_AntiPower_Persuasion_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Persuasion_MajorAura.description>
+    <SHG_AntiPower_Persuasion_Major.label>великая аура ослабления</SHG_AntiPower_Persuasion_Major.label>
+    <SHG_AntiPower_Persuasion_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Persuasion_Major.description>
+    <SHG_AntiPower_Precision_MinorAura.stages.0.label>кома</SHG_AntiPower_Precision_MinorAura.stages.0.label>
+    <SHG_AntiPower_Precision_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Precision_MinorAura.stages.1.label>
+    <SHG_AntiPower_Precision_MinorAura.label>малая аура неуклюжести</SHG_AntiPower_Precision_MinorAura.label>
+    <SHG_AntiPower_Precision_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Precision_MinorAura.description>
+    <SHG_AntiPower_Precision_Minor.label>малая аура ослабления</SHG_AntiPower_Precision_Minor.label>
+    <SHG_AntiPower_Precision_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Precision_Minor.description>
+    <SHG_AntiPower_Precision_MajorAura.stages.0.label>кома</SHG_AntiPower_Precision_MajorAura.stages.0.label>
+    <SHG_AntiPower_Precision_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Precision_MajorAura.stages.1.label>
+    <SHG_AntiPower_Precision_MajorAura.label>великая аура неуклюжести</SHG_AntiPower_Precision_MajorAura.label>
+    <SHG_AntiPower_Precision_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Precision_MajorAura.description>
+    <SHG_AntiPower_Precision_Major.label>великая аура ослабления</SHG_AntiPower_Precision_Major.label>
+    <SHG_AntiPower_Precision_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Precision_Major.description>
+    <SHG_AntiPower_Speed_MinorAura.stages.0.label>кома</SHG_AntiPower_Speed_MinorAura.stages.0.label>
+    <SHG_AntiPower_Speed_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Speed_MinorAura.stages.1.label>
+    <SHG_AntiPower_Speed_MinorAura.label>малая аура медлительности</SHG_AntiPower_Speed_MinorAura.label>
+    <SHG_AntiPower_Speed_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Speed_MinorAura.description>
+    <SHG_AntiPower_Speed_Minor.label>малая аура ослабления</SHG_AntiPower_Speed_Minor.label>
+    <SHG_AntiPower_Speed_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Speed_Minor.description>
+    <SHG_AntiPower_Speed_MajorAura.stages.0.label>кома</SHG_AntiPower_Speed_MajorAura.stages.0.label>
+    <SHG_AntiPower_Speed_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Speed_MajorAura.stages.1.label>
+    <SHG_AntiPower_Speed_MajorAura.label>великая аура медлительности</SHG_AntiPower_Speed_MajorAura.label>
+    <SHG_AntiPower_Speed_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Speed_MajorAura.description>
+    <SHG_AntiPower_Speed_Major.label>великая аура ослабления</SHG_AntiPower_Speed_Major.label>
+    <SHG_AntiPower_Speed_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Speed_Major.description>
+    <SHG_AntiPower_Strength_MinorAura.stages.0.label>кома</SHG_AntiPower_Strength_MinorAura.stages.0.label>
+    <SHG_AntiPower_Strength_MinorAura.stages.1.label>аура активна</SHG_AntiPower_Strength_MinorAura.stages.1.label>
+    <SHG_AntiPower_Strength_MinorAura.label>малая аура слабости</SHG_AntiPower_Strength_MinorAura.label>
+    <SHG_AntiPower_Strength_MinorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Из-за нагрузки сверхчеловек потеряет сознание на 12 часов.</SHG_AntiPower_Strength_MinorAura.description>
+    <SHG_AntiPower_Strength_Minor.label>малая аура ослабления</SHG_AntiPower_Strength_Minor.label>
+    <SHG_AntiPower_Strength_Minor.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Strength_Minor.description>
+    <SHG_AntiPower_Strength_MajorAura.stages.0.label>кома</SHG_AntiPower_Strength_MajorAura.stages.0.label>
+    <SHG_AntiPower_Strength_MajorAura.stages.1.label>аура активна</SHG_AntiPower_Strength_MajorAura.stages.1.label>
+    <SHG_AntiPower_Strength_MajorAura.label>великая аура слабости</SHG_AntiPower_Strength_MajorAura.label>
+    <SHG_AntiPower_Strength_MajorAura.description>Аура действует на всех независимо от генов. Носители соответствующих генов ослабления и сильного ослабления вряд ли заметят большую разницу, ведь их показатели и так снижены. Через несколько часов сверхчеловек от нагрузки потеряет сознание, но аура продержится около 10 дней.</SHG_AntiPower_Strength_MajorAura.description>
+    <SHG_AntiPower_Strength_Major.label>великая аура ослабления</SHG_AntiPower_Strength_Major.label>
+    <SHG_AntiPower_Strength_Major.description>Кто-то поблизости превратил собственную слабость в оружие, ослабляющее всех вокруг.</SHG_AntiPower_Strength_Major.description>
+</LanguageData>

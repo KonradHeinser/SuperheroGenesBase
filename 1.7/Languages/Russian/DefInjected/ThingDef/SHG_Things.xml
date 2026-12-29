@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_OrbitalCenter_Colorless.label>центр орбитального удара</SHG_OrbitalCenter_Colorless.label>
+    <SHG_Psionist_PsionicShield.label>псионический щит</SHG_Psionist_PsionicShield.label>
+    <SHG_Psionist_MassProtection.label>большое псионическое силовое поле</SHG_Psionist_MassProtection.label>
+    <SHG_Psionist_Star.label>звезда</SHG_Psionist_Star.label>
+    <SHG_Psionist_DebufferShield.label>псионический щит</SHG_Psionist_DebufferShield.label>
+    <SHG_BloodPill.label>кровавая таблетка</SHG_BloodPill.label>
+    <SHG_BloodPill.description>Препарат предотвращает заражение ран, ускоряет заживление и помогает справляться с уже имеющимися инфекциями. Если идеология персонажа предписывает ненавидеть кровоедов, на время действия препарата эта мысль подавляется.\n\nНосителям гена гемогеничности препарат НЕ даёт гемогена.</SHG_BloodPill.description>
+    <SHG_BloodPill.ingestible.ingestCommandString>Принять «{0}»</SHG_BloodPill.ingestible.ingestCommandString>
+    <SHG_BloodPill.ingestible.ingestReportString>Принимает «{0}».</SHG_BloodPill.ingestible.ingestReportString>
+    <SHG_Hemomancer_BloodSpear.label>кровавое копьё</SHG_Hemomancer_BloodSpear.label>
+    <SHG_Hemomancer_HemogenBarrier.label>гемогеновый барьер</SHG_Hemomancer_HemogenBarrier.label>
+</LanguageData>

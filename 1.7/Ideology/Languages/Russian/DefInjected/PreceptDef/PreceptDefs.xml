@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SupersSupremacy.label>господствуют</SHG_SupersSupremacy.label>
+    <SHG_SupersSupremacy.description>Мы должны очистить мир от обычных людей. Они просто насекомые, растрачивающие ресурсы мира.\n\nС настройкой «Сверхлюди повсюду» от этой заповеди мало толку. Хотя, если подумать, с ней ни одна из этих заповедей толком не работает.</SHG_SupersSupremacy.description>
+    <SHG_SupersSupremacy.comps.0.description>Превосходство сверхлюдей</SHG_SupersSupremacy.comps.0.description>
+    <SHG_SupersSupremacy.comps.2.description>Ненависть к своей заурядности</SHG_SupersSupremacy.comps.2.description>
+    <SHG_SupersSupremacy.comps.3.description>Обычный человек среди нас</SHG_SupersSupremacy.comps.3.description>
+    <SHG_SupersSupremacy.comps.3.thoughtStageDescriptions.0>Нет обычных людей</SHG_SupersSupremacy.comps.3.thoughtStageDescriptions.0>
+    <SHG_SupersSupremacy.comps.3.thoughtStageDescriptions.1>Обычные люди</SHG_SupersSupremacy.comps.3.thoughtStageDescriptions.1>
+    <SHG_SupersSupremacy.comps.3.thoughtStageDescriptions.2>Во главе обычный человек</SHG_SupersSupremacy.comps.3.thoughtStageDescriptions.2>
+    <SHG_SupersSupremacy.comps.4.thoughtStageDescriptions.0>С последнего налёта прошло меньше {DAYSSINCELASTRAIDTHRESHOLD} дн.</SHG_SupersSupremacy.comps.4.thoughtStageDescriptions.0>
+    <SHG_SupersSupremacy.comps.4.thoughtStageDescriptions.1>С последнего налёта прошло больше {DAYSSINCELASTRAIDTHRESHOLD} дн.</SHG_SupersSupremacy.comps.4.thoughtStageDescriptions.1>
+    <SHG_SupersRevered.label>почитаются</SHG_SupersRevered.label>
+    <SHG_SupersRevered.description>Лишь под предводительством сверхчеловека мы сможем двигаться вперёд и преуспевать.\n\nС настройкой «Сверхлюди повсюду» играть станет совсем уж легко из-за большого бонуса к настроению и отношениям.</SHG_SupersRevered.description>
+    <SHG_SupersRevered.comps.0.description>Сверхчеловек</SHG_SupersRevered.comps.0.description>
+    <SHG_SupersRevered.comps.2.description>Благоговение перед своими сверхсилами</SHG_SupersRevered.comps.2.description>
+    <SHG_SupersRevered.comps.3.description>Сверхчеловек среди нас</SHG_SupersRevered.comps.3.description>
+    <SHG_SupersRevered.comps.3.thoughtStageDescriptions.0>Нет сверхлюдей</SHG_SupersRevered.comps.3.thoughtStageDescriptions.0>
+    <SHG_SupersRevered.comps.3.thoughtStageDescriptions.1>Во главе нет сверхчеловека</SHG_SupersRevered.comps.3.thoughtStageDescriptions.1>
+    <SHG_SupersRevered.comps.3.thoughtStageDescriptions.2>Во главе сверхчеловек</SHG_SupersRevered.comps.3.thoughtStageDescriptions.2>
+    <SHG_SupersLoved.label>любимы</SHG_SupersLoved.label>
+    <SHG_SupersLoved.description>Сверхлюди — удивительные существа, которые приведут нашу колонию к славному будущему.</SHG_SupersLoved.description>
+    <SHG_SupersLoved.comps.0.description>Сверхчеловек</SHG_SupersLoved.comps.0.description>
+    <SHG_SupersLoved.comps.2.description>Гордость за свои сверхсилы</SHG_SupersLoved.comps.2.description>
+    <SHG_SupersLoved.comps.3.description>Сверхчеловек среди нас</SHG_SupersLoved.comps.3.description>
+    <SHG_SupersDisliked.label>вызывают неприязнь</SHG_SupersDisliked.label>
+    <SHG_SupersDisliked.description>Сверхлюди могут быть опасны. За ними всегда нужен глаз да глаз.\n\nС настройкой «Сверхлюди повсюду» играть станет труднее, поскольку у всех ухудшатся настроение и отношения.</SHG_SupersDisliked.description>
+    <SHG_SupersDisliked.comps.0.description>Сверхчеловек</SHG_SupersDisliked.comps.0.description>
+    <SHG_SupersDisliked.comps.2.description>Неприязнь к своим сверхсилам</SHG_SupersDisliked.comps.2.description>
+    <SHG_SupersDisliked.comps.3.description>Сверхчеловек среди нас</SHG_SupersDisliked.comps.3.description>
+    <SHG_SupersReviled.label>ненавистны</SHG_SupersReviled.label>
+    <SHG_SupersReviled.description>Мы должны избавить мир от сверхлюдей. Они пользуются своей силой, чтобы творить всё, что им заблагорассудится.\n\nНе советую сочетать с настройкой «Сверхлюди повсюду». Это даст постоянный штраф к настроению -20 и сильно ухудшит отношения.</SHG_SupersReviled.description>
+    <SHG_SupersReviled.comps.0.description>Распространение гена супергероя</SHG_SupersReviled.comps.0.description>
+    <SHG_SupersReviled.comps.1.description>Сверхчеловек</SHG_SupersReviled.comps.1.description>
+    <SHG_SupersReviled.comps.3.description>Ненависть к своим сверхсилам</SHG_SupersReviled.comps.3.description>
+    <SHG_SupersReviled.comps.4.description>Сверхчеловек среди нас</SHG_SupersReviled.comps.4.description>
+</LanguageData>

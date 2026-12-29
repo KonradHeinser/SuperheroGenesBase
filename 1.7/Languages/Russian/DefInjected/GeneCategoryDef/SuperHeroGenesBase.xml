@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SuperGenes.label>супергены</SuperGenes.label>
+    <SuperMutations.label>мутации сверхлюдей</SuperMutations.label>
+    <SuperFlaws.label>недостатки сверхлюдей</SuperFlaws.label>
+    <SuperPowersArchetypes.label>сверхспособности — архетипы</SuperPowersArchetypes.label>
+    <SuperPowersSpecialization.label>сверхспособности — специализация</SuperPowersSpecialization.label>
+    <SuperPowersOffensive.label>сверхспособности — атака</SuperPowersOffensive.label>
+    <SuperPowersSupport.label>сверхспособности — поддержка</SuperPowersSupport.label>
+    <SuperPowersPassive.label>сверхспособности — пассивные</SuperPowersPassive.label>
+    <SuperPowersSummoning.label>сверхспособности — призыв</SuperPowersSummoning.label>
+    <SuperPowersResize.label>сверхспособности — размер (игра может свернуться калачиком)</SuperPowersResize.label>
+    <SuperPowersPsychicDimensional.label>псионика — измерения</SuperPowersPsychicDimensional.label>
+    <SuperPowersPsychicCommander.label>псионика — командир</SuperPowersPsychicCommander.label>
+    <SuperPowersPsychicGuardian.label>псионика — страж</SuperPowersPsychicGuardian.label>
+    <SuperPowersPsychicTyrant.label>псионика — тиран</SuperPowersPsychicTyrant.label>
+    <SuperPowersPsychicSoldier.label>псионика — солдат</SuperPowersPsychicSoldier.label>
+    <SuperPowersPsychicEmpath.label>псионика — эмпат</SuperPowersPsychicEmpath.label>
+    <SuperPowersPsychicDebuffer.label>псионика — ослабитель</SuperPowersPsychicDebuffer.label>
+    <SuperPowersHemoThief.label>гемомантия — похититель крови</SuperPowersHemoThief.label>
+    <SuperPowersHemoIntiate.label>гемомантия — посвящённый</SuperPowersHemoIntiate.label>
+    <SuperPowersHemoWarrior.label>гемомантия — гемовоин</SuperPowersHemoWarrior.label>
+    <SuperPowersHemoShifter.label>гемомантия — оборотень</SuperPowersHemoShifter.label>
+    <SuperPowersRadiomancyDecay.label>радиомантия — распад</SuperPowersRadiomancyDecay.label>
+    <SuperPowersRadiomancyEmission.label>радиомантия — излучение</SuperPowersRadiomancyEmission.label>
+    <SuperPowersRadiomancyFission.label>радиомантия — деление</SuperPowersRadiomancyFission.label>
+    <SuperPowersRadiomancyFusion.label>радиомантия — синтез</SuperPowersRadiomancyFusion.label>
+    <SHG_XenotypeRandomizer.label>случайный выбор ксенотипа SHG</SHG_XenotypeRandomizer.label>
+</LanguageData>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Damage_Lightning.rulePack.rulesStrings>
+        <li>damaged_past->поразил током</li>
+        <li>damaged_past->ударил током</li>
+        <li>damaged_past->обжёг разрядом</li>
+        <li>destroyed_past->испепелил разрядом</li>
+    </SHG_Damage_Lightning.rulePack.rulesStrings>
+    <SHG_Damage_Ice.rulePack.rulesStrings>
+        <li>damaged_past->заморозил</li>
+        <li>damaged_past->сковал льдом</li>
+        <li>damaged_present->замораживает</li>
+        <li>damaged_present->сковывает льдом</li>
+        <li>destroyed_past->отморозил</li>
+        <li>destroyed_present->отмораживает</li>
+    </SHG_Damage_Ice.rulePack.rulesStrings>
+    <SHG_Damage_Petrification.rulePack.rulesStrings>
+        <li>damaged_past->обратил в камень</li>
+        <li>damaged_present->обращает в камень</li>
+        <li>destroyed_past->обратил в камень и раздробил</li>
+    </SHG_Damage_Petrification.rulePack.rulesStrings>
+    <SHG_Damage_Fear.rulePack.rulesStrings>
+        <li>damaged_past->разъел</li>
+        <li>damaged_present->разъедает</li>
+        <li>destroyed_past->разъел</li>
+    </SHG_Damage_Fear.rulePack.rulesStrings>
+    <SHG_Damage_Water.rulePack.rulesStrings>
+        <li>damaged_past->рассёк</li>
+        <li>damaged_past->разрезал</li>
+        <li>damaged_present->рассекает</li>
+        <li>destroyed_past->отсёк</li>
+        <li>damaged_present->разрезает</li>
+    </SHG_Damage_Water.rulePack.rulesStrings>
+</LanguageData>

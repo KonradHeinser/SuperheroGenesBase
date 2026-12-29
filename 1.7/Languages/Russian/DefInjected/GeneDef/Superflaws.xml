@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Flaw_Bloodthirsty.label>кровожадность</SHG_Flaw_Bloodthirsty.label>
+    <SHG_Flaw_Bloodthirsty.description>Гемоманты с этим геном расходуют гемоген быстрее, чем успевают его восполнить. Поэтому они постоянно ищут, кого бы убить, чтобы превратить кровь жертвы в гемоген.</SHG_Flaw_Bloodthirsty.description>
+    <SHG_Flaw_Bloodthirsty.resourceLabel>гемоген</SHG_Flaw_Bloodthirsty.resourceLabel>
+    <SHG_Flaw_Bloodthirsty.customEffectDescriptions.0>Потерю гемогена можно восполнить из любого источника, в том числе с помощью генов.</SHG_Flaw_Bloodthirsty.customEffectDescriptions.0>
+    <SHG_Flaw_Bloodthirsty.customEffectDescriptions.1>Всякий раз, когда персонаж убивает существо, способное истекать кровью, часть оставшейся у жертвы крови (а иногда и вся кровь) превращается в гемоген. Можно убивать и издалека, главное, чтобы именно этот персонаж нанёс смертельный удар.</SHG_Flaw_Bloodthirsty.customEffectDescriptions.1>
+    <SHG_Flaw_Bloodthirsty.customEffectDescriptions.2>Жажду крови утоляет любое убийство, но убийство в ближнем бою приносит большее облегчение.</SHG_Flaw_Bloodthirsty.customEffectDescriptions.2>
+    <SHG_Flaw_SuperMoodyAura.label>аура вселенской тоски</SHG_Flaw_SuperMoodyAura.label>
+    <SHG_Flaw_SuperMoodyAura.description>Где бы ни появились сверхлюди с этим геном, они всем портят настроение. Грустно. Очень грустно.</SHG_Flaw_SuperMoodyAura.description>
+    <SHG_Flaw_SuperMoodyAura.customEffectDescriptions.0>Все персонажи в радиусе 50 клеток получают штраф к настроению -10.</SHG_Flaw_SuperMoodyAura.customEffectDescriptions.0>
+    <SHG_Flaw_OverchargedPocket.label>перегруженный сгусток энергии</SHG_Flaw_OverchargedPocket.label>
+    <SHG_Flaw_OverchargedPocket.description>В теле радиоманта с этим геном есть сгусток энергии, который приходится постоянно стабилизировать. Когда радиомант умирает, происходит чудовищный взрыв.</SHG_Flaw_OverchargedPocket.description>
+    <SHG_Flaw_OverchargedPocket.customEffectDescriptions.0>При гибели радиоманта происходит взрыв той же мощности, что и при применении способности «Я стал Смертью» при уровне радиации 50.</SHG_Flaw_OverchargedPocket.customEffectDescriptions.0>
+    <SHG_Flaw_Moonbound.label>связь с луной</SHG_Flaw_Moonbound.label>
+    <SHG_Flaw_Moonbound.description>Псионики с этим геном чувствительны к психическим воздействиям только при освещённости не выше 40%.</SHG_Flaw_Moonbound.description>
+    <SHG_Flaw_Sunbound.label>связь с солнцем</SHG_Flaw_Sunbound.label>
+    <SHG_Flaw_Sunbound.description>Псионики с этим геном чувствительны к психическим воздействиям только при освещённости не ниже 60%.</SHG_Flaw_Sunbound.description>
+    <SHG_Flaw_SuperRecluse.label>сверхчеловек-отшельник</SHG_Flaw_SuperRecluse.label>
+    <SHG_Flaw_SuperRecluse.description>Сверхлюди с этим геном до невероятия не любят находиться в обществе других людей.</SHG_Flaw_SuperRecluse.description>
+    <SHG_Flaw_SuperRecluse.customEffectDescriptions.0>Усиленный вариант черты «Отшельничество» из основной игры. Одиночество заметно улучшает настроение.</SHG_Flaw_SuperRecluse.customEffectDescriptions.0>
+    <SHG_Flaw_TheLonelyKnight.label>одинокий рыцарь</SHG_Flaw_TheLonelyKnight.label>
+    <SHG_Flaw_TheLonelyKnight.description>Сверхлюди с этим геном с рождения уверены, что почти с чем угодно справятся в одиночку или с одним напарником.</SHG_Flaw_TheLonelyKnight.description>
+    <SHG_Flaw_TheLonelyKnight.customEffectDescriptions.0>В одиночестве или в компании одного напарника этот сверхчеловек получает огромный бонус к настроению. С ростом населения бонус быстро сменяется тяжёлым штрафом, который при 16 жителях достигает -60.</SHG_Flaw_TheLonelyKnight.customEffectDescriptions.0>
+    <SHG_NoNaturalHealing.label>отсутствие естественного заживления</SHG_NoNaturalHealing.label>
+    <SHG_NoNaturalHealing.description>Раны сверхлюдей с этим геном совершенно не заживают сами по себе. Прямое исцеление и регенерация по-прежнему действуют.</SHG_NoNaturalHealing.description>
+    <SHG_SameTrickPony.label>один трюк на все случаи жизни</SHG_SameTrickPony.label>
+    <SHG_SameTrickPony.description>Сверхлюди с этим геном не могут осваивать новые навыки без средств, напрямую повышающих уровень навыка, будь то ген, имплант, предмет или способность.</SHG_SameTrickPony.description>
+    <SHG_SuperPyrophobia.label>панический страх огня</SHG_SuperPyrophobia.label>
+    <SHG_SuperPyrophobia.description>Сверхлюди с этим геном до ужаса боятся огня. И на то есть веская причина.</SHG_SuperPyrophobia.description>
+    <SHG_SuperPyrophobia.customEffectDescriptions.0>Рядом с огнём возможен нервный срыв.</SHG_SuperPyrophobia.customEffectDescriptions.0>
+    <SHG_Hydrophobia.label>водобоязнь</SHG_Hydrophobia.label>
+    <SHG_Hydrophobia.description>Сверхлюди с этим геном испытывают необъяснимый страх перед водой. Оказавшись рядом с любым мало-мальски крупным водоёмом, они могут броситься наутёк.</SHG_Hydrophobia.description>
+    <SHG_Hydrophobia.customEffectDescriptions.0>Рядом с водоёмами возможен нервный срыв.</SHG_Hydrophobia.customEffectDescriptions.0>
+</LanguageData>

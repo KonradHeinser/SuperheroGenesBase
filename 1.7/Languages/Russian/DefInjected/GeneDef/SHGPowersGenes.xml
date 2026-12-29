@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_CommandAnimal.label>подчинение животного</SHG_CommandAnimal.label>
+    <SHG_CommandAnimal.description>Носители этого гена могут приказать животным несколько часов сражаться на их стороне.\n\nВо избежание недоразумений каждому животному приходится отдавать приказ отдельно. Впрочем, обычно оно того стоит. Мало что помешает стаду разъярённых муффало и слонов сравнять с землёй целый укрепрайон.</SHG_CommandAnimal.description>
+    <SHG_HeroicLeap.label>героический прыжок</SHG_HeroicLeap.label>
+    <SHG_HeroicLeap.description>Носители этого гена одним прыжком преодолевают огромные расстояния и обычно завершают полёт приземлением на три точки опоры.\n\nВ городах миров блеска эту способность запретили после нескольких несчастных случаев, когда сверхлюди ненароком приземлялись на прохожих.</SHG_HeroicLeap.description>
+    <SHG_SealWounds.label>затягивание ран</SHG_SealWounds.label>
+    <SHG_SealWounds.description>Носители этого гена могут почти полностью затянуть раны персонажа поблизости. Это не вернёт потерянную кровь и не залечит раны до конца, но остановит кровотечение и сильно ускорит заживление.</SHG_SealWounds.description>
+    <SHG_ThrowSpike.label>бросок шипа</SHG_ThrowSpike.label>
+    <SHG_ThrowSpike.description>Носители этого гена могут создать шип, который с огромной скоростью устремится к цели. Он наносит мало урона, но хорошо пробивает броню.</SHG_ThrowSpike.description>
+    <SHG_Revive.label>воскрешение</SHG_Revive.label>
+    <SHG_Revive.description>Сверхлюди с этим геном могут воскресить кого-нибудь поблизости и стать божеством собственного культа.</SHG_Revive.description>
+    <SHG_Invisibility.label>невидимость</SHG_Invisibility.label>
+    <SHG_Invisibility.description>Раз в несколько часов сверхлюди с этим геном могут ненадолго становиться невидимыми.</SHG_Invisibility.description>
+    <SHG_Blink.label>скачок</SHG_Blink.label>
+    <SHG_Blink.description>Сверхлюди с этим геном могут мгновенно перенестись в случайную точку на расстоянии от 20 до 30 клеток. Попытка так спастись от опасности закончится либо очень хорошо, либо очень плохо.</SHG_Blink.description>
+    <SHG_Teleport.label>телепортация</SHG_Teleport.label>
+    <SHG_Teleport.description>Носители этого гена могут телепортировать себя и любое другое живое существо на небольшое расстояние.</SHG_Teleport.description>
+    <SHG_Gate.label>врата телепортации</SHG_Gate.label>
+    <SHG_Gate.description>Носители этого гена могут телепортировать себя и всех в радиусе 10 клеток в любую точку мира.</SHG_Gate.description>
+    <SHG_Rift.label>телепортационный разлом</SHG_Rift.label>
+    <SHG_Rift.description>Носители этого гена могут телепортировать себя и всех в радиусе 200 клеток в любую точку мира.\n\nВ указанное место перенесутся почти все, кто находится на текущей карте. Откройте разлом в центре колонии и, скорее всего, захватите с собой большинство поселенцев. На карте мира способность действует так же, как «Врата телепортации».</SHG_Rift.description>
+    <SHG_PsychicDisconnection.label>психическое отключение</SHG_PsychicDisconnection.label>
+    <SHG_PsychicDisconnection.description>Носители этого гена могут временно делать людей психически глухими. У носителя не должно быть других генов, меняющих его собственную психочувствительность.</SHG_PsychicDisconnection.description>
+    <SHG_MassStoneShift.label>массовое перемещение глыб</SHG_MassStoneShift.label>
+    <SHG_MassStoneShift.description>Носители этого гена могут мгновенно переместить огромное количество каменных глыб в указанное место.</SHG_MassStoneShift.description>
+    <SHG_StunningAttraction.label>неотразимое притяжение</SHG_StunningAttraction.label>
+    <SHG_StunningAttraction.description>Носители этого гена могут ненадолго вызвать у всех существ поблизости необъяснимое влечение к себе. Попавшие под действие способности сами пойдут к её обладателю.</SHG_StunningAttraction.description>
+    <SHG_StunningAttraction.customEffectDescriptions.0>Длительность зависит от восприимчивости к оглушению.</SHG_StunningAttraction.customEffectDescriptions.0>
+    <SHG_Narcissus.label>нарцисс</SHG_Narcissus.label>
+    <SHG_Narcissus.description>Носители этого гена могут заронить в голову цели семя самолюбования. Дав ростки, оно отвлечёт цель на тем большее время, чем она красивее.</SHG_Narcissus.description>
+    <SHG_Distraction.label>отвлечение</SHG_Distraction.label>
+    <SHG_Distraction.description>Носители этого гена могут отвлечь цель, оглушив её на время, которое зависит от её восприимчивости к оглушению.</SHG_Distraction.description>
+    <SHG_UntouchableBeauty.label>неприкосновенная красота</SHG_UntouchableBeauty.label>
+    <SHG_UntouchableBeauty.description>Носители этого гена могут на час повысить свой шанс уворота в рукопашной. Чем красивее носитель, тем выше прибавка.</SHG_UntouchableBeauty.description>
+    <SHG_Regenesis.label>возрождение</SHG_Regenesis.label>
+    <SHG_Regenesis.description>Носители этого гена могут погрузить союзников в подобие комы. В этом состоянии им нужно на 75% меньше пищи, а все их раны начинают заживать.\n\nРегенерация усиливается на 5, 10, 15 и 20-й день.\n\nВНИМАНИЕ! ВНИМАНИЕ! Пробудить персонажа может только носитель гена возрождения. К себе носитель применить способность не может, так что, пока он жив, с пробуждением проблем быть не должно.</SHG_Regenesis.description>
+    <SHG_RetractableFistBlades.label>выдвижные клинки</SHG_RetractableFistBlades.label>
+    <SHG_RetractableFistBlades.description>Из предплечий сверхлюдей с этим геном выскакивают клинки, выступающие далеко за сжатые кулаки. Вот и ещё один способ порубить врагов в капусту. Формы у клинков бывают самые разные, а результат всегда один.</SHG_RetractableFistBlades.description>
+    <SHG_BasicLaserEyes.label>лазеры из глаз</SHG_BasicLaserEyes.label>
+    <SHG_BasicLaserEyes.description>Носители этого гена могут стрелять лазерами из глаз. Это ослабленная версия способности супергероев, для которой не нужен базовый ген супергероя.</SHG_BasicLaserEyes.description>
+    <SHG_NewLaserEyes.label>лазеры из глаз супергероя</SHG_NewLaserEyes.label>
+    <SHG_NewLaserEyes.description>Супергерои с этим геном могут выпускать из глаз мощные лазерные лучи.</SHG_NewLaserEyes.description>
+    <SHG_Flight.label>полёт</SHG_Flight.label>
+    <SHG_Flight.description>Носители этого гена умеют летать, что очень помогает им преодолевать и короткие, и длинные расстояния.</SHG_Flight.description>
+    <SHG_Flight.customEffectDescriptions.0>Поселенец всегда парит хотя бы немного над землёй.</SHG_Flight.customEffectDescriptions.0>
+    <SHG_DetectMetalHorror.label>обнаружение металлической жути</SHG_DetectMetalHorror.label>
+    <SHG_DetectMetalHorror.description>Носители этого гена могут наложить на себя и всех вокруг метки, которые ищут отклонения в крови и нервной системе. Обнаружив признаки присутствия металлической жути, метка выделяет феромон, по которому окружающие узнают о заражении.</SHG_DetectMetalHorror.description>
+    <SHG_DetectMetalHorror.customEffectDescriptions.0>Точное местонахождение металлической жути остаётся неизвестным, поэтому операция всё равно потребуется. Зато такое обнаружение не заставит металлическую жуть немедленно вырваться наружу.</SHG_DetectMetalHorror.customEffectDescriptions.0>
+    <SHG_DetectMetalHorror.customEffectDescriptions.1>Способность накладывает два эффекта. Первый появляется совсем ненадолго и указывает, что идёт проверка. Второй появляется лишь в том случае, если что-то найдено, и сохраняется, пока скрытая металлическая жуть по той или иной причине не исчезнет.</SHG_DetectMetalHorror.customEffectDescriptions.1>
+    <SHG_Telepush.label>телеотталкивание</SHG_Telepush.label>
+    <SHG_Telepush.description>Носители этого гена могут попытаться телепортировать цель немного назад, если позади неё есть свободное место.</SHG_Telepush.description>
+    <SHG_Telepull.label>телепритяжение</SHG_Telepull.label>
+    <SHG_Telepull.description>Носители этого гена могут попытаться телепортировать цель немного ближе к себе, а если расстояние достаточно мало, то и прямо к себе.</SHG_Telepull.description>
+    <SHG_DeathFromAbove.label>смерть с небес</SHG_DeathFromAbove.label>
+    <SHG_DeathFromAbove.description>Супергероям с этим геном доступно подпространство, которое регулярно похищает ближайшие астероиды и разгоняет их. Когда разогнанных астероидов наберётся достаточно, сверхчеловек сможет открыть в воздухе разлом и обрушить часть из них на землю, устроив подобие орбитальной бомбардировки.</SHG_DeathFromAbove.description>
+    <SHG_MidasTouch.label>прикосновение Мидаса</SHG_MidasTouch.label>
+    <SHG_MidasTouch.description>Супергерои с этим геном могут одним прикосновением обратить кого-нибудь в золото. Под собственной тяжестью золотая статуя тут же рассыплется в кучку.</SHG_MidasTouch.description>
+</LanguageData>

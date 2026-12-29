@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Archetypes_Giantman.label>человек-гигант</SHG_Archetypes_Giantman.label>
+    <SHG_Archetypes_Giantman.description>Человек-гигант по желанию меняет свой размер. Он может стать великаном, способным растоптать человека, или уменьшиться настолько, что его почти невозможно будет разглядеть.</SHG_Archetypes_Giantman.description>
+    <SHG_MicroscopicSize.label>микроскопический размер</SHG_MicroscopicSize.label>
+    <SHG_MicroscopicSize.description>Носители этого гена могут уменьшиться до 1% обычного размера. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной повышается, а влияние персонажа на масштаб налётов снижается.</SHG_MicroscopicSize.description>
+    <SHG_MinuteSize.label>крохотный размер</SHG_MinuteSize.label>
+    <SHG_MinuteSize.description>Носители этого гена могут уменьшиться до едва заметной величины. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной повышается, а влияние персонажа на масштаб налётов снижается.</SHG_MinuteSize.description>
+    <SHG_TinySize.label>крошечный размер</SHG_TinySize.label>
+    <SHG_TinySize.description>Носители этого гена могут сильно уменьшиться. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной повышается, а влияние персонажа на масштаб налётов снижается.</SHG_TinySize.description>
+    <SHG_SmallSize.label>малый размер</SHG_SmallSize.label>
+    <SHG_SmallSize.description>Носители этого гена могут уменьшиться. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной повышается, а влияние персонажа на масштаб налётов снижается.</SHG_SmallSize.description>
+    <SHG_BigSize.label>большой размер</SHG_BigSize.label>
+    <SHG_BigSize.description>Носители этого гена могут увеличиться. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной снижается, а влияние персонажа на масштаб налётов возрастает.</SHG_BigSize.description>
+    <SHG_HugeSize.label>огромный размер</SHG_HugeSize.label>
+    <SHG_HugeSize.description>Носители этого гена могут сильно увеличиться. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной снижается, а влияние персонажа на масштаб налётов возрастает.</SHG_HugeSize.description>
+    <SHG_EnormousSize.label>гигантский размер</SHG_EnormousSize.label>
+    <SHG_EnormousSize.description>Носители этого гена могут увеличиться до гигантских размеров. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной снижается, а влияние персонажа на масштаб налётов возрастает.</SHG_EnormousSize.description>
+    <SHG_ColossalSize.label>колоссальный размер</SHG_ColossalSize.label>
+    <SHG_ColossalSize.description>Носители этого гена могут увеличиться до 500% обычного размера. При этом меняются все связанные с размером характеристики. Шанс уворота в рукопашной снижается, а влияние персонажа на масштаб налётов возрастает.</SHG_ColossalSize.description>
+</LanguageData>

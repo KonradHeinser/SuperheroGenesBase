@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_Drain.label>высасывание крови</SHG_Hemomancer_Drain.label>
+    <SHG_Hemomancer_Drain.description>Высосать у цели немного крови и мгновенно превратить её в гемоген.</SHG_Hemomancer_Drain.description>
+    <SHG_Hemomancer_StealPerceptiveness.label>кража восприятия</SHG_Hemomancer_StealPerceptiveness.label>
+    <SHG_Hemomancer_StealPerceptiveness.description>На расстоянии высосать у цели немного крови, мгновенно превратить её в гемоген и усилить своё восприятие. На цели останется метка, на час притупляющая её восприятие.</SHG_Hemomancer_StealPerceptiveness.description>
+    <SHG_Hemomancer_StealDefense.label>кража защиты</SHG_Hemomancer_StealDefense.label>
+    <SHG_Hemomancer_StealDefense.description>На расстоянии высосать у цели немного крови, мгновенно превратить её в гемоген и усилить свою защиту. На цели останется метка, на час лишающая её всей естественной брони.</SHG_Hemomancer_StealDefense.description>
+    <SHG_Hemomancer_StealStrength.label>кража силы</SHG_Hemomancer_StealStrength.label>
+    <SHG_Hemomancer_StealStrength.description>На расстоянии высосать у цели немного крови, мгновенно превратить её в гемоген и увеличить свою силу. На цели останется метка, на час уменьшающая её силу.</SHG_Hemomancer_StealStrength.description>
+    <SHG_Hemomancer_Reap.label>жатва</SHG_Hemomancer_Reap.label>
+    <SHG_Hemomancer_Reap.description>Высосать у цели много крови и мгновенно превратить её в гемоген. Для тех, кто уже потерял часть крови, это обычно смертельно.</SHG_Hemomancer_Reap.description>
+    <SHG_Hemomancer_Sow.label>посев</SHG_Hemomancer_Sow.label>
+    <SHG_Hemomancer_Sow.description>Мгновенно исцелить почти все обычные травмы и хронические заболевания и восстановить утраченные конечности. Инфекции и искусственные части тела останутся.\n\nРасход гемогена не зависит от числа недугов.\n\nГлаза восстановятся даже у тех, чья идеология превозносит слепоту. Ритуальные шрамы останутся — так было проще отличить их от обычных и избежать возможных проблем.</SHG_Hemomancer_Sow.description>
+    <SHG_Hemomancer_MarkForDeath.label>метка смерти</SHG_Hemomancer_MarkForDeath.label>
+    <SHG_Hemomancer_MarkForDeath.description>Наложить на персонажа метку смерти, лишив его всей естественной брони и втрое ускорив кровотечение. Метка вытянет из цели немного крови и вернёт часть потраченного гемогена.\n\nЕсли через 5 часов после наложения метки цель будет жива, обречённость сменится непокорностью. Цель получит одноразовую способность исцелить все травмы, кроме утраты частей тела.</SHG_Hemomancer_MarkForDeath.description>
+    <SHG_Hemomancer_MarkForDeathDefiance.label>бросить вызов смерти</SHG_Hemomancer_MarkForDeathDefiance.label>
+    <SHG_Hemomancer_MarkForDeathDefiance.description>Мгновенно исцелить у себя большинство обычных травм. От большинства инфекций это не избавит.</SHG_Hemomancer_MarkForDeathDefiance.description>
+    <SHG_Hemomancer_BloodBoil.label>кипящая кровь</SHG_Hemomancer_BloodBoil.label>
+    <SHG_Hemomancer_BloodBoil.description>Выпустить во все стороны невидимые шарики гемогена. У всех поблизости мгновенно испарится часть крови, что вызовет тяжёлые ожоги.\n\nЖнец вернёт часть гемогена в зависимости от числа задетых людей. Вокруг него образуется облако, затрудняющее стрельбу.\n\nТак нельзя пополнить запас гемогена выше 80%.</SHG_Hemomancer_BloodBoil.description>
+</LanguageData>

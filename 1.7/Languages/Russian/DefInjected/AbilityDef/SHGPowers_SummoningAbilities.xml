@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SummonPoluxTree.label>призыв древа Поллукса</SHG_SummonPoluxTree.label>
+    <SHG_SummonPoluxTree.description>Призвать в выбранное место древо Поллукса. Оно сможет расти даже на каменном полу.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, дерево должно вести себя так же, как любое другое древо Поллукса.</SHG_SummonPoluxTree.description>
+    <SHG_SummonShard.label>призыв осколка</SHG_SummonShard.label>
+    <SHG_SummonShard.description>Вытащить из неведомой адской бездны осколок какой-то зловещей архотехнологии и перенести его в выбранное место. Может, с самой бездной вы разберётесь позже, когда её обитатели дадут о себе знать.</SHG_SummonShard.description>
+    <SHG_SummonArcheanSeed.label>призыв семени архейского древа</SHG_SummonArcheanSeed.label>
+    <SHG_SummonArcheanSeed.description>Создать семя архейского древа. Посадив его, можно преобразить окружающую местность.</SHG_SummonArcheanSeed.description>
+    <SHG_SummonEnhancedCorn.label>призыв улучшенной кукурузы</SHG_SummonEnhancedCorn.label>
+    <SHG_SummonEnhancedCorn.description>Призвать в выбранное место улучшенный сорт кукурузы. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonEnhancedCorn.description>
+    <SHG_SummonEnhancedDevilstrand.label>призыв улучшенного дьявлонитника</SHG_SummonEnhancedDevilstrand.label>
+    <SHG_SummonEnhancedDevilstrand.description>Призвать в выбранное место улучшенный сорт дьявлонитника. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonEnhancedDevilstrand.description>
+    <SHG_SummonEnhancedHealroot.label>призыв улучшенного лечебного корня</SHG_SummonEnhancedHealroot.label>
+    <SHG_SummonEnhancedHealroot.description>Призвать в выбранное место улучшенный сорт лечебного корня. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonEnhancedHealroot.description>
+    <SHG_SummonEnhancedHops.label>призыв улучшенного хмеля</SHG_SummonEnhancedHops.label>
+    <SHG_SummonEnhancedHops.description>Призвать в выбранное место улучшенный сорт хмеля. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonEnhancedHops.description>
+    <SHG_SummonEnhancedSmokeleaf.label>призыв улучшенного дымолиста</SHG_SummonEnhancedSmokeleaf.label>
+    <SHG_SummonEnhancedSmokeleaf.description>Призвать в выбранное место улучшенный сорт дымолиста. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonEnhancedSmokeleaf.description>
+    <SHG_SummonEnhancedPsychoid.label>призыв улучшенного психолиста</SHG_SummonEnhancedPsychoid.label>
+    <SHG_SummonEnhancedPsychoid.description>Призвать в выбранное место улучшенный сорт психолиста. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonEnhancedPsychoid.description>
+    <SHG_SummonEnhancedToxipotato.label>призыв улучшенного токситофеля</SHG_SummonEnhancedToxipotato.label>
+    <SHG_SummonEnhancedToxipotato.description>Призвать в выбранное место улучшенный сорт токситофеля. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.\n\nВНИМАНИЕ! Этому растению по-прежнему нужна загрязнённая почва. На чистой земле оно погибнет.</SHG_SummonEnhancedToxipotato.description>
+    <SHG_SummonGlowPod.label>призыв светящегося кокона</SHG_SummonGlowPod.label>
+    <SHG_SummonGlowPod.description>Призвать светящийся кокон, который просуществует до первого повреждения.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonGlowPod.description>
+    <SHG_SummonMineableWood.label>призыв деревянного столба</SHG_SummonMineableWood.label>
+    <SHG_SummonMineableWood.description>Призвать в выбранное место такой плотный деревянный столб, что разбирать его по кусочкам придётся шахтёру.\n\nТак можно получить древесину, не срубив ни одного дерева и ничего не вырастив.</SHG_SummonMineableWood.description>
+    <SHG_CreateGeyser.label>создание гейзера</SHG_CreateGeyser.label>
+    <SHG_CreateGeyser.description>Пробить взрывом глубокую скважину до подземного резервуара горячей воды, создав новый паровой гейзер.</SHG_CreateGeyser.description>
+    <SHG_SummonSandstone.label>призыв песчаника</SHG_SummonSandstone.label>
+    <SHG_SummonSandstone.description>Призвать в выбранное место столб из песчаника. Он всегда даёт 9 глыб. Сгладить его нельзя.</SHG_SummonSandstone.description>
+    <SHG_SummonGranite.label>призыв гранита</SHG_SummonGranite.label>
+    <SHG_SummonGranite.description>Призвать в выбранное место столб из гранита. Он всегда даёт 9 глыб. Сгладить его нельзя.</SHG_SummonGranite.description>
+    <SHG_SummonLimestone.label>призыв известняка</SHG_SummonLimestone.label>
+    <SHG_SummonLimestone.description>Призвать в выбранное место столб из известняка. Он всегда даёт 9 глыб. Сгладить его нельзя.</SHG_SummonLimestone.description>
+    <SHG_SummonSlate.label>призыв сланца</SHG_SummonSlate.label>
+    <SHG_SummonSlate.description>Призвать в выбранное место столб из сланца. Он всегда даёт 9 глыб. Сгладить его нельзя.</SHG_SummonSlate.description>
+    <SHG_SummonMarble.label>призыв мрамора</SHG_SummonMarble.label>
+    <SHG_SummonMarble.description>Призвать в выбранное место столб из мрамора. Он всегда даёт 9 глыб. Сгладить его нельзя.</SHG_SummonMarble.description>
+    <SHG_SummonMineableSteel.label>призыв стали</SHG_SummonMineableSteel.label>
+    <SHG_SummonMineableSteel.description>Призвать в выбранное место столб из стали.</SHG_SummonMineableSteel.description>
+    <SHG_SummonMineableSilver.label>призыв серебра</SHG_SummonMineableSilver.label>
+    <SHG_SummonMineableSilver.description>Призвать в выбранное место столб из серебра.</SHG_SummonMineableSilver.description>
+    <SHG_SummonMineableGold.label>призыв золота</SHG_SummonMineableGold.label>
+    <SHG_SummonMineableGold.description>Призвать в выбранное место столб из золота.</SHG_SummonMineableGold.description>
+    <SHG_SummonMineableUranium.label>призыв урана</SHG_SummonMineableUranium.label>
+    <SHG_SummonMineableUranium.description>Призвать в выбранное место столб из урана.</SHG_SummonMineableUranium.description>
+    <SHG_SummonMineablePlasteel.label>призыв пластали</SHG_SummonMineablePlasteel.label>
+    <SHG_SummonMineablePlasteel.description>Призвать в выбранное место столб из пластали.</SHG_SummonMineablePlasteel.description>
+    <SHG_SummonMineableJade.label>призыв нефрита</SHG_SummonMineableJade.label>
+    <SHG_SummonMineableJade.description>Призвать в выбранное место столб из нефрита.</SHG_SummonMineableJade.description>
+    <SHG_SummonMineableComponentIndustrial.label>призыв компонентов</SHG_SummonMineableComponentIndustrial.label>
+    <SHG_SummonMineableComponentIndustrial.description>Призвать в выбранное место столб из пустой породы с вкраплениями компонентов.</SHG_SummonMineableComponentIndustrial.description>
+    <SHG_SummonMineableComponentSpacer.label>призыв продвинутых компонентов</SHG_SummonMineableComponentSpacer.label>
+    <SHG_SummonMineableComponentSpacer.description>Призвать в выбранное место столб из пустой породы с вкраплениями продвинутых компонентов.</SHG_SummonMineableComponentSpacer.description>
+</LanguageData>

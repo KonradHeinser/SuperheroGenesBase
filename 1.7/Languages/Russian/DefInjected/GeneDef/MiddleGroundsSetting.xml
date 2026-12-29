@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SuperDurability2.label>очень прочная кожа</SHG_SuperDurability2.label>
+    <SHG_SuperDurability2.description>Очень прочная кожа помогает сверхлюдям с этим геном выдерживать самые разные атаки.</SHG_SuperDurability2.description>
+    <SHG_SuperHealing3.customEffectDescriptions.0>Кровоточащие раны очень быстро затягиваются.</SHG_SuperHealing3.customEffectDescriptions.0>
+    <SHG_SuperHealing3.label>быстрое заживление</SHG_SuperHealing3.label>
+    <SHG_SuperHealing3.description>Герои с этим геном быстро оправляются от травм, поэтому их очень трудно вывести из строя надолго.</SHG_SuperHealing3.description>
+    <SHG_SuperIntelligence2.label>высокий интеллект</SHG_SuperIntelligence2.label>
+    <SHG_SuperIntelligence2.description>Высокий интеллект позволяет сверхлюдям с этим геном работать гораздо эффективнее большинства людей.</SHG_SuperIntelligence2.description>
+    <SHG_SuperPerception1.label>обострённое восприятие</SHG_SuperPerception1.label>
+    <SHG_SuperPerception1.description>Обострённые чувства позволяют героям с этим геном в мельчайших подробностях воспринимать всё вокруг.</SHG_SuperPerception1.description>
+    <SHG_SuperPersuasion2.label>сильное обаяние</SHG_SuperPersuasion2.label>
+    <SHG_SuperPersuasion2.description>Сверхлюди с этим геном гораздо легче склоняют людей на свою сторону.</SHG_SuperPersuasion2.description>
+    <SHG_SuperPrecision2.label>высокая точность</SHG_SuperPrecision2.label>
+    <SHG_SuperPrecision2.description>Сверхлюди с этим геном способны проявлять поразительную точность.</SHG_SuperPrecision2.description>
+    <SHG_SuperSpeed3.label>высокая скорость</SHG_SuperSpeed3.label>
+    <SHG_SuperSpeed3.description>Сверхлюди с этим геном двигаются гораздо быстрее обычных людей.</SHG_SuperSpeed3.description>
+    <SHG_SuperStrength3.label>большая сила</SHG_SuperStrength3.label>
+    <SHG_SuperStrength3.description>Сверхлюди с этим геном способны проявлять невероятную физическую силу.</SHG_SuperStrength3.description>
+    <SHG_AntisuperDurability2.label>повышенная хрупкость</SHG_AntisuperDurability2.label>
+    <SHG_AntisuperDurability2.description>У этого сверхчеловека необычайно хрупкая кожа, и естественная броня даёт ему меньше защиты.</SHG_AntisuperDurability2.description>
+    <SHG_AntisuperHealing3.label>медленное заживление</SHG_AntisuperHealing3.label>
+    <SHG_AntisuperHealing3.description>Раны этого сверхчеловека заживают гораздо медленнее, чем у обычных людей.</SHG_AntisuperHealing3.description>
+    <SHG_AntisuperIntelligence2.label>низкий интеллект</SHG_AntisuperIntelligence2.label>
+    <SHG_AntisuperIntelligence2.description>У сверхлюдей с этим геном мозг более гладкий, чем у обычных людей, поэтому им труднее запоминать информацию.</SHG_AntisuperIntelligence2.description>
+    <SHG_AntisuperPerception1.label>слабое восприятие</SHG_AntisuperPerception1.label>
+    <SHG_AntisuperPerception1.description>Герои с этим геном с трудом замечают то, что легко подмечают даже обычные люди.</SHG_AntisuperPerception1.description>
+    <SHG_AntisuperPersuasion2.label>уродство</SHG_AntisuperPersuasion2.label>
+    <SHG_AntisuperPersuasion2.description>Ген супергероя изуродовал носителей этого гена. Их речь тоже пострадала.</SHG_AntisuperPersuasion2.description>
+    <SHG_AntisuperPrecision2.label>выраженная неуклюжесть</SHG_AntisuperPrecision2.label>
+    <SHG_AntisuperPrecision2.description>Сверхлюди с этим геном неуклюжи, часто роняют вещи во время работы и промахиваются в бою.</SHG_AntisuperPrecision2.description>
+    <SHG_AntisuperSpeed1.label>медлительность</SHG_AntisuperSpeed1.label>
+    <SHG_AntisuperSpeed1.description>Сверхлюди с этим геном двигаются медленнее обычных людей.</SHG_AntisuperSpeed1.description>
+    <SHG_AntisuperStrength2.label>физическая слабость</SHG_AntisuperStrength2.label>
+    <SHG_AntisuperStrength2.description>Этот сверхчеловек слабее обычных людей.</SHG_AntisuperStrength2.description>
+</LanguageData>

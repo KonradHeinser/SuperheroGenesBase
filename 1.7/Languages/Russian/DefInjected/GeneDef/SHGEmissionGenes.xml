@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_ExplosiveBlows.label>взрывные удары</SHG_Radiomancer_ExplosiveBlows.label>
+    <SHG_Radiomancer_ExplosiveBlows.description>Радиоманты с этим геном могут накопить заряд, который высвободится при следующей атаке в ближнем бою. Взрыв нанесёт урон цели, всем врагам и предметам рядом с ней.</SHG_Radiomancer_ExplosiveBlows.description>
+    <SHG_Radiomancer_InstantRecharge.label>мгновенная подзарядка</SHG_Radiomancer_InstantRecharge.label>
+    <SHG_Radiomancer_InstantRecharge.description>Радиоманты с этим геном могут преобразовать большое количество радиации в электричество и зарядить им аккумулятор.</SHG_Radiomancer_InstantRecharge.description>
+    <SHG_Radiomancer_InstantRecharge.customEffectDescriptions.0>При применении способности персонаж попытается израсходовать половину запаса радиации.</SHG_Radiomancer_InstantRecharge.customEffectDescriptions.0>
+    <SHG_Radiomancer_LimitlessPotential.label>безграничный потенциал</SHG_Radiomancer_LimitlessPotential.label>
+    <SHG_Radiomancer_LimitlessPotential.description>Радиоманты с этим геном могут направить небольшую дозу радиации в мозг персонажа, навсегда улучшив его умственные способности.</SHG_Radiomancer_LimitlessPotential.description>
+    <SHG_Radiomancer_LimitlessPotential.customEffectDescriptions.0>Чтобы достичь 100% просветления, нужно регулярно применять способность к одному и тому же персонажу около 2 лет.</SHG_Radiomancer_LimitlessPotential.customEffectDescriptions.0>
+    <SHG_Radiomancer_LimitlessPotential.customEffectDescriptions.1>После каждого применения в течение следующих 24 часов у цели с вероятностью около 10% может развиться карцинома. Радиомантам и персонажам, не подверженным старению, это не грозит.</SHG_Radiomancer_LimitlessPotential.customEffectDescriptions.1>
+    <SHG_Radiomancer_NuclearWinter.label>ядерная зима</SHG_Radiomancer_NuclearWinter.label>
+    <SHG_Radiomancer_NuclearWinter.description>Радиоманты с этим геном могут выбросить в атмосферу огромное количество энергии, вызвав в окрестностях резкое похолодание на целый квадрум. Способность не сработает, если уже стоит аномальная жара, наступило резкое похолодание или действует похожий эффект.</SHG_Radiomancer_NuclearWinter.description>
+    <SHG_Radiomancer_NuclearWinter.customEffectDescriptions.0>На вражеской карте так можно, например, попытаться вызвать у противников переохлаждение, а на своей — на время обеспечить естественное охлаждение.</SHG_Radiomancer_NuclearWinter.customEffectDescriptions.0>
+    <SHG_Radiomancer_Detonation.label>детонация</SHG_Radiomancer_Detonation.label>
+    <SHG_Radiomancer_Detonation.description>Радиоманты с этим геном могут высвободить половину накопленной радиации в одном взрыве. Чем больше запас, тем сильнее пострадают предметы и враги.</SHG_Radiomancer_Detonation.description>
+    <SHG_Radiomancer_Detonation.customEffectDescriptions.0>Расходует половину запаса радиации персонажа.</SHG_Radiomancer_Detonation.customEffectDescriptions.0>
+    <SHG_Radiomancer_AshesToAshes.label>прах к праху</SHG_Radiomancer_AshesToAshes.label>
+    <SHG_Radiomancer_AshesToAshes.description>Радиоманты с этим геном могут потратить немного радиоактивной энергии, чтобы вызвать самовозгорание в выбранной области.</SHG_Radiomancer_AshesToAshes.description>
+    <SHG_Radiomancer_AshesToAshes.customEffectDescriptions.0>Если поблизости не окажется ничего горючего, энергия пропадёт впустую.</SHG_Radiomancer_AshesToAshes.customEffectDescriptions.0>
+    <SHG_Radiomancer_DustToDust.label>пепел к пеплу</SHG_Radiomancer_DustToDust.label>
+    <SHG_Radiomancer_DustToDust.description>Радиоманты с этим геном могут потратить огромное количество радиации, чтобы мгновенно испарить живое существо.</SHG_Radiomancer_DustToDust.description>
+    <SHG_Radiomancer_DustToDust.customEffectDescriptions.0>Добычи от этой способности много не ждите, зато убивает она исправно.</SHG_Radiomancer_DustToDust.customEffectDescriptions.0>
+    <SHG_Radiomancer_DustToDust.customEffectDescriptions.1>Иногда уничтожается и предмет, на котором или рядом с которым стоит цель.</SHG_Radiomancer_DustToDust.customEffectDescriptions.1>
+    <SHG_Radiomancer_IAmBecomeDeath.label>я стал Смертью</SHG_Radiomancer_IAmBecomeDeath.label>
+    <SHG_Radiomancer_IAmBecomeDeath.description>Радиоманты с этим геном могут высвободить всю накопленную радиацию в одной вспышке энергии. Чем больше запас, тем сокрушительнее взрыв.</SHG_Radiomancer_IAmBecomeDeath.description>
+    <SHG_Radiomancer_IAmBecomeDeath.customEffectDescriptions.0>Расходует весь запас радиации персонажа.</SHG_Radiomancer_IAmBecomeDeath.customEffectDescriptions.0>
+</LanguageData>

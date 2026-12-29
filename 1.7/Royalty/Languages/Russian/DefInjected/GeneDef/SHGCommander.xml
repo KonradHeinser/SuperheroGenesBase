@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Commander.label>псионик-командир</SHG_Psionist_Commander.label>
+    <SHG_Psionist_Commander.description>Псионики-командиры помогают в бою всем союзникам поблизости.</SHG_Psionist_Commander.description>
+    <SHG_Psionist_FortifyPosition.label>укрепление позиции</SHG_Psionist_FortifyPosition.label>
+    <SHG_Psionist_FortifyPosition.description>Ген позволяет на несколько часов возвести вокруг себя временные стены.</SHG_Psionist_FortifyPosition.description>
+    <SHG_Psionist_SmokeScreen.label>дымовая завеса</SHG_Psionist_SmokeScreen.label>
+    <SHG_Psionist_SmokeScreen.description>Ген позволяет ненадолго окружить псионика-командира облаком дыма. Турели не могут захватить цель сквозь дым, а стрелять через него прицельно гораздо труднее.</SHG_Psionist_SmokeScreen.description>
+    <SHG_Psionist_SharedBurden.label>общее бремя</SHG_Psionist_SharedBurden.label>
+    <SHG_Psionist_SharedBurden.description>Ген позволяет установить психическую связь с другим поселенцем. Прирост и снижение нейроперегрева делятся между ними поровну.</SHG_Psionist_SharedBurden.description>
+    <SHG_Psionist_Encourage.label>ободрение</SHG_Psionist_Encourage.label>
+    <SHG_Psionist_Encourage.description>Ген позволяет повысить устойчивость персонажа к страху и стрессу, а также уровень его сознания.</SHG_Psionist_Encourage.description>
+    <SHG_Psionist_CommanderGeneral.label>псионик-генерал</SHG_Psionist_CommanderGeneral.label>
+    <SHG_Psionist_CommanderGeneral.description>Генералы — могущественные псионики, способные переломить ход сражения несколькими удачными применениями своих сил. Им легче помогать сразу многим союзникам.</SHG_Psionist_CommanderGeneral.description>
+    <SHG_Psionist_RaiseFort.label>возведение форта</SHG_Psionist_RaiseFort.label>
+    <SHG_Psionist_RaiseFort.description>Ген позволяет на несколько часов возвести вокруг себя временные стены.</SHG_Psionist_RaiseFort.description>
+    <SHG_Psionist_AssassinSquad.label>отряд убийц</SHG_Psionist_AssassinSquad.label>
+    <SHG_Psionist_AssassinSquad.description>Ген позволяет на полчаса сделать невидимыми себя и ближайших союзников.</SHG_Psionist_AssassinSquad.description>
+    <SHG_Psionist_MassLevitation.label>массовая левитация</SHG_Psionist_MassLevitation.label>
+    <SHG_Psionist_MassLevitation.description>Ген позволяет на несколько часов поднять в воздух себя и ближайших союзников.</SHG_Psionist_MassLevitation.description>
+    <SHG_Psionist_Inspire.label>воодушевление</SHG_Psionist_Inspire.label>
+    <SHG_Psionist_Inspire.description>Ген позволяет повысить у себя и окружающих устойчивость к страху и стрессу, а также уровень сознания.</SHG_Psionist_Inspire.description>
+    <SHG_Psionist_CommanderParagon.label>образцовый псионик</SHG_Psionist_CommanderParagon.label>
+    <SHG_Psionist_CommanderParagon.description>Образцовых псиоников часто считают лучшими псиониками-командирами всех времён. Говорят, в умении сплачивать и поддерживать войска с ними не сравнятся даже лучшие военачальники Империи.</SHG_Psionist_CommanderParagon.description>
+    <SHG_Psionist_RaiseBastion.label>возведение бастиона</SHG_Psionist_RaiseBastion.label>
+    <SHG_Psionist_RaiseBastion.description>Ген позволяет на несколько часов возвести вокруг себя множество временных стен.</SHG_Psionist_RaiseBastion.description>
+    <SHG_Psionist_MassProtection.label>массовая защита</SHG_Psionist_MassProtection.label>
+    <SHG_Psionist_MassProtection.description>Ген позволяет создать огромное силовое поле, которое продержится несколько часов.</SHG_Psionist_MassProtection.description>
+    <SHG_Psionist_Rally.label>сплочение</SHG_Psionist_Rally.label>
+    <SHG_Psionist_Rally.description>Ген позволяет повысить у себя и окружающих устойчивость к страху и стрессу, а также уровень сознания.</SHG_Psionist_Rally.description>
+</LanguageData>

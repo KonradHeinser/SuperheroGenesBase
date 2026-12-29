@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_CommandAnimal.verbProperties.label>приказ сверхчеловека</SHG_CommandAnimal.verbProperties.label>
+    <SHG_CommandAnimal.label>подчинение животного</SHG_CommandAnimal.label>
+    <SHG_CommandAnimal.description>Приказать животному несколько часов сражаться на стороне колонии.</SHG_CommandAnimal.description>
+    <SHG_HeroicLeap.verbProperties.label>прыжок</SHG_HeroicLeap.verbProperties.label>
+    <SHG_HeroicLeap.label>героический прыжок</SHG_HeroicLeap.label>
+    <SHG_HeroicLeap.description>Прыгнуть в отдалённую точку.</SHG_HeroicLeap.description>
+    <SHG_SealWounds.verbProperties.label>лечение</SHG_SealWounds.verbProperties.label>
+    <SHG_SealWounds.label>затягивание ран</SHG_SealWounds.label>
+    <SHG_SealWounds.description>Затянуть раны персонажа, чтобы остановить кровотечение.</SHG_SealWounds.description>
+    <SHG_ThrowSpike.label>бросок шипа</SHG_ThrowSpike.label>
+    <SHG_ThrowSpike.description>Создать шип и с огромной скоростью метнуть его в цель.</SHG_ThrowSpike.description>
+    <SHG_Revive.label>воскрешение</SHG_Revive.label>
+    <SHG_Revive.description>Вернуть к жизни погибшее существо. Это займёт некоторое время. Если на воскресителя нападут, процесс может прерваться.</SHG_Revive.description>
+    <SHG_Invisibility.label>невидимость</SHG_Invisibility.label>
+    <SHG_Invisibility.description>Ненадолго стать невидимым. Из-за большой нагрузки на организм невидимость можно поддерживать лишь четверть часа, а на восстановление уйдёт несколько часов.</SHG_Invisibility.description>
+    <SHG_Blink.label>скачок</SHG_Blink.label>
+    <SHG_Blink.description>Телепортироваться в случайную точку на расстоянии от 20 до 30 клеток. Так можно быстро выбраться из передряги, а если не повезёт, угодить в ещё худшую.</SHG_Blink.description>
+    <SHG_Teleport.label>телепортировать</SHG_Teleport.label>
+    <SHG_Teleport.description>Телепортировать живое существо в выбранную точку неподалёку от себя.\n\nПримечание. Животные должны принадлежать к той же фракции, что и сверхчеловек.</SHG_Teleport.description>
+    <SHG_Gate.label>открыть врата</SHG_Gate.label>
+    <SHG_Gate.description>Телепортировать себя и всех людей и животных в радиусе 10 клеток в отдалённое место.\n\nПримечание. Животные должны принадлежать к той же фракции, что и сверхчеловек. При телепортации из дома в биом, где животные в природе не встречаются, они обычно остаются дома, чтобы не подвергаться опасности. Например, большинство мест на орбите непригодны для жизни животных.</SHG_Gate.description>
+    <SHG_Rift.label>открыть разлом</SHG_Rift.label>
+    <SHG_Rift.description>Открыть пространственно-временной разлом, который мгновенно перенесёт всех людей и животных в радиусе 200 клеток в указанное место.</SHG_Rift.description>
+    <SHG_PsychicDisconnection.label>психическое отключение</SHG_PsychicDisconnection.label>
+    <SHG_PsychicDisconnection.description>Отключить персонажа от психического поля. На час он станет невосприимчив ко многим психическим воздействиям и лишится возможности применять психические способности. Он также не сможет снижать нейроперегрев и безопасно его накапливать.</SHG_PsychicDisconnection.description>
+    <SHG_MassStoneShift.label>массовое перемещение глыб</SHG_MassStoneShift.label>
+    <SHG_MassStoneShift.description>Телепортировать 30 ближайших каменных глыб в указанное место.</SHG_MassStoneShift.description>
+    <SHG_StunningAttraction.label>неотразимое притяжение</SHG_StunningAttraction.label>
+    <SHG_StunningAttraction.description>Ненадолго вызвать у всех существ вокруг необъяснимое влечение к себе. Они сами столпятся вокруг сверхчеловека. Эффект зависит от восприимчивости к оглушению.\n\nСам сверхчеловек тоже на время оцепенеет, позируя перед обожателями.</SHG_StunningAttraction.description>
+    <SHG_Narcissus.label>нарцисс</SHG_Narcissus.label>
+    <SHG_Narcissus.description>Заставить цель залюбоваться собой. Чем она красивее, тем дольше будет отвлекаться. Базовая длительность — 2 секунды.</SHG_Narcissus.description>
+    <SHG_Distraction.label>отвлечение</SHG_Distraction.label>
+    <SHG_Distraction.description>Отвлечь цель, оглушив её на время, зависящее от восприимчивости к оглушению. Базовая длительность — 5 секунд.</SHG_Distraction.description>
+    <SHG_UntouchableBeauty.label>неприкосновенная красота</SHG_UntouchableBeauty.label>
+    <SHG_UntouchableBeauty.description>На час повысить шанс уворота в рукопашной. Прибавка зависит от красоты персонажа.</SHG_UntouchableBeauty.description>
+    <SHG_Regenesis.label>возрождение</SHG_Regenesis.label>
+    <SHG_Regenesis.description>Погрузить поселенца в восстановительную кому.</SHG_Regenesis.description>
+    <SHG_RegenesisWake.label>пробудить после возрождения</SHG_RegenesisWake.label>
+    <SHG_RegenesisWake.description>Вывести из состояния возрождения.</SHG_RegenesisWake.description>
+    <SHG_BasicLaserEyes.label>лазеры из глаз</SHG_BasicLaserEyes.label>
+    <SHG_BasicLaserEyes.description>Направить на цель сфокусированный лазерный луч. Урон значительно ниже, чем у супергеройской версии.</SHG_BasicLaserEyes.description>
+    <SHG_NewLaserEyes.label>лазеры из глаз супергероя</SHG_NewLaserEyes.label>
+    <SHG_NewLaserEyes.description>Выпустить узконаправленный лазерный луч, от которого трудно защититься даже другим сверхлюдям.\n\nВНИМАНИЕ! Старайтесь не целиться в ценные вещи, если не хотите разыграть пародию на сцену, где Хоумлендер «спасает» самолёт. Лазер за считаные мгновения наносит огромный урон, так что шансы найти потом хоть какие-то тела и вещи невелики.</SHG_NewLaserEyes.description>
+    <SHG_Flight_WorldTravel.label>полёт по миру</SHG_Flight_WorldTravel.label>
+    <SHG_Flight_WorldTravel.description>Перелететь в отдалённое место.\n\nПримечание. При выборе некоторых целей открывается меню. Если игра решит, что вы отвели курсор слишком далеко, не выбрав пункт, полёт отменится, а перезарядка останется. Я пока не нашёл способа исправить это без риска сделать ещё хуже, так что не забудьте нажать на нужный пункт, прежде чем двигать курсор дальше.</SHG_Flight_WorldTravel.description>
+    <SHG_DetectMetalHorror.label>обнаружение металлической жути</SHG_DetectMetalHorror.label>
+    <SHG_DetectMetalHorror.description>Наложить на себя и всех вокруг метки, которые проверят кровь и нервную систему на наличие отклонений. Обнаружив признаки присутствия металлической жути, метка выделит феромон, по которому окружающие узнают о заражении (загляните на вкладку «Здоровье» через полчаса игрового времени).</SHG_DetectMetalHorror.description>
+    <SHG_Telepush.label>телеотталкивание</SHG_Telepush.label>
+    <SHG_Telepush.description>Попытаться телепортировать цель немного назад и оглушить на 10 секунд. Если место назначения непроходимо или находится за краем карты, применить способность не удастся, пока цель не переместится в подходящее место. В пещерах и горах это сильно затрудняет её применение.</SHG_Telepush.description>
+    <SHG_Telepull.label>телепритяжение</SHG_Telepull.label>
+    <SHG_Telepull.description>Попытаться телепортировать цель немного ближе к себе и оглушить на 10 секунд. Если место назначения непроходимо, применить способность не удастся, пока цель не переместится в подходящее место. В пещерах и горах это сильно затрудняет её применение. Если цель достаточно близко, она переместится прямо к вам.</SHG_Telepull.description>
+    <SHG_DeathFromAbove.label>смерть с небес</SHG_DeathFromAbove.label>
+    <SHG_DeathFromAbove.description>Открыть над указанной точкой небольшой межпространственный разлом и обрушить на неё град мелких обломков астероидов.</SHG_DeathFromAbove.description>
+    <SHG_MidasTouch.label>прикосновение Мидаса</SHG_MidasTouch.label>
+    <SHG_MidasTouch.description>Превратить цель в груду золота.</SHG_MidasTouch.description>
+</LanguageData>

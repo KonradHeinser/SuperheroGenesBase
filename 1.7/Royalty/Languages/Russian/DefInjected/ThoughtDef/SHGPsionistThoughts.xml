@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Solace.stages.0.label>утешение</SHG_Psionist_Solace.stages.0.label>
+    <SHG_Psionist_Solace.stages.0.description>Мне сейчас так спокойно.</SHG_Psionist_Solace.stages.0.description>
+    <SHG_Psionist_Encourage.stages.0.label>ободрение</SHG_Psionist_Encourage.stages.0.label>
+    <SHG_Psionist_Encourage.stages.0.description>Меня подбодрили, и теперь все мои проблемы кажутся гораздо проще.</SHG_Psionist_Encourage.stages.0.description>
+    <SHG_Psionist_Inspire.stages.0.label>воодушевление</SHG_Psionist_Inspire.stages.0.label>
+    <SHG_Psionist_Inspire.stages.0.description>Если будем работать сообща, наша колония будет процветать.</SHG_Psionist_Inspire.stages.0.description>
+    <SHG_Psionist_Rally.stages.0.label>сплочение</SHG_Psionist_Rally.stages.0.label>
+    <SHG_Psionist_Rally.stages.0.description>Пока мы вместе, нам всё по плечу!</SHG_Psionist_Rally.stages.0.description>
+    <SHG_Psionist_Utopia.stages.0.label>утопия</SHG_Psionist_Utopia.stages.0.label>
+    <SHG_Psionist_Utopia.stages.0.description>Мне сейчас так спокойно. Наверное, ветер с той идеальной планеты навеял это чувство.</SHG_Psionist_Utopia.stages.0.description>
+    <SHG_Psionist_March.stages.0.label>МАРШ</SHG_Psionist_March.stages.0.label>
+    <SHG_Psionist_March.stages.0.description>Мной помыкает какой-то самозваный царь-божок.</SHG_Psionist_March.stages.0.description>
+    <SHG_Psionist_EmpiresWillFall.stages.0.label>империи падут</SHG_Psionist_EmpiresWillFall.stages.0.label>
+    <SHG_Psionist_EmpiresWillFall.stages.0.description>Я чувствую, как толпы трепещут перед моей мощью! Скоро все покорятся мне.</SHG_Psionist_EmpiresWillFall.stages.0.description>
+    <SHG_Psionist_YouWillSubmit.stages.0.label>вы покоритесь</SHG_Psionist_YouWillSubmit.stages.0.label>
+    <SHG_Psionist_YouWillSubmit.stages.0.description>Служение проясняет разум.</SHG_Psionist_YouWillSubmit.stages.0.description>
+    <SHG_Psionist_DropTheirGuard.stages.0.label>бдительность усыплена</SHG_Psionist_DropTheirGuard.stages.0.label>
+    <SHG_Psionist_BelovedLeader.stages.0.label>любимый вождь</SHG_Psionist_BelovedLeader.stages.0.label>
+    <SHG_Psionist_UniversallyLiked.stages.0.label>всеобщий любимец</SHG_Psionist_UniversallyLiked.stages.0.label>
+</LanguageData>

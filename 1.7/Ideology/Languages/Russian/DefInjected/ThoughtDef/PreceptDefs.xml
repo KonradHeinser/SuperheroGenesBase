@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_ParticipatedInRaid_Supremacy.stages.0.label>участие в налёте</SHG_ParticipatedInRaid_Supremacy.stages.0.label>
+    <SHG_ParticipatedInRaid_Supremacy.stages.0.description>Вот это был налёт! Меня не остановить!</SHG_ParticipatedInRaid_Supremacy.stages.0.description>
+    <SHG_RecentConquest_Supremacy.stages.0.label>недавнее завоевание</SHG_RecentConquest_Supremacy.stages.0.label>
+    <SHG_RecentConquest_Supremacy.stages.0.description>Недавно мы совершили налёт на другую фракцию. Родиться было их первой ошибкой. Встать у нас на пути — последней.</SHG_RecentConquest_Supremacy.stages.0.description>
+    <SHG_RecentConquest_Supremacy.stages.1.label>давно не было завоеваний</SHG_RecentConquest_Supremacy.stages.1.label>
+    <SHG_RecentConquest_Supremacy.stages.1.description>Что-то наши приготовления затянулись. Надеюсь, оно того стоит.</SHG_RecentConquest_Supremacy.stages.1.description>
+    <SHG_Supers_Supremacy_Opinion_Super.stages.0.label>превосходство сверхлюдей</SHG_Supers_Supremacy_Opinion_Super.stages.0.label>
+    <SHG_Supers_SupremacySuper.stages.0.label>ненависть к своей заурядности</SHG_Supers_SupremacySuper.stages.0.label>
+    <SHG_Supers_SupremacySuper.stages.0.description>Я воплощаю всё, что ненавижу. Надо найти способ раскрыть свой истинный потенциал.</SHG_Supers_SupremacySuper.stages.0.description>
+    <SHG_SuperDied_Supremacy.stages.0.label>гибель сверхчеловека</SHG_SuperDied_Supremacy.stages.0.label>
+    <SHG_SuperDied_Supremacy.stages.0.description>Сверхчеловек погиб. Такого не должно быть!</SHG_SuperDied_Supremacy.stages.0.description>
+    <SHG_SuperColonist_Supremacy.stages.0.label>нет обычных людей</SHG_SuperColonist_Supremacy.stages.0.label>
+    <SHG_SuperColonist_Supremacy.stages.0.description>В нашей колонии нет обычных людей, которые оскверняли бы её своим присутствием.</SHG_SuperColonist_Supremacy.stages.0.description>
+    <SHG_SuperColonist_Supremacy.stages.1.label>обычные люди</SHG_SuperColonist_Supremacy.stages.1.label>
+    <SHG_SuperColonist_Supremacy.stages.1.description>Среди нас есть обычный поселенец. Может, отправить его на передовую?</SHG_SuperColonist_Supremacy.stages.1.description>
+    <SHG_SuperColonist_Supremacy.stages.2.label>обычный человек во главе</SHG_SuperColonist_Supremacy.stages.2.label>
+    <SHG_SuperColonist_Supremacy.stages.2.description>Нами правит обычный человек?! Это надо исправить любой ценой.</SHG_SuperColonist_Supremacy.stages.2.description>
+    <SHG_Supers_Revered_Opinion_Super.stages.0.label>почитаемый сверхчеловек</SHG_Supers_Revered_Opinion_Super.stages.0.label>
+    <SHG_Supers_ReveredSuper.stages.0.label>почитаемый сверхчеловек</SHG_Supers_ReveredSuper.stages.0.label>
+    <SHG_Supers_ReveredSuper.stages.0.description>Я — неудержимая сила, которая приведёт эту колонию к величию.</SHG_Supers_ReveredSuper.stages.0.description>
+    <SHG_SuperDied_Revered.stages.0.label>гибель сверхчеловека</SHG_SuperDied_Revered.stages.0.label>
+    <SHG_SuperDied_Revered.stages.0.description>Сверхчеловек погиб. Какой страшный день.</SHG_SuperDied_Revered.stages.0.description>
+    <SHG_SuperColonist_Revered.stages.0.label>нет сверхлюдей</SHG_SuperColonist_Revered.stages.0.label>
+    <SHG_SuperColonist_Revered.stages.0.description>Среди нас нет сверхлюдей, которые могли бы нам помочь.</SHG_SuperColonist_Revered.stages.0.description>
+    <SHG_SuperColonist_Revered.stages.1.label>во главе нет сверхчеловека</SHG_SuperColonist_Revered.stages.1.label>
+    <SHG_SuperColonist_Revered.stages.1.description>Без сверхчеловека во главе наша колония словно лишена и цели, и смысла. Надо сделать сверхчеловека нашим вождём.</SHG_SuperColonist_Revered.stages.1.description>
+    <SHG_SuperColonist_Revered.stages.2.label>сверхчеловек во главе</SHG_SuperColonist_Revered.stages.2.label>
+    <SHG_SuperColonist_Revered.stages.2.description>Присутствие сверхчеловека — великая честь для нас. Да будет жизнь его вечной!</SHG_SuperColonist_Revered.stages.2.description>
+    <SHG_Supers_Loved_Opinion_Super.stages.0.label>любимый сверхчеловек</SHG_Supers_Loved_Opinion_Super.stages.0.label>
+    <SHG_Supers_LovedSuper.stages.0.label>гордость за свои сверхсилы</SHG_Supers_LovedSuper.stages.0.label>
+    <SHG_Supers_LovedSuper.stages.0.description>Я сверхчеловек. Мне по силам что-то изменить.</SHG_Supers_LovedSuper.stages.0.description>
+    <SHG_SuperDied_Loved.stages.0.label>гибель сверхчеловека</SHG_SuperDied_Loved.stages.0.label>
+    <SHG_SuperDied_Loved.stages.0.description>Сверхчеловек погиб. Это большая потеря для всего мира.</SHG_SuperDied_Loved.stages.0.description>
+    <SHG_SuperColonist_Loved.stages.0.label>сверхчеловек среди нас</SHG_SuperColonist_Loved.stages.0.label>
+    <SHG_SuperColonist_Loved.stages.0.description>Среди нас есть сверхчеловек. Похоже, дела идут на лад!</SHG_SuperColonist_Loved.stages.0.description>
+    <SHG_Supers_Disliked_Opinion_Super.stages.0.label>неприятный сверхчеловек</SHG_Supers_Disliked_Opinion_Super.stages.0.label>
+    <SHG_Supers_DislikedSuper.stages.0.label>неприязнь к своим сверхсилам</SHG_Supers_DislikedSuper.stages.0.label>
+    <SHG_Supers_DislikedSuper.stages.0.description>Я могу представлять опасность для всех остальных поселенцев.</SHG_Supers_DislikedSuper.stages.0.description>
+    <SHG_SuperDied_Disliked.stages.0.label>гибель сверхчеловека</SHG_SuperDied_Disliked.stages.0.label>
+    <SHG_SuperDied_Disliked.stages.0.description>Одному сверхчеловеку сила вскружила голову. Теперь это вряд ли станет проблемой.</SHG_SuperDied_Disliked.stages.0.description>
+    <SHG_SuperColonist_Disliked.stages.0.label>сверхчеловек среди нас</SHG_SuperColonist_Disliked.stages.0.label>
+    <SHG_SuperColonist_Disliked.stages.0.description>Среди нас ходит один из них. Нужно избавить наш дом от этой угрозы.</SHG_SuperColonist_Disliked.stages.0.description>
+    <SHG_Supers_Reviled_Opinion_Super.stages.0.label>ненавистный сверхчеловек</SHG_Supers_Reviled_Opinion_Super.stages.0.label>
+    <SHG_Supers_ReviledSuper.stages.0.label>ненависть к своим сверхсилам</SHG_Supers_ReviledSuper.stages.0.label>
+    <SHG_Supers_ReviledSuper.stages.0.description>Я воплощаю всё, что ненавижу. Надо избавиться от этого проклятия.</SHG_Supers_ReviledSuper.stages.0.description>
+    <SHG_SuperDied_Reviled.stages.0.label>гибель сверхчеловека</SHG_SuperDied_Reviled.stages.0.label>
+    <SHG_SuperDied_Reviled.stages.0.description>Хороший сверхчеловек — мёртвый сверхчеловек.</SHG_SuperDied_Reviled.stages.0.description>
+    <SHG_SuperColonist_Reviled.stages.0.label>сверхчеловек среди нас</SHG_SuperColonist_Reviled.stages.0.label>
+    <SHG_SuperColonist_Reviled.stages.0.description>Среди нас ходит один из них. Надо изгнать сверхчеловека из нашего дома.</SHG_SuperColonist_Reviled.stages.0.description>
+</LanguageData>

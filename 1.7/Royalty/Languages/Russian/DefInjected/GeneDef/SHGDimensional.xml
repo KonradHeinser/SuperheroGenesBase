@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Dimensional.label>пространственный псионик</SHG_Psionist_Dimensional.label>
+    <SHG_Psionist_Dimensional.description>Врождённая связь с далёкими небесными телами позволяет пространственным псионикам притягивать предметы с гораздо больших расстояний, чем это возможно при обычных психических воздействиях.</SHG_Psionist_Dimensional.description>
+    <SHG_Psionist_GentleGas.label>спокойная газовая планета</SHG_Psionist_GentleGas.label>
+    <SHG_Psionist_GentleGas.description>Ген связывает пространственного псионика с далёкой спокойной газовой планетой. Через разлом можно выпустить огромное облако дыма.</SHG_Psionist_GentleGas.description>
+    <SHG_Psionist_Ocean.label>планета-океан</SHG_Psionist_Ocean.label>
+    <SHG_Psionist_Ocean.description>Ген связывает пространственного псионика с далёкой планетой-океаном. Через разлом можно обрушить на выбранный участок огромное количество воды.</SHG_Psionist_Ocean.description>
+    <SHG_Psionist_Psychedelic.label>психоделическая планета</SHG_Psionist_Psychedelic.label>
+    <SHG_Psionist_Psychedelic.description>Ген связывает пространственного псионика с далёкой необитаемой планетой, покрытой спорами всевозможных опасных растений. Через разлом можно выпустить эти споры в выбранной области.</SHG_Psionist_Psychedelic.description>
+    <SHG_Psionist_Asteroid.label>пояс астероидов</SHG_Psionist_Asteroid.label>
+    <SHG_Psionist_Asteroid.description>Ген связывает пространственного псионика с далёким поясом астероидов. Оттуда через разлом можно запустить несколько небольших астероидов.</SHG_Psionist_Asteroid.description>
+    <SHG_Psionist_DimensionalAstral.label>астральный псионик</SHG_Psionist_DimensionalAstral.label>
+    <SHG_Psionist_DimensionalAstral.description>Астральные псионики могут устанавливать связь с более крупными и неспокойными планетами, обретая тем самым более разрушительные способности.</SHG_Psionist_DimensionalAstral.description>
+    <SHG_Psionist_ViolentGas.label>бурная газовая планета</SHG_Psionist_ViolentGas.label>
+    <SHG_Psionist_ViolentGas.description>Ген связывает астрального псионика с далёкой газовой планетой, где бушуют бури. Открыв разлом, можно вызвать сухую грозу в выбранной области.</SHG_Psionist_ViolentGas.description>
+    <SHG_Psionist_IcePlanet.label>ледяная планета</SHG_Psionist_IcePlanet.label>
+    <SHG_Psionist_IcePlanet.description>Ген связывает астрального псионика с далёкой ледяной планетой. Холод из открытого разлома вызывает переохлаждение.</SHG_Psionist_IcePlanet.description>
+    <SHG_Psionist_Eldritch.label>жуткая планета</SHG_Psionist_Eldritch.label>
+    <SHG_Psionist_Eldritch.description>Ген связывает астрального псионика с далёкой жуткой планетой. Строго говоря, её обитатели не из произведений Лавкрафта, но они настолько ужасны, что большинству людей достаточно пары секунд послушать их, чтобы потом ещё долго трястись от страха.</SHG_Psionist_Eldritch.description>
+    <SHG_Psionist_Chaotic.label>планета хаоса</SHG_Psionist_Chaotic.label>
+    <SHG_Psionist_Chaotic.description>Ген связывает астрального псионика с далёкой необитаемой планетой, где растения выделяют пёструю смесь спор с непредсказуемыми эффектами. Эти споры можно выпустить через разлом.</SHG_Psionist_Chaotic.description>
+    <SHG_Psionist_DimensionalCosmic.label>космический псионик</SHG_Psionist_DimensionalCosmic.label>
+    <SHG_Psionist_DimensionalCosmic.description>Космические псионики могут устанавливать связь с любыми небесными телами, даже со звёздами.</SHG_Psionist_DimensionalCosmic.description>
+    <SHG_Psionist_PsychicAnomaly.label>психическая аномалия</SHG_Psionist_PsychicAnomaly.label>
+    <SHG_Psionist_PsychicAnomaly.description>Ген связывает космического псионика с психической аномалией. Канал связи с ней можно открыть на сутки. Пока он открыт, скорость накопления нейроперегрева составляет всего 1% от обычной.</SHG_Psionist_PsychicAnomaly.description>
+    <SHG_Psionist_Star.label>звезда</SHG_Psionist_Star.label>
+    <SHG_Psionist_Star.description>Ген связывает космического псионика с далёкой звездой. Через разлом оттуда хлынет мощный поток света и тепла.</SHG_Psionist_Star.description>
+    <SHG_Psionist_Utopia.label>утопия</SHG_Psionist_Utopia.label>
+    <SHG_Psionist_Utopia.description>Ген связывает космического псионика с далёкой планетой, на которой царит утопия. Открытый туда разлом успокаивает всех вокруг псионика.</SHG_Psionist_Utopia.description>
+</LanguageData>

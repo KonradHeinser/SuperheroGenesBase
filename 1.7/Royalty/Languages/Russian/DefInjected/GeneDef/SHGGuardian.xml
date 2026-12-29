@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Guardian.label>псионик-страж</SHG_Psionist_Guardian.label>
+    <SHG_Psionist_Guardian.description>Псиоников-стражей постоянно окружает психическая аура, дающая всем союзникам поблизости небольшие, но постоянные преимущества. На самого стража его ауры не действуют.</SHG_Psionist_Guardian.description>
+    <SHG_Psionist_Nimble.label>аура проворства</SHG_Psionist_Nimble.label>
+    <SHG_Psionist_Nimble.description>Вокруг носителя постоянно действует аура, которая делает союзников проворнее. Они быстрее целятся и передвигаются, чаще уклоняются от ударов и лучше скрываются на охоте.</SHG_Psionist_Nimble.description>
+    <SHG_Psionist_Destructive.label>аура разрушения</SHG_Psionist_Destructive.label>
+    <SHG_Psionist_Destructive.description>Вокруг носителя постоянно действует аура, которая помогает союзникам точнее наносить удары, когда нужно что-то разрушить вручную. Повышает урон в ближнем бою, выход ресурсов при разделке туш и разборке механоидов, а также объём добычи при горных работах.</SHG_Psionist_Destructive.description>
+    <SHG_Psionist_Precision.label>аура точности</SHG_Psionist_Precision.label>
+    <SHG_Psionist_Precision.description>Вокруг носителя постоянно действует аура, которая помогает союзникам действовать точнее и реже ошибаться. Снижается риск пищевого отравления от приготовленных ими блюд, повышаются качество лечения, шансы на успех в различных делах и меткость.</SHG_Psionist_Precision.description>
+    <SHG_Psionist_Industrious.label>аура трудолюбия</SHG_Psionist_Industrious.label>
+    <SHG_Psionist_Industrious.description>Вокруг носителя постоянно действует аура, которая делает союзников трудолюбивее, повышая общую скорость работы.</SHG_Psionist_Industrious.description>
+    <SHG_Psionist_GuardianWarden.label>псионик-хранитель</SHG_Psionist_GuardianWarden.label>
+    <SHG_Psionist_GuardianWarden.description>Псионики-хранители оберегают людей от разных опасностей, в том числе от токсинов, сильной жары и холода.</SHG_Psionist_GuardianWarden.description>
+    <SHG_Psionist_TemperatureResistance.label>аура термостойкости</SHG_Psionist_TemperatureResistance.label>
+    <SHG_Psionist_TemperatureResistance.description>Вокруг носителя постоянно действует аура, которая защищает ближайших союзников от сильной жары и холода.</SHG_Psionist_TemperatureResistance.description>
+    <SHG_Psionist_ToxicResistance.label>аура устойчивости к токсинам</SHG_Psionist_ToxicResistance.label>
+    <SHG_Psionist_ToxicResistance.description>Вокруг носителя постоянно действует аура, которая защищает ближайших союзников от накопления токсинов.</SHG_Psionist_ToxicResistance.description>
+    <SHG_Psionist_Solace.label>аура утешения</SHG_Psionist_Solace.label>
+    <SHG_Psionist_Solace.description>Вокруг носителя постоянно действует аура, которая успокаивает ближайших союзников и делает их общительнее. У союзников улучшается настроение. Они чаще привязываются к животным, быстрее набирают пси-концентрацию при медитации, легче влияют на окружающих и успешнее ведут переговоры.</SHG_Psionist_Solace.description>
+    <SHG_Psionist_Enlightenment.label>аура просветления</SHG_Psionist_Enlightenment.label>
+    <SHG_Psionist_Enlightenment.description>Вокруг носителя постоянно действует аура, которая помогает ближайшим союзникам быстрее осваивать новое. Ускоряет исследования и все виды обучения.</SHG_Psionist_Enlightenment.description>
+    <SHG_Psionist_GuardianProtector.label>псионик-защитник</SHG_Psionist_GuardianProtector.label>
+    <SHG_Psionist_GuardianProtector.description>Псионики-защитники обеспечивают ближайшим союзникам более универсальную защиту.</SHG_Psionist_GuardianProtector.description>
+    <SHG_Psionist_Armor.label>аура брони</SHG_Psionist_Armor.label>
+    <SHG_Psionist_Armor.description>Вокруг носителя постоянно действует аура, которая защищает ближайших союзников от ударов и проникающих повреждений.</SHG_Psionist_Armor.description>
+    <SHG_Psionist_PsionicEfficiency.label>аура псионической эффективности</SHG_Psionist_PsionicEfficiency.label>
+    <SHG_Psionist_PsionicEfficiency.description>Вокруг носителя постоянно действует аура, которая немного снижает прирост нейроперегрева при применении психических способностей.</SHG_Psionist_PsionicEfficiency.description>
+    <SHG_Psionist_Life.label>аура жизни</SHG_Psionist_Life.label>
+    <SHG_Psionist_Life.description>Аура носителя непрерывно исцеляет союзников поблизости и помогает им вырабатывать иммунитет. При длительном воздействии могут затянуться даже шрамы.</SHG_Psionist_Life.description>
+</LanguageData>

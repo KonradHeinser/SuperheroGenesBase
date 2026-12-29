@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_SummonEnhancedNutrifungus.label>призыв улучшенного нутригриба</SHG_SummonEnhancedNutrifungus.label>
+    <SHG_SummonEnhancedNutrifungus.description>Призвать в выбранное место улучшенный сорт нутригриба. Растение может расти даже на каменном полу и даёт в 10 раз больше урожая, чем обычно.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.</SHG_SummonEnhancedNutrifungus.description>
+    <SHG_SummonGauranlenPod.label>призыв ростка Гауранлен</SHG_SummonGauranlenPod.label>
+    <SHG_SummonGauranlenPod.description>Призвать в выбранное место росток Гауранлен.\n\nКак я ни старался, запретить выбор клеток, уже занятых растениями, мне так и не удалось. Впрочем, проблема должна быть чисто визуальной.\n\nВНИМАНИЕ! Росток появится незрелым. Обеспечьте ему подходящие условия для роста на 5–6 дней. В отличие от прочих призванных растений, он чувствителен к плодородию почвы, так что не сажайте его на камне.</SHG_SummonGauranlenPod.description>
+</LanguageData>

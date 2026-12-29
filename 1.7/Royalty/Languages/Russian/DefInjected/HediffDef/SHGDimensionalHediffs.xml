@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Psychedelic.label>психоделические споры</SHG_Psionist_Psychedelic.label>
+    <SHG_Psionist_Psychedelic.description>Пространственный псионик подверг персонажа воздействию крайне ядовитых спор, вызвавших ярость берсерка.</SHG_Psionist_Psychedelic.description>
+    <SHG_Psionist_Chaotic.label>споры хаоса</SHG_Psionist_Chaotic.label>
+    <SHG_Psionist_Chaotic.description>Астральный псионик подверг персонажа воздействию смеси крайне ядовитых спор, непредсказуемо влияющих на разум.</SHG_Psionist_Chaotic.description>
+    <SHG_Psionist_PsychicAnomaly.label>психическая аномалия</SHG_Psionist_PsychicAnomaly.label>
+    <SHG_Psionist_PsychicAnomaly.description>Космический псионик установил связь с психической аномалией.</SHG_Psionist_PsychicAnomaly.description>
+    <SHG_Psionist_Utopia.label>утопия</SHG_Psionist_Utopia.label>
+    <SHG_Psionist_Utopia.description>Космический псионик открыл разлом в настолько совершенный мир, что даже мимолётный взгляд на него приносит душевный покой.</SHG_Psionist_Utopia.description>
+</LanguageData>

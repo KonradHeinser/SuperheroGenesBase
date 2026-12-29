@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SuperDurability.label>сверхпрочность</SuperDurability.label>
+    <SuperDurability.description>Сверхлюди с этим геном чрезвычайно устойчивы к обычным видам урона.</SuperDurability.description>
+    <SuperHealing.customEffectDescriptions.0>Кровоточащие раны очень быстро затягиваются.</SuperHealing.customEffectDescriptions.0>
+    <SuperHealing.label>сверхбыстрое заживление</SuperHealing.label>
+    <SuperHealing.description>Когда-нибудь сверхлюди с этим геном умрут, но всё, что не убивает их на месте, обычно заживает очень быстро.</SuperHealing.description>
+    <SuperIntelligence.label>сверхинтеллект</SuperIntelligence.label>
+    <SuperIntelligence.description>Мозг сверхлюдей с этим геном работает так эффективно, что на его фоне нейрокалькулятор кажется всего лишь навороченными счётами.</SuperIntelligence.description>
+    <SuperPerception.label>сверхвосприятие</SuperPerception.label>
+    <SuperPerception.description>Невероятно острые чувства позволяют сверхлюдям с этим геном замечать в окружающем мире гораздо больше, чем большинству других людей.</SuperPerception.description>
+    <SuperPersuasion.label>сверхъестественное обаяние</SuperPersuasion.label>
+    <SuperPersuasion.description>Благодаря неземной красоте и чарующему голосу сверхлюди с этим геном с лёгкостью располагают к себе окружающих.</SuperPersuasion.description>
+    <SuperPrecision.label>сверхточность</SuperPrecision.label>
+    <SuperPrecision.description>Сверхлюди с этим геном достигают такой точности движений и так владеют своим телом, как простым смертным и не снилось.</SuperPrecision.description>
+    <SuperSpeed.label>сверхскорость</SuperSpeed.label>
+    <SuperSpeed.description>Сверхлюди с этим геном двигаются так быстро, что мало кто успевает даже уследить за ними.</SuperSpeed.description>
+    <SuperStrength.label>сверхсила</SuperStrength.label>
+    <SuperStrength.description>Сверхлюди с этим геном чрезвычайно опасны в ближнем бою и могут переносить огромные тяжести.</SuperStrength.description>
+    <SuperGluttony.label>сверхъестественная прожорливость</SuperGluttony.label>
+    <SuperGluttony.description>Сверхлюдей с этим геном изнутри постоянно гложет голод. Утоляя его, они могут запасти в организме гораздо больше пищи, чем обычно.</SuperGluttony.description>
+</LanguageData>

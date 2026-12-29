@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Encourage.label>ободрение</SHG_Psionist_Encourage.label>
+    <SHG_Psionist_Encourage.description>Псионик-командир ободрил персонажа.</SHG_Psionist_Encourage.description>
+    <SHG_Psionist_Inspire.label>воодушевление</SHG_Psionist_Inspire.label>
+    <SHG_Psionist_Inspire.description>Псионик-генерал вдохновил персонажа.</SHG_Psionist_Inspire.description>
+    <SHG_Psionist_AssassinSquad.label>отряд убийц</SHG_Psionist_AssassinSquad.label>
+    <SHG_Psionist_AssassinSquad.description>Сверхчеловек стал невидимым и делает невидимыми союзников поблизости.</SHG_Psionist_AssassinSquad.description>
+    <SHG_Psionist_AssassinSquad_Buff.label>отряд убийц</SHG_Psionist_AssassinSquad_Buff.label>
+    <SHG_Psionist_AssassinSquad_Buff.description>Генерал поблизости на время сделал персонажа невидимым.</SHG_Psionist_AssassinSquad_Buff.description>
+    <SHG_Psionist_MassLevitation.label>массовая левитация</SHG_Psionist_MassLevitation.label>
+    <SHG_Psionist_MassLevitation.description>Командир временно парит в воздухе вместе с ближайшими союзниками.</SHG_Psionist_MassLevitation.description>
+    <SHG_Psionist_MassLevitation_Buff.label>массовая левитация</SHG_Psionist_MassLevitation_Buff.label>
+    <SHG_Psionist_MassLevitation_Buff.description>Благодаря псионику-генералу поблизости персонаж парит в воздухе.</SHG_Psionist_MassLevitation_Buff.description>
+    <SHG_Psionist_Rally.label>сплочение</SHG_Psionist_Rally.label>
+    <SHG_Psionist_Rally.description>Благодаря образцовому псионику персонаж чувствует, что ему всё по плечу.</SHG_Psionist_Rally.description>
+</LanguageData>

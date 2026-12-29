@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_Hemoclotting.label>свёртывание крови</SHG_Hemomancer_Hemoclotting.label>
+    <SHG_Hemomancer_Hemoclotting.description>Кровотечение у персонажа практически прекратилось.</SHG_Hemomancer_Hemoclotting.description>
+    <SHG_Hemomancer_Bloodlust.label>жажда убийства</SHG_Hemomancer_Bloodlust.label>
+    <SHG_Hemomancer_Bloodlust.description>Персонаж не чувствует боли и стал опаснее в ближнем бою.</SHG_Hemomancer_Bloodlust.description>
+    <SHG_Hemomancer_Priest.label>аура жреца крови</SHG_Hemomancer_Priest.label>
+    <SHG_Hemomancer_Priest.description>Персонажа окружает святая аура, благодаря которой все поблизости терпимее относятся к кровоедам.</SHG_Hemomancer_Priest.description>
+    <SHG_Hemomancer_Priest_Buff.label>аура жреца крови</SHG_Hemomancer_Priest_Buff.label>
+    <SHG_Hemomancer_Priest_Buff.description>Под влиянием находящегося рядом жреца крови персонаж терпимее относится к кровоедам.</SHG_Hemomancer_Priest_Buff.description>
+    <SHG_Hemomancer_GiftOfBlood.label>дар крови</SHG_Hemomancer_GiftOfBlood.label>
+    <SHG_Hemomancer_GiftOfBlood.description>Жрец крови превращает гемоген в кровавые таблетки. Каждый день получается одна таблетка.</SHG_Hemomancer_GiftOfBlood.description>
+</LanguageData>

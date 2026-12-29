@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Guardian_Base.label>псионик-страж</SHG_Psionist_Guardian_Base.label>
+    <SHG_Psionist_Guardian_Base.description>Психическое поле персонажа постоянно усиливает союзников поблизости. Чтобы не загромождать вкладку, остальные эффекты скрыты, но они по-прежнему должны действовать на союзников в пределах поля.</SHG_Psionist_Guardian_Base.description>
+    <SHG_Psionist_Guardian_Buff.label>под крылом стража</SHG_Psionist_Guardian_Buff.label>
+    <SHG_Psionist_Guardian_Buff.description>Страж поблизости даёт персонажу различные преимущества. Чтобы не загромождать вкладку, остальные эффекты скрыты. Если вы видите эту запись, персонаж получает все бонусы стража.</SHG_Psionist_Guardian_Buff.description>
+    <SHG_Psionist_Nimble.label>аура проворства</SHG_Psionist_Nimble.label>
+    <SHG_Psionist_Nimble.description>Персонаж создаёт вокруг себя психическое поле, которое делает ближайших союзников проворнее.</SHG_Psionist_Nimble.description>
+    <SHG_Psionist_Nimble_Buff.label>аура проворства</SHG_Psionist_Nimble_Buff.label>
+    <SHG_Psionist_Nimble_Buff.description>Благодаря псионику-стражу поблизости персонаж стал проворнее.</SHG_Psionist_Nimble_Buff.description>
+    <SHG_Psionist_Destructive.label>аура разрушения</SHG_Psionist_Destructive.label>
+    <SHG_Psionist_Destructive.description>Персонаж создаёт вокруг себя психическое поле, которое помогает ближайшим союзникам точнее наносить удары при разрушении предметов вручную.</SHG_Psionist_Destructive.description>
+    <SHG_Psionist_Destructive_Buff.label>аура разрушения</SHG_Psionist_Destructive_Buff.label>
+    <SHG_Psionist_Destructive_Buff.description>Благодаря псионику-стражу поблизости персонаж лучше справляется с разрушением предметов.</SHG_Psionist_Destructive_Buff.description>
+    <SHG_Psionist_Precision.label>аура проворства</SHG_Psionist_Precision.label>
+    <SHG_Psionist_Precision.description>Персонаж создаёт вокруг себя психическое поле, которое делает ближайших союзников точнее.</SHG_Psionist_Precision.description>
+    <SHG_Psionist_Precision_Buff.label>аура проворства</SHG_Psionist_Precision_Buff.label>
+    <SHG_Psionist_Precision_Buff.description>Благодаря псионику-стражу поблизости персонаж стал точнее.</SHG_Psionist_Precision_Buff.description>
+    <SHG_Psionist_Industrious.label>аура трудолюбия</SHG_Psionist_Industrious.label>
+    <SHG_Psionist_Industrious.description>Персонаж создаёт вокруг себя психическое поле, которое делает ближайших союзников трудолюбивее.</SHG_Psionist_Industrious.description>
+    <SHG_Psionist_Industrious_Buff.label>аура трудолюбия</SHG_Psionist_Industrious_Buff.label>
+    <SHG_Psionist_Industrious_Buff.description>Благодаря псионику-стражу поблизости персонаж стал трудолюбивее.</SHG_Psionist_Industrious_Buff.description>
+    <SHG_Psionist_TemperatureResistance.label>аура термостойкости</SHG_Psionist_TemperatureResistance.label>
+    <SHG_Psionist_TemperatureResistance.description>Персонаж создаёт вокруг себя психическое поле, которое защищает ближайших союзников от сильной жары и холода.</SHG_Psionist_TemperatureResistance.description>
+    <SHG_Psionist_TemperatureResistance_Buff.label>аура термостойкости</SHG_Psionist_TemperatureResistance_Buff.label>
+    <SHG_Psionist_TemperatureResistance_Buff.description>Псионик-хранитель поблизости защищает персонажа от сильной жары и холода.</SHG_Psionist_TemperatureResistance_Buff.description>
+    <SHG_Psionist_ToxicResistance.label>аура устойчивости к токсинам</SHG_Psionist_ToxicResistance.label>
+    <SHG_Psionist_ToxicResistance.description>Персонаж создаёт вокруг себя психическое поле, которое защищает ближайших союзников от накопления токсинов.</SHG_Psionist_ToxicResistance.description>
+    <SHG_Psionist_ToxicResistance_Buff.label>аура устойчивости к токсинам</SHG_Psionist_ToxicResistance_Buff.label>
+    <SHG_Psionist_ToxicResistance_Buff.description>Псионик-хранитель поблизости полностью защищает персонажа от накопления токсинов.</SHG_Psionist_ToxicResistance_Buff.description>
+    <SHG_Psionist_Solace.label>аура утешения</SHG_Psionist_Solace.label>
+    <SHG_Psionist_Solace.description>Персонаж создаёт вокруг себя психическое поле, которое успокаивает ближайших союзников и делает их немного общительнее.</SHG_Psionist_Solace.description>
+    <SHG_Psionist_Solace_Buff.label>аура утешения</SHG_Psionist_Solace_Buff.label>
+    <SHG_Psionist_Solace_Buff.description>Псионик-хранитель поблизости успокаивает персонажа.</SHG_Psionist_Solace_Buff.description>
+    <SHG_Psionist_Enlightenment.label>аура просветления</SHG_Psionist_Enlightenment.label>
+    <SHG_Psionist_Enlightenment.description>Персонаж создаёт вокруг себя психическое поле, которое дарует ближайшим союзникам просветление.</SHG_Psionist_Enlightenment.description>
+    <SHG_Psionist_Enlightenment_Buff.label>аура просветления</SHG_Psionist_Enlightenment_Buff.label>
+    <SHG_Psionist_Enlightenment_Buff.description>Псионик-хранитель поблизости дарует персонажу просветление.</SHG_Psionist_Enlightenment_Buff.description>
+    <SHG_Psionist_Armor.label>аура брони</SHG_Psionist_Armor.label>
+    <SHG_Psionist_Armor.description>Персонаж создаёт вокруг себя психическое поле, которое защищает ближайших союзников от ударов и проникающих повреждений.</SHG_Psionist_Armor.description>
+    <SHG_Psionist_Armor_Buff.label>аура брони</SHG_Psionist_Armor_Buff.label>
+    <SHG_Psionist_Armor_Buff.description>Псионик-защитник поблизости защищает персонажа от ударов и проникающих повреждений.</SHG_Psionist_Armor_Buff.description>
+    <SHG_Psionist_PsionicEfficiency.label>аура псионической эффективности</SHG_Psionist_PsionicEfficiency.label>
+    <SHG_Psionist_PsionicEfficiency.description>Персонаж создаёт вокруг себя психическое поле, которое снижает прирост нейроперегрева при применении психических способностей.</SHG_Psionist_PsionicEfficiency.description>
+    <SHG_Psionist_PsionicEfficiency_Buff.label>аура псионической эффективности</SHG_Psionist_PsionicEfficiency_Buff.label>
+    <SHG_Psionist_PsionicEfficiency_Buff.description>Благодаря псионику-защитнику поблизости у персонажа медленнее растёт нейроперегрев при применении психических способностей.</SHG_Psionist_PsionicEfficiency_Buff.description>
+    <SHG_Psionist_Life.label>аура жизни</SHG_Psionist_Life.label>
+    <SHG_Psionist_Life.description>Персонаж создаёт вокруг себя психическое поле, которое исцеляет союзников и помогает им вырабатывать иммунитет.</SHG_Psionist_Life.description>
+    <SHG_Psionist_Life_Buff.label>аура жизни</SHG_Psionist_Life_Buff.label>
+    <SHG_Psionist_Life_Buff.description>Псионик-защитник поблизости исцеляет персонажа.</SHG_Psionist_Life_Buff.description>
+</LanguageData>

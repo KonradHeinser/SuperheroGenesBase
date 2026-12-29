@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_FearSusceptibility.label>восприимчивость к страху</SHG_FearSusceptibility.label>
+    <SHG_FearSusceptibility.description>Насколько легко напугать существо с помощью эффектов из Superhero Genes. Чем ниже показатель, тем труднее напугать существо.\n\nЕсли страх вызывает способность, от этого показателя зависит, как долго она действует на существо. Если страх внушает атака, наносящая урон, от него зависит, насколько усиливается страх с каждым ударом.</SHG_FearSusceptibility.description>
+    <SHG_StunSusceptibility.label>восприимчивость к оглушению сверхсилами</SHG_StunSusceptibility.label>
+    <SHG_StunSusceptibility.description>Насколько сильно на существо действуют оглушающие атаки из Superhero Genes. Чем ниже показатель, тем быстрее существо приходит в себя после оглушающей атаки сверхчеловека.\n\nВлияет только на оглушение обычными сверхспособностями. Сопротивление другим видам оглушения, например псионическому, часто зависит от другой характеристики.</SHG_StunSusceptibility.description>
+    <SHG_Debuffer_Range.label>радиус ослабляющих аур</SHG_Debuffer_Range.label>
+    <SHG_Debuffer_Range.description>Радиус действия всех аур псионика-ослабителя, кроме ауры вытягивания. Её радиус всегда равен 15 клеткам.</SHG_Debuffer_Range.description>
+    <SHG_HemomancyProficiency.label>мастерство гемомантии</SHG_HemomancyProficiency.label>
+    <SHG_HemomancyProficiency.description>Насколько искусно персонаж применяет способности гемомантии. От этого могут зависеть сила и длительность усилений, накладываемых на себя, а также дальность многих способностей.\n\nКаждые 100% мастерства должны увеличивать максимальный запас гемогена на 100 единиц, но из-за странностей кода RimWorld это иногда не срабатывает. К сожалению, единственный известный мне способ это исправить — создать новый ксенотип с помощью ксеносемян.\n\nПо умолчанию мастерство повышают только гены супергероев, но другие моды могут повышать его и с помощью состояний здоровья, черт характера и имплантов.</SHG_HemomancyProficiency.description>
+    <SHG_HemomancerRange_Touch.label>дальность касания гемоманта</SHG_HemomancerRange_Touch.label>
+    <SHG_HemomancerRange_Touch.description>Дальность действия способностей гемоманта, которые применяют почти вплотную к цели.</SHG_HemomancerRange_Touch.description>
+    <SHG_HemomancerRange_Short.label>малая дальность гемомантии</SHG_HemomancerRange_Short.label>
+    <SHG_HemomancerRange_Short.description>Дальность всех способностей гемоманта ближнего действия.</SHG_HemomancerRange_Short.description>
+    <SHG_HemomancerRange_Medium.label>средняя дальность гемомантии</SHG_HemomancerRange_Medium.label>
+    <SHG_HemomancerRange_Medium.description>Дальность всех способностей гемоманта среднего радиуса действия.</SHG_HemomancerRange_Medium.description>
+    <SHG_HemomancerRange_Long.label>большая дальность гемомантии</SHG_HemomancerRange_Long.label>
+    <SHG_HemomancerRange_Long.description>Дальность всех способностей гемоманта дальнего действия.</SHG_HemomancerRange_Long.description>
+    <SHG_HemomancerRange_Extreme.label>предельная дальность гемомантии</SHG_HemomancerRange_Extreme.label>
+    <SHG_HemomancerRange_Extreme.description>Дальность всех сверхдальних способностей гемоманта.</SHG_HemomancerRange_Extreme.description>
+</LanguageData>

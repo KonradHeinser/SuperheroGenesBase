@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Hemomancer_Initiate.label>посвящённый</SHG_Hemomancer_Initiate.label>
+    <SHG_Hemomancer_Initiate.description>Для посвящённых кровь — источник жизни и мерило добра и зла. Они искусно усиливают способности других.</SHG_Hemomancer_Initiate.description>
+    <SHG_Hemomancer_Praise.label>восхваление</SHG_Hemomancer_Praise.label>
+    <SHG_Hemomancer_Praise.description>У этого посвящённого запас гемогена восстанавливается быстрее, чем у обычных гемомантов.</SHG_Hemomancer_Praise.description>
+    <SHG_Hemomancer_Praise.resourceLabel>гемоген</SHG_Hemomancer_Praise.resourceLabel>
+    <SHG_Hemomancer_ConvertBlood.label>преобразование крови</SHG_Hemomancer_ConvertBlood.label>
+    <SHG_Hemomancer_ConvertBlood.description>Носители этого гена могут превращать часть своей крови в гемоген.</SHG_Hemomancer_ConvertBlood.description>
+    <SHG_Hemomancer_Bloodlust.label>жажда убийства</SHG_Hemomancer_Bloodlust.label>
+    <SHG_Hemomancer_Bloodlust.description>Посвящённые с этим геном могут на два часа ввергнуть персонажа в убийственную ярость. В таком состоянии он не чувствует боли, точнее бьёт в ближнем бою и наносит больше урона.</SHG_Hemomancer_Bloodlust.description>
+    <SHG_Hemomancer_Bloodlust.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_Bloodlust.customEffectDescriptions.0>
+    <SHG_Hemomancer_Hemoclotting.label>свёртывание крови</SHG_Hemomancer_Hemoclotting.label>
+    <SHG_Hemomancer_Hemoclotting.description>Носители этого гена могут затянуть раны персонажа и на сутки предотвратить кровотечение из любых новых ран.</SHG_Hemomancer_Hemoclotting.description>
+    <SHG_Hemomancer_Hemoclotting.customEffectDescriptions.0>Дальность зависит от мастерства.</SHG_Hemomancer_Hemoclotting.customEffectDescriptions.0>
+    <SHG_Hemomancer_Priest.label>жрец крови</SHG_Hemomancer_Priest.label>
+    <SHG_Hemomancer_Priest.description>Жрецов крови постоянно окружает «святая» аура. Всякий, кто окажется рядом, охотно выслушает их проповедь о дарах крови.</SHG_Hemomancer_Priest.description>
+    <SHG_Hemomancer_Worship.label>поклонение</SHG_Hemomancer_Worship.label>
+    <SHG_Hemomancer_Worship.description>У этого жреца крови запас гемогена восстанавливается быстрее, чем у обычных гемомантов.</SHG_Hemomancer_Worship.description>
+    <SHG_Hemomancer_Worship.resourceLabel>гемоген</SHG_Hemomancer_Worship.resourceLabel>
+    <SHG_Hemomancer_Worship.customEffectDescriptions.0>Если у жреца крови есть и «Восхваление», бонусы к восстановлению складываются, а множители частоты распространения идеологии перемножаются.</SHG_Hemomancer_Worship.customEffectDescriptions.0>
+    <SHG_Hemomancer_TheGiftOfBlood.label>дар крови</SHG_Hemomancer_TheGiftOfBlood.label>
+    <SHG_Hemomancer_TheGiftOfBlood.description>Носители этого гена непрерывно сгущают большое количество гемогена, получая по одной таблетке в день. У принявшего её на 10 дней появятся перечисленные ниже эффекты.</SHG_Hemomancer_TheGiftOfBlood.description>
+    <SHG_Hemomancer_TheGiftOfBlood.resourceLabel>гемоген</SHG_Hemomancer_TheGiftOfBlood.resourceLabel>
+    <SHG_Hemomancer_TheGiftOfBlood.customEffectDescriptions.0>Действие таблетки:\n    - Ускоряет заживление ран и выработку иммунитета\n    - Подавляет ненависть к кровоедам, которую предписывает идеология\n    - НЕ пополняет запас гемогена</SHG_Hemomancer_TheGiftOfBlood.customEffectDescriptions.0>
+    <SHG_Hemomancer_BloodCloud.label>кровавое облако</SHG_Hemomancer_BloodCloud.label>
+    <SHG_Hemomancer_BloodCloud.description>Носители этого гена могут выпустить облако гемогена. Жрец крови и все союзники поблизости получают преимущества жажды убийства, сохраняя способность трезво мыслить.</SHG_Hemomancer_BloodCloud.description>
+    <SHG_Hemomancer_BloodCloud.customEffectDescriptions.0>Не суммируется с эффектом «Жажда убийства».</SHG_Hemomancer_BloodCloud.customEffectDescriptions.0>
+    <SHG_Hemomancer_ReplenishBlood.label>восполнение крови</SHG_Hemomancer_ReplenishBlood.label>
+    <SHG_Hemomancer_ReplenishBlood.description>Носители этого гена могут выпустить облако гемогена, которое затянет раны союзников поблизости и полностью восполнит потерянную ими кровь.</SHG_Hemomancer_ReplenishBlood.description>
+</LanguageData>

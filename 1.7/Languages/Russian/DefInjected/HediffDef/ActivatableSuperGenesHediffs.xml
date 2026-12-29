@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SuperDurability.label>сверхпрочность активна</SuperDurability.label>
+    <SuperDurability.description>Кожа сверхчеловека стала твёрже самой пластали.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperDurability.description>
+    <SuperDurability.stages.0.label>безопасно</SuperDurability.stages.0.label>
+    <SuperDurability.stages.1.label>рискованно</SuperDurability.stages.1.label>
+    <SuperDurability.stages.2.label>тревожно</SuperDurability.stages.2.label>
+    <SuperDurability.stages.3.label>опасно</SuperDurability.stages.3.label>
+    <SuperDurability.stages.4.label>крайне опасно</SuperDurability.stages.4.label>
+    <SuperHealing.label>сверхбыстрое заживление активно</SuperHealing.label>
+    <SuperHealing.description>Раны сверхчеловека затягиваются с невероятной скоростью, едва успев появиться.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperHealing.description>
+    <SuperHealing.stages.0.label>безопасно</SuperHealing.stages.0.label>
+    <SuperHealing.stages.1.label>рискованно</SuperHealing.stages.1.label>
+    <SuperHealing.stages.2.label>тревожно</SuperHealing.stages.2.label>
+    <SuperHealing.stages.3.label>опасно</SuperHealing.stages.3.label>
+    <SuperHealing.stages.4.label>крайне опасно</SuperHealing.stages.4.label>
+    <SuperIntelligence.label>сверхинтеллект активен</SuperIntelligence.label>
+    <SuperIntelligence.description>Сверхчеловек в глубоком трансе. Его разум исследует возможности, которые большинство людей даже не в силах постичь.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperIntelligence.description>
+    <SuperIntelligence.stages.0.label>безопасно</SuperIntelligence.stages.0.label>
+    <SuperIntelligence.stages.1.label>рискованно</SuperIntelligence.stages.1.label>
+    <SuperIntelligence.stages.2.label>тревожно</SuperIntelligence.stages.2.label>
+    <SuperIntelligence.stages.3.label>опасно</SuperIntelligence.stages.3.label>
+    <SuperIntelligence.stages.4.label>крайне опасно</SuperIntelligence.stages.4.label>
+    <SuperPerception.label>сверхвосприятие активно</SuperPerception.label>
+    <SuperPerception.description>Сверхчеловек быстро переводит взгляд с одного предмета на другой и замечает то, чего обычно не разглядеть невооружённым глазом.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperPerception.description>
+    <SuperPerception.stages.0.label>безопасно</SuperPerception.stages.0.label>
+    <SuperPerception.stages.1.label>рискованно</SuperPerception.stages.1.label>
+    <SuperPerception.stages.2.label>тревожно</SuperPerception.stages.2.label>
+    <SuperPerception.stages.3.label>опасно</SuperPerception.stages.3.label>
+    <SuperPerception.stages.4.label>крайне опасно</SuperPerception.stages.4.label>
+    <SuperPersuasion.label>сверхъестественное обаяние активно</SuperPersuasion.label>
+    <SuperPersuasion.description>Сверхчеловек буквально включил своё обаяние. Теперь окружающие не могут не прислушиваться к каждому его слову.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperPersuasion.description>
+    <SuperPersuasion.stages.0.label>безопасно</SuperPersuasion.stages.0.label>
+    <SuperPersuasion.stages.1.label>рискованно</SuperPersuasion.stages.1.label>
+    <SuperPersuasion.stages.2.label>тревожно</SuperPersuasion.stages.2.label>
+    <SuperPersuasion.stages.3.label>опасно</SuperPersuasion.stages.3.label>
+    <SuperPersuasion.stages.4.label>крайне опасно</SuperPersuasion.stages.4.label>
+    <SuperPrecision.label>сверхточность активна</SuperPrecision.label>
+    <SuperPrecision.description>Движения сверхчеловека настолько точны, что кажутся почти механическими.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperPrecision.description>
+    <SuperPrecision.stages.0.label>безопасно</SuperPrecision.stages.0.label>
+    <SuperPrecision.stages.1.label>рискованно</SuperPrecision.stages.1.label>
+    <SuperPrecision.stages.2.label>тревожно</SuperPrecision.stages.2.label>
+    <SuperPrecision.stages.3.label>опасно</SuperPrecision.stages.3.label>
+    <SuperPrecision.stages.4.label>крайне опасно</SuperPrecision.stages.4.label>
+    <SuperSpeed.label>сверхскорость активна</SuperSpeed.label>
+    <SuperSpeed.description>За сверхчеловеком едва можно уследить. За каждым ударом тут же следуют ещё четыре, а двигается он быстрее, чем стреляет оружие у него в руках.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperSpeed.description>
+    <SuperSpeed.stages.0.label>безопасно</SuperSpeed.stages.0.label>
+    <SuperSpeed.stages.1.label>рискованно</SuperSpeed.stages.1.label>
+    <SuperSpeed.stages.2.label>тревожно</SuperSpeed.stages.2.label>
+    <SuperSpeed.stages.3.label>опасно</SuperSpeed.stages.3.label>
+    <SuperSpeed.stages.4.label>крайне опасно</SuperSpeed.stages.4.label>
+    <SuperStrength.label>сверхсила активна</SuperStrength.label>
+    <SuperStrength.description>Мышцы сверхчеловека бугрятся под кожей. Лучше не выяснять на собственной шкуре, на что они способны.\n\nЧерез полдня после активации и в дальнейшем каждые сутки побочные эффекты усиливаются, а риск осложнений растёт.</SuperStrength.description>
+    <SuperStrength.stages.0.label>безопасно</SuperStrength.stages.0.label>
+    <SuperStrength.stages.1.label>рискованно</SuperStrength.stages.1.label>
+    <SuperStrength.stages.2.label>тревожно</SuperStrength.stages.2.label>
+    <SuperStrength.stages.3.label>опасно</SuperStrength.stages.3.label>
+    <SuperStrength.stages.4.label>крайне опасно</SuperStrength.stages.4.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Unrestrained.label>в полную силу</SHG_Unrestrained.label>
+    <SHG_Unrestrained.description>Ничуть не сдерживаться.</SHG_Unrestrained.description>
+    <SHG_Restrained.label>сдерживаться</SHG_Restrained.label>
+    <SHG_Restrained.description>Умножает коэффициент урона в ближнем бою на 0,1.</SHG_Restrained.description>
+    <SHG_VeryRestrained.label>сильно сдерживаться</SHG_VeryRestrained.label>
+    <SHG_VeryRestrained.description>Умножает коэффициент урона в ближнем бою на 0,01.</SHG_VeryRestrained.description>
+</LanguageData>

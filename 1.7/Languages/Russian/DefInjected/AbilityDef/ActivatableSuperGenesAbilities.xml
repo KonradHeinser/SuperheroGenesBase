@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SuperDurability.label>сверхпрочность</SuperDurability.label>
+    <SuperDurability.description>Сосредоточиться и сделать кожу почти непроницаемой.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperDurability.description>
+    <RemoveSuperDurability.label>отключить сверхпрочность</RemoveSuperDurability.label>
+    <RemoveSuperDurability.description>Расслабиться и вернуть коже обычную прочность.</RemoveSuperDurability.description>
+    <SuperHealing.label>сверхбыстрое заживление</SuperHealing.label>
+    <SuperHealing.description>Заставить сердце биться чаще, чтобы на время значительно ускорить заживление ран и выработку иммунитета.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperHealing.description>
+    <RemoveSuperHealing.label>отключить сверхбыстрое заживление</RemoveSuperHealing.label>
+    <RemoveSuperHealing.description>Замедлить сердцебиение, вернув обычную скорость заживления ран и выработки иммунитета.</RemoveSuperHealing.description>
+    <SuperIntelligence.label>сверхинтеллект</SuperIntelligence.label>
+    <SuperIntelligence.description>На миг достичь предельной сосредоточенности, при которой могут открыться все истины.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperIntelligence.description>
+    <RemoveSuperIntelligence.label>отключить сверхинтеллект</RemoveSuperIntelligence.label>
+    <RemoveSuperIntelligence.description>Расслабиться и вернуть мысли в привычное русло.</RemoveSuperIntelligence.description>
+    <SuperPerception.label>сверхвосприятие</SuperPerception.label>
+    <SuperPerception.description>Открыть разум и заметить вокруг себя многое из того, что раньше ускользало от внимания.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperPerception.description>
+    <RemoveSuperPerception.label>отключить сверхвосприятие</RemoveSuperPerception.label>
+    <RemoveSuperPerception.description>Расслабиться и вернуть восприятие в норму.</RemoveSuperPerception.description>
+    <SuperPersuasion.label>сверхъестественное обаяние</SuperPersuasion.label>
+    <SuperPersuasion.description>Пустить в ход всё своё обаяние и заставить людей плясать под свою дудку.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperPersuasion.description>
+    <RemoveSuperPersuasion.label>отключить сверхъестественное обаяние</RemoveSuperPersuasion.label>
+    <RemoveSuperPersuasion.description>Выключить обаяние и заодно отбить у окружающих всякий интерес к себе.</RemoveSuperPersuasion.description>
+    <SuperPrecision.label>сверхточность</SuperPrecision.label>
+    <SuperPrecision.description>Сосредоточиться так, чтобы каждый выстрел и каждый удар достигали цели.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperPrecision.description>
+    <RemoveSuperPrecision.label>отключить сверхточность</RemoveSuperPrecision.label>
+    <RemoveSuperPrecision.description>Расслабиться и вернуть точность в норму.</RemoveSuperPrecision.description>
+    <SuperSpeed.label>сверхскорость</SuperSpeed.label>
+    <SuperSpeed.description>Принять стойку спринтера и превратиться для окружающих в размытое пятно.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperSpeed.description>
+    <RemoveSuperSpeed.label>отключить сверхскорость</RemoveSuperSpeed.label>
+    <RemoveSuperSpeed.description>Расслабить мышцы и вернуться к обычной скорости.</RemoveSuperSpeed.description>
+    <SuperStrength.label>сверхсила</SuperStrength.label>
+    <SuperStrength.description>Напрячь мышцы и проявить такую силу, с которой трудно сравниться даже машинам.\n\nЕсли применить способность повторно, не отключив её, эффект усилится так, словно прошло ещё полдня.</SuperStrength.description>
+    <RemoveSuperStrength.label>отключить сверхсилу</RemoveSuperStrength.label>
+    <RemoveSuperStrength.description>Расслабить мышцы и вернуть силу в норму.</RemoveSuperStrength.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Psionist_Stasis.label>стазис</SHG_Psionist_Stasis.label>
+    <SHG_Psionist_Stasis.description>Солдат-псионик погрузил персонажа в стазис. Все его раны будут медленно заживать.</SHG_Psionist_Stasis.description>
+    <SHG_Psionist_New_PsionicFlight.label>псионический полёт</SHG_Psionist_New_PsionicFlight.label>
+    <SHG_Psionist_New_PsionicFlight.description>Солдат-псионик постоянно парит над самой землёй. Возможность двигаться в любом направлении позволяет ему быстро перемещаться.</SHG_Psionist_New_PsionicFlight.description>
+    <SHG_Psionist_PsionicInfusement.label>псионическое насыщение</SHG_Psionist_PsionicInfusement.label>
+    <SHG_Psionist_PsionicInfusement.description>Коммандос усиливает свои удары в ближнем бою, насыщая их псионической энергией.</SHG_Psionist_PsionicInfusement.description>
+    <SHG_Psionist_Entrench.label>закрепление на позиции</SHG_Psionist_Entrench.label>
+    <SHG_Psionist_Entrench.description>Коммандос наполнил тело плотной псионической энергией, которая лишает его подвижности, но придаёт устойчивость и обеспечивает некоторую защиту. Указанные здесь базовые прибавки умножаются на психочувствительность.</SHG_Psionist_Entrench.description>
+    <SHG_Psionist_SoldierImmortal.label>почти бессмертный</SHG_Psionist_SoldierImmortal.label>
+    <SHG_Psionist_SoldierImmortal.description>Благодаря психической энергии в крови скорость кровотечения составляет всего 1% от обычной. Для тех, кто играет с модом Bleeding Genes, это чуть хуже предельной свёртываемости крови, но кровотечение всё равно крайне медленное.</SHG_Psionist_SoldierImmortal.description>
+    <SHG_Psionist_PsionicArmor.label>псионическая броня</SHG_Psionist_PsionicArmor.label>
+    <SHG_Psionist_PsionicArmor.description>Бессмертного защищает психическая броня. Указанные базовые значения умножаются на психочувствительность.</SHG_Psionist_PsionicArmor.description>
+    <SHG_Psionist_PsionicRegeneration.label>псионическая регенерация</SHG_Psionist_PsionicRegeneration.label>
+    <SHG_Psionist_PsionicRegeneration.description>Бессмертный непрерывно исцеляет себя псионической энергией. Указанный базовый прирост иммунитета умножается на психочувствительность.</SHG_Psionist_PsionicRegeneration.description>
+</LanguageData>

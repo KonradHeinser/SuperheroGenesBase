@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Lightning.label>молния</SHG_Lightning.label>
+    <SHG_Lightning.deathMessage>{0} — смерть от удара током.</SHG_Lightning.deathMessage>
+    <SHG_Ice.label>замораживание</SHG_Ice.label>
+    <SHG_Ice.deathMessage>{0} — смерть от замерзания.</SHG_Ice.deathMessage>
+    <SHG_ToxicBolt.label>ядовитый сгусток</SHG_ToxicBolt.label>
+    <SHG_ToxicCloud.label>токсический ожог</SHG_ToxicCloud.label>
+    <SHG_ToxicCloud.deathMessage>{0} — смерть от отравления.</SHG_ToxicCloud.deathMessage>
+    <SHG_Beam.label>лазерный луч из глаз супергероя</SHG_Beam.label>
+    <SHG_Beam.deathMessage>{0} — смертельное попадание луча.</SHG_Beam.deathMessage>
+    <SHG_Petrification.label>окаменяющая атака</SHG_Petrification.label>
+    <SHG_Petrification.deathMessage>{0} теперь каменная статуя.</SHG_Petrification.deathMessage>
+    <SHG_Fear.label>страх</SHG_Fear.label>
+    <SHG_Fear.deathMessage>{0} — сердце не выдержало.</SHG_Fear.deathMessage>
+    <SHG_Water.label>струя воды под давлением</SHG_Water.label>
+    <SHG_Water.deathMessage>{0} — смертельный удар струёй воды под давлением.</SHG_Water.deathMessage>
+</LanguageData>

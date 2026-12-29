@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Radiomancer_ExpelledRadiation.label>выброс радиации</SHG_Radiomancer_ExpelledRadiation.label>
+    <SHG_Radiomancer_ExpelledRadiation.description>Персонаж попал под излучение радиоманта, который больше не в силах удерживать накопленную радиацию внутри.</SHG_Radiomancer_ExpelledRadiation.description>
+    <SHG_Radiomancer_InfusedMuscles.comps.1.prependString>Заряд: </SHG_Radiomancer_InfusedMuscles.comps.1.prependString>
+    <SHG_Radiomancer_InfusedMuscles.label>насыщенные энергией мышцы</SHG_Radiomancer_InfusedMuscles.label>
+    <SHG_Radiomancer_InfusedMuscles.description>В мышцах радиоманта скопился избыток энергии. Это позволяет ему без побочных эффектов превзойти обычные пределы возможностей человекоподобных существ.</SHG_Radiomancer_InfusedMuscles.description>
+    <SHG_Radiomancer_InfusedMuscles.stages.2.label>максимум</SHG_Radiomancer_InfusedMuscles.stages.2.label>
+    <SHG_Radiomancer_InfusedMusclesOvercharge.description>В теле скопилось слишком много энергии. Теперь нужно держать её запас ниже предела, чтобы организм остыл. Прямых штрафов радиомант не получает, просто тело постепенно сбрасывает часть накопленной энергии в окружающий воздух.</SHG_Radiomancer_InfusedMusclesOvercharge.description>
+    <SHG_Radiomancer_InfusedMusclesOvercharge.comps.2.prependString>Осталось часов (не менее): </SHG_Radiomancer_InfusedMusclesOvercharge.comps.2.prependString>
+    <SHG_Radiomancer_InfusedMusclesOvercharge.label>перегрузка (мышцы)</SHG_Radiomancer_InfusedMusclesOvercharge.label>
+    <SHG_Radiomancer_EnergizedNeurons.comps.1.prependString>Заряд: </SHG_Radiomancer_EnergizedNeurons.comps.1.prependString>
+    <SHG_Radiomancer_EnergizedNeurons.label>заряженные нейроны</SHG_Radiomancer_EnergizedNeurons.label>
+    <SHG_Radiomancer_EnergizedNeurons.description>За счёт избытка энергии нейроны радиоманта чаще посылают импульсы, и мозг быстрее обрабатывает новую информацию.</SHG_Radiomancer_EnergizedNeurons.description>
+    <SHG_Radiomancer_EnergizedNeurons.stages.2.label>максимум</SHG_Radiomancer_EnergizedNeurons.stages.2.label>
+    <SHG_Radiomancer_EnergizedNeuronsOvercharge.description>В теле скопилось слишком много энергии. Теперь нужно держать её запас ниже предела, чтобы организм остыл. Прямых штрафов радиомант не получает, просто тело постепенно сбрасывает часть накопленной энергии в окружающий воздух.</SHG_Radiomancer_EnergizedNeuronsOvercharge.description>
+    <SHG_Radiomancer_EnergizedNeuronsOvercharge.comps.2.prependString>Осталось часов (не менее): </SHG_Radiomancer_EnergizedNeuronsOvercharge.comps.2.prependString>
+    <SHG_Radiomancer_EnergizedNeuronsOvercharge.label>перегрузка (нейроны)</SHG_Radiomancer_EnergizedNeuronsOvercharge.label>
+    <SHG_Radiomancer_EnergyArmor.comps.1.prependString>Заряд: </SHG_Radiomancer_EnergyArmor.comps.1.prependString>
+    <SHG_Radiomancer_EnergyArmor.label>энергетическая броня</SHG_Radiomancer_EnergyArmor.label>
+    <SHG_Radiomancer_EnergyArmor.description>Тело радиоманта покрывает слой энергии. Он защищает от атак и при каждом попадании по радиоманту наносит небольшой урон всем врагам поблизости.</SHG_Radiomancer_EnergyArmor.description>
+    <SHG_Radiomancer_EnergyArmor.stages.2.label>максимум</SHG_Radiomancer_EnergyArmor.stages.2.label>
+    <SHG_Radiomancer_EnergyArmorOvercharge.description>В теле скопилось слишком много энергии. Теперь нужно держать её запас ниже предела, чтобы организм остыл. Прямых штрафов радиомант не получает, просто тело постепенно сбрасывает часть накопленной энергии в окружающий воздух.</SHG_Radiomancer_EnergyArmorOvercharge.description>
+    <SHG_Radiomancer_EnergyArmorOvercharge.comps.2.prependString>Осталось часов (не менее): </SHG_Radiomancer_EnergyArmorOvercharge.comps.2.prependString>
+    <SHG_Radiomancer_EnergyArmorOvercharge.label>перегрузка (броня)</SHG_Radiomancer_EnergyArmorOvercharge.label>
+    <SHG_Radiomancer_SolarRegeneration.label>солнечная регенерация</SHG_Radiomancer_SolarRegeneration.label>
+    <SHG_Radiomancer_SolarRegeneration.description>На солнечном свету, естественном или искусственном, раны быстро заживают. Если провести на свету целый час без перерыва, могут отрасти даже утраченные части тела.</SHG_Radiomancer_SolarRegeneration.description>
+    <SHG_Radiomancer_UndyingSun.label>неугасимое солнце</SHG_Radiomancer_UndyingSun.label>
+    <SHG_Radiomancer_UndyingSun.description>При солнечном свете, естественном или искусственном, этого персонажа чрезвычайно трудно убить.</SHG_Radiomancer_UndyingSun.description>
+</LanguageData>

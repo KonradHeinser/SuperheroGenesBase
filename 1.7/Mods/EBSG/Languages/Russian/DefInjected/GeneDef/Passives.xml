@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_EverGrowingPower.label>неуклонный рост силы</SHG_EverGrowingPower.label>
+    <SHG_EverGrowingPower.description>Чем больше сверхлюди с этим геном сражаются, тем могущественнее становятся. Получая удары, они становятся выносливее, а убивая человекоподобных врагов — сильнее.</SHG_EverGrowingPower.description>
+    <SHG_EverGrowingPower.customEffectDescriptions.0>На достижение предела сил может уйти немало времени, зато потом их почти невозможно остановить.</SHG_EverGrowingPower.customEffectDescriptions.0>
+    <SHG_Forcefield.label>силовое поле</SHG_Forcefield.label>
+    <SHG_Forcefield.description>Сверхлюдей с этим геном окружает постоянно восстанавливающееся силовое поле, способное защитить от большинства физических угроз.</SHG_Forcefield.description>
+</LanguageData>

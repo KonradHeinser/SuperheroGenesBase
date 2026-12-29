@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHG_Plant_Corn.label>улучшенная кукуруза</SHG_Plant_Corn.label>
+    <SHG_Plant_Corn.description>Высокий злак с початками из мягких съедобных зёрен. Кукуруза долго растёт, зато даёт гораздо больше пищи, чем другие культуры. Собранная кукуруза долго не портится.</SHG_Plant_Corn.description>
+    <SHG_Plant_Devilstrand.label>улучшенный дьявлонитник</SHG_Plant_Devilstrand.label>
+    <SHG_Plant_Devilstrand.description>Этот хрупкий гриб создан путём генной инженерии. Он образует мягкую на ощупь, но очень прочную шелковистую сетку. Растёт гриб крайне медленно, зато его дьявлонить уступает по качеству лишь редким высокотехнологичным тканям.\n\nОдни говорят, что дьявлонить получила своё название за красный цвет. Другие считают, что дело в жадности, которую она пробуждает в людях.</SHG_Plant_Devilstrand.description>
+    <SHG_Plant_Healroot.label>улучшенный лечебный корень</SHG_Plant_Healroot.label>
+    <SHG_Plant_Healroot.description>Медленно растущее растение, из которого получают растительные медикаменты. Из-за нежных побегов и посев, и сбор лечебного корня требуют большого труда.\n\nПоселенцы веками выводили лечебный корень путём отбора. В племенах его порой называют «рукой целителя» за пять главных целебных свойств.</SHG_Plant_Healroot.description>
+    <SHG_Plant_Hops.label>улучшенный хмель</SHG_Plant_Hops.label>
+    <SHG_Plant_Hops.description>Цветущее растение, шишки которого необходимы для варки пива.</SHG_Plant_Hops.description>
+    <SHG_Plant_Smokeleaf.label>улучшенный дымолист</SHG_Plant_Smokeleaf.label>
+    <SHG_Plant_Smokeleaf.description>Растение, которое выращивают ради психоактивных веществ в листьях. На месте для ремесла из листьев делают самокрутки. Дымолист расслабляет, но отбивает желание работать и может вызвать зависимость.</SHG_Plant_Smokeleaf.description>
+    <SHG_Plant_Psychoid.label>улучшенный психолист</SHG_Plant_Psychoid.label>
+    <SHG_Plant_Psychoid.description>Растение, вырабатывающее психин. Изначально это вещество служило защитой от травоядных, вызывая у них перевозбуждение и недомогание. Из растения можно извлечь психин и переработать его в различные наркотики для развлечения. Вызывает зависимость.</SHG_Plant_Psychoid.description>
+    <SHG_Plant_Toxipotato.label>улучшенный токситофель</SHG_Plant_Toxipotato.label>
+    <SHG_Plant_Toxipotato.description>Генетически изменённая разновидность картофеля, приспособленная к загрязнённой почве. Созревает быстрее обычного картофеля, но даёт скудный урожай. В сыром виде часто вызывает пищевое отравление. И всё же после выбросов токсинов он спас от голодной смерти немало поселенцев.</SHG_Plant_Toxipotato.description>
+    <SHG_SummonedGlowPod.label>призванный светящийся кокон</SHG_SummonedGlowPod.label>
+    <SHG_SummonedGlowPod.description>Биолюминесцентный кокон, похожий на те, что создают гигантские насекомые. Светится сам по себе до первого повреждения.</SHG_SummonedGlowPod.description>
+</LanguageData>
